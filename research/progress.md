@@ -2,11 +2,15 @@
 
 **As of:** 24 December 2026  
 **Protocol:** research-plan.md v0.1  
-**Source register:** v0.2  
+**Source register:** v0.3  
 **Novel data schema:** 0.1-pilot (provisional, not frozen)  
-**Current phase:** Phase 2 — first pilot delivered for review; books 01 and 10 outstanding
+**Current phase:** Phase 2 — first pilot accepted; second pilot delivered for review; book 10 outstanding
 
 ## Current state
+
+- Initiator accepted the book 03 pilot and authorised book 01. Re-read both repository briefs; public GitHub main did not contain research/, so accepted archive was the research baseline. No repository writes.
+- Book 01 provisional JSON: 27 places, 38 principal occurrences (including explicit unresolved candidate placeholders), 37 legs, 5 subsidiary tracks, 13 incidents and 11 non-travel references. Read all 12 Press Gang chapter commentaries, public opening sample, another chapter account and selected reference sources; full primary text inaccessible. No curated route geometry imported.
+- Book 01 exposes uncertainty about Cagliari–Leghorn–Genoa sequence, Alexandria actual arrival, Malta-to-Mahon return, and precise coastal locations. Explicit gaps/candidates, separate prize and Stephen movements, repeated Mahon calls. No schema freeze.
 
 - Re-read the repository inception brief and research plan. Repository root was inspected via public read access; no existing research directory was listed. No repository write was attempted or made.
 - Consulted publisher bibliography, public samples of the primary novels, narrative summaries and selected chapter-level/incident references, specialist project descriptions, geographical source terms and reader-resource leads.
@@ -21,6 +25,9 @@
 - [unresolved-questions.md](unresolved-questions.md) — decisions, access barriers, and publication restrictions.
 - [novels/03-hms-surprise.json](novels/03-hms-surprise.json) — first provisional structured record.
 - [notes/03-hms-surprise.md](notes/03-hms-surprise.md) — first pilot findings, decisions and limitations.
+- [novels/01-master-and-commander.json](novels/01-master-and-commander.json) — second provisional structured record.
+- [notes/01-master-and-commander.md](notes/01-master-and-commander.md) — second pilot findings, targeted verification and model weaknesses.
+- [phase-2-pilot-01-change-manifest.md](phase-2-pilot-01-change-manifest.md) — delta manifest.
 - This handover.
 
 ## Novel inventory
@@ -29,9 +36,9 @@ Publication order checked against bib-norton-2011 (publisher's 21 November 2011 
 
 | ID | Title | Research status | Publication clearance |
 |---|---|---|---|
-| 01-master-and-commander | Master and Commander | Not started — pilot source test done | Not assessed |
+| 01-master-and-commander | Master and Commander | Second provisional pilot complete (partly primary opening, otherwise secondary); review pending | Not cleared |
 | 02-post-captain | Post Captain | Not started | Not assessed |
-| 03-hms-surprise | HMS Surprise | First provisional pilot complete (secondary-derived); review pending | Not cleared |
+| 03-hms-surprise | HMS Surprise | First provisional pilot complete (secondary-derived); accepted by initiator | Not cleared |
 | 04-the-mauritius-command | The Mauritius Command | Not started | Not assessed |
 | 05-desolation-island | Desolation Island | Not started | Not assessed |
 | 06-the-fortune-of-war | The Fortune of War | Not started | Not assessed |
@@ -52,7 +59,7 @@ Publication order checked against bib-norton-2011 (publisher's 21 November 2011 
 
 Outside initial scope: novel 21, *The Final Unfinished Voyage of Jack Aubrey* (US: *21*). Inclusion remains deferred.
 
-One first-pass pilot complete; 19 not started for reconstruction. Source reconnaissance of books 01, 10 and a limited lead for book 15 is not progress on canonical route collection. No novel is baseline-ready or publicly cleared.
+Two first-pass pilots complete; 18 not started for reconstruction. Source reconnaissance of book 10 and a limited lead for book 15 is not progress on canonical route collection. No novel is baseline-ready or publicly cleared.
 
 ## Approved Phase 1 strategy and ongoing decisions
 
@@ -61,18 +68,14 @@ One first-pass pilot complete; 19 not started for reconstruction. Source reconna
 - Treat the antimeridian as a modelling requirement but not a demonstrated feature of book 10; test a genuine case later or use explicitly synthetic geometry in Phase 3.
 - No formal schema adopted yet. Follow pilot JSON and logical model in research-plan.md; change conventions deliberately if book 01 exposes shortcomings.
 
-## Next task
+## Next task (await approval)
 
-**Bounded scope:** Phase 2, second pilot — *Master and Commander* (book 01).
+**Bounded scope:** Phase 2, third pilot — *The Far Side of the World* (book 10).
 
-1. Read inception-brief.md, research-plan.md, this handover, source assessment, source register, unresolved questions and first pilot files.
-2. If primary access is still unavailable, make this explicit. Use the opening sample for claims actually attested there, then independent summaries and chapter/incident references. Focus on dense regional movements, repeated Mediterranean calls, separate vessels and local features. Do not import Horn or King routes.
-3. Produce `research/novels/01-master-and-commander.json` and `research/notes/01-master-and-commander.md`; use the pilot conventions provisionally, flag alterations or model deficiencies rather than silently freezing the schema.
-4. Verify sources and geographic features, validate IDs, links, ordering, repeated calls and legs, update the register, progress and unresolved questions.
-5. Stop at the second-pilot checkpoint and identify the third bounded task (book 10). Keep the first pilot review and whether to approach Tom Horn visible to the initiator. Do not enter Phase 3 before all three pilots are inspected.
+Stop here for the initiator's review; do not undertake book 10 until authorised. If approved, read both earlier pilot records/notes and the protocol and apply the provisional approach to book 10, prioritising uncertain Pacific locations, divergence from intended route and ending, and test whether a real antimeridian crossing is actually established. If not, preserve a separate synthetic test for Phase 3. Do not use the misassigned BookRags book 10 guide. Record model findings without freezing schema until all three pilot reviews. Q-02 (whether to approach Tom Horn following an independent pilot) remains outstanding; no contact or route reuse authorised.
 
-**Constraint:** do not promote a page cited by a secondary source into a primary-attested claim unless the relevant original text was actually read. Do not fill gaps by guessing. Keep permission-sensitive material out of public commits.
+**Constraint:** no source cited by a secondary source is primary-attested unless actually read; do not fill gaps by guessing. Permission-sensitive material is private pending clearance.
 
 ## Installation
 
-The delivery archive contains six files under the intended relative path `research/`, including the unchanged Phase 1 source assessment. Extract at the repository root or merge if local research files have changed. Use the record privately pending publication review. No repository write attempted or performed.
+The second-pilot ZIP is a delta against the accepted archive, containing only three modified and three new files under research/. Extract at repository root if the modified files are still at the accepted baseline; if edited locally, compare/merge rather than overwrite. See manifest for exact paths and baseline hashes. The accepted book 03 JSON, notes and Phase 1 assessment are unchanged and intentionally omitted.

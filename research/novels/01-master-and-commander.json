@@ -1,0 +1,3023 @@
+{
+  "schema_version": "0.1-pilot",
+  "protocol_version": "0.1",
+  "novel": {
+    "id": "01-master-and-commander",
+    "publication_order": 1,
+    "title": "Master and Commander",
+    "research_status": "provisional-secondary-sourced-pilot",
+    "publication_clearance": "not-cleared",
+    "researched_on": "2026-12-24"
+  },
+  "scope": {
+    "principal_actor": "Jack Aubrey",
+    "start": "First scene ashore in Port Mahon, attested in public novel sample.",
+    "end": "Court martial aboard Pompee at Gibraltar; no later voyage asserted.",
+    "coordinate_convention": "WGS 84 latitude and longitude in decimal degrees; all points are geographic feature anchors, not fixes. Null indicates no defensible point or extent.",
+    "ordering": "Narrative/principal travel order; separate prize and Stephen movements in subsidiary tracks. Candidate Leghorn, Genoa and Alexandria entries are explicit unresolved placeholders, not asserted stops. No direct course implied.",
+    "confidence": "Opening sample alone supports primary-attested claims. All later narrative claims secondary-reported; unresolved candidate locations and order explicitly identified. Geo-reference is separate from literary attestation.",
+    "limitations": "No full primary text; secondary summaries conflict or omit local calls. No continuous route, timings or geometry reconstructed. Malta-to-Mahon sequence and exact local features remain open."
+  },
+  "places": [
+    {
+      "id": "port-mahon",
+      "narrative_name": "Port Mahon",
+      "modern_name": "Maó / Mahón, Menorca, Spain",
+      "kind": "port",
+      "description": "Town and harbour on Menorca; common hub for repeated calls. No precise historical wharf or house location.",
+      "geography": {
+        "type": "point",
+        "latitude": 39.89,
+        "longitude": 4.27,
+        "precision": "town-level, postal reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 07701 Mao postal record 4315844, linked to Maó, https://www.geonames.org/postal-codes/4315844",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mahon-roadstead",
+      "narrative_name": "Roadstead/outside Port Mahon",
+      "modern_name": "Approaches to Maó harbour, Menorca",
+      "kind": "offshore-area",
+      "description": "Trial sail and harbour approach; exact position unlocated.",
+      "geography": null
+    },
+    {
+      "id": "western-med",
+      "narrative_name": "Western Mediterranean",
+      "modern_name": "Western Mediterranean Sea",
+      "kind": "sea-region",
+      "description": "Broad narrative theatre only; no point or inferred extent.",
+      "geography": null
+    },
+    {
+      "id": "cagliari",
+      "narrative_name": "Cagliari",
+      "modern_name": "Cagliari, Sardinia, Italy",
+      "kind": "port",
+      "description": "Convoy destination; city reference, not anchorage or precise entry.",
+      "geography": {
+        "type": "point",
+        "latitude": 39.23,
+        "longitude": 9.12,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2525473 (Cagliari), https://www.geonames.org/2525473",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "leghorn",
+      "narrative_name": "Leghorn",
+      "modern_name": "Livorno, Italy",
+      "kind": "port",
+      "description": "Candidate second convoy destination (archived synopsis only); verify whether this movement occurs in text.",
+      "geography": {
+        "type": "point",
+        "latitude": 43.54,
+        "longitude": 10.33,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3174659 (Livorno), https://www.geonames.org/3174659",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "genoa",
+      "narrative_name": "Genoa",
+      "modern_name": "Genova, Italy",
+      "kind": "port",
+      "description": "Candidate admiral rendezvous offshore; conflicting accounts place meeting at Cagliari.",
+      "geography": {
+        "type": "point",
+        "latitude": 44.4,
+        "longitude": 8.94,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3176219 (Genova), https://www.geonames.org/3176219",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "first-cruise-sea",
+      "narrative_name": "First prize cruise",
+      "modern_name": null,
+      "kind": "unlocated-sea-area",
+      "description": "Storm, quarantine encounter and captures; no reliable ship positions.",
+      "geography": null
+    },
+    {
+      "id": "agde",
+      "narrative_name": "Agde",
+      "modern_name": "Agde, France",
+      "kind": "port",
+      "description": "Reported origin of captured merchantman; not a Sophie port call.",
+      "geography": {
+        "type": "point",
+        "latitude": 43.31,
+        "longitude": 3.48,
+        "precision": "commune-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 6424473 (Agde), https://www.geonames.org/6424473",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cape-nao",
+      "narrative_name": "Cape Nao",
+      "modern_name": "Cap de la Nau, Xàbia, Spain",
+      "kind": "cape",
+      "description": "Southern cruise limit; locality reference rather than rounding or exact proximity.",
+      "geography": {
+        "type": "point",
+        "latitude": 38.73,
+        "longitude": 0.23,
+        "precision": "headland-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-mapcarta",
+            "locator": "Cap de la Nau, https://mapcarta.com/17372438",
+            "assertion": "Representative modern feature reference, not a vessel position; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "almoraira",
+      "narrative_name": "Almoraira / Cape Almoraira",
+      "modern_name": "Moraira / Rada de Moraira, Teulada, Spain",
+      "kind": "bay",
+      "description": "Historical alias identifies Moraira; bay/locality reference, not exact fort or landing. Distinction between cape and bay still needs text.",
+      "geography": {
+        "type": "point",
+        "latitude": 38.69,
+        "longitude": 0.14,
+        "precision": "bay/locality-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-mapcarta",
+            "locator": "Rada de Moraira, https://mapcarta.com/17369832",
+            "assertion": "Representative modern feature reference, not a vessel position; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          },
+          {
+            "source_id": "geo-enciclopedia-moraira",
+            "locator": "Moraira entry",
+            "assertion": "Almoraira is a historical alternative name; bay and defensive site described.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spanish-coast",
+      "narrative_name": "Spanish coast watering place and inland country",
+      "modern_name": null,
+      "kind": "unlocated-coastal-area",
+      "description": "Stephen separates on land; no defensible unique beach or inland route.",
+      "geography": null
+    },
+    {
+      "id": "second-cruise-sea",
+      "narrative_name": "Second cruise encounters",
+      "modern_name": null,
+      "kind": "unlocated-sea-area",
+      "description": "Coastal cruise off Spain; positions for individual encounters not established.",
+      "geography": null
+    },
+    {
+      "id": "unnamed-island",
+      "narrative_name": "Island where prisoners left",
+      "modern_name": null,
+      "kind": "unlocated-island",
+      "description": "Reported island without verified name or precise position; not geocoded.",
+      "geography": null
+    },
+    {
+      "id": "eastern-med",
+      "narrative_name": "Eastern Mediterranean",
+      "modern_name": "Eastern Mediterranean Sea",
+      "kind": "sea-region",
+      "description": "Broad area of eastern errand; no precise route, approach or point.",
+      "geography": null
+    },
+    {
+      "id": "alexandria",
+      "narrative_name": "Alexandria",
+      "modern_name": "Al Iskandariyah, Egypt",
+      "kind": "port",
+      "description": "Ordered destination; eastern passage established, actual harbour arrival/landing requires confirmation.",
+      "geography": {
+        "type": "point",
+        "latitude": 31.2,
+        "longitude": 29.92,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 361058 (Alexandria), https://www.geonames.org/361058",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dedaigneuse-area",
+      "narrative_name": "Encounter with Dédaigneuse",
+      "modern_name": null,
+      "kind": "unlocated-sea-area",
+      "description": "Return from eastern passage; exact position unresolved.",
+      "geography": null
+    },
+    {
+      "id": "ciudadela",
+      "narrative_name": "Ciudadela",
+      "modern_name": "Ciutadella de Menorca, Spain",
+      "kind": "port",
+      "description": "Other end of Menorca; municipality reference only.",
+      "geography": {
+        "type": "point",
+        "latitude": 40.0,
+        "longitude": 3.84,
+        "precision": "municipality-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 6533939 (Ciutadella de Menorca), https://www.geonames.org/6533939",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cape-salou",
+      "narrative_name": "Cape Salou",
+      "modern_name": "Cap de Salou, Spain",
+      "kind": "cape",
+      "description": "Coastal encounter locality reported by chapter preview, not a fix.",
+      "geography": {
+        "type": "point",
+        "latitude": 41.05,
+        "longitude": 1.17,
+        "precision": "headland-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-mapcarta",
+            "locator": "Cap de Salou, https://mapcarta.com/18567648",
+            "assertion": "Representative modern feature reference, not a vessel position; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "barcelona",
+      "narrative_name": "Barcelona",
+      "modern_name": "Barcelona, Spain",
+      "kind": "port",
+      "description": "Offshore actions in the vicinity of port; no evidence of entering city.",
+      "geography": {
+        "type": "point",
+        "latitude": 41.39,
+        "longitude": 2.16,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3128760 (Barcelona), https://www.geonames.org/3128760",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "malta",
+      "narrative_name": "Malta",
+      "modern_name": "Maltese Islands, Malta",
+      "kind": "island-group",
+      "description": "Refit and shore experiences; island-group anchor only, dockyard locality not verified.",
+      "geography": {
+        "type": "point",
+        "latitude": 35.92,
+        "longitude": 14.43,
+        "precision": "archipelago-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2562768 (Maltese Islands), https://www.geonames.org/2562768",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "final-coastal-bay",
+      "narrative_name": "Shallow bay (Cabo Roig reported)",
+      "modern_name": null,
+      "kind": "unlocated-coastal-area",
+      "description": "A candidate name appears in one chapter synopsis; same-name headlands exist. No unique historical bay identity confirmed.",
+      "geography": null
+    },
+    {
+      "id": "capture-sea",
+      "narrative_name": "Sophie surrender area",
+      "modern_name": null,
+      "kind": "unlocated-sea-area",
+      "description": "Western Mediterranean capture site; do not substitute historical Speedy position.",
+      "geography": null
+    },
+    {
+      "id": "algeciras-bay",
+      "narrative_name": "Bay of Algeciras",
+      "modern_name": "Bahía de Algeciras / Bay of Gibraltar, Spain / Gibraltar",
+      "kind": "bay",
+      "description": "Bay reference, not exact Desaix anchorage or vessel battle position.",
+      "geography": {
+        "type": "point",
+        "latitude": 36.14,
+        "longitude": -5.4,
+        "precision": "bay-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2411584 (Bay of Gibraltar), https://www.geonames.org/2411584",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "algeciras",
+      "narrative_name": "Algeciras",
+      "modern_name": "Algeciras, Spain",
+      "kind": "town",
+      "description": "Prisoners ashore on western side of the bay; no house or exact landing site.",
+      "geography": {
+        "type": "point",
+        "latitude": 36.13,
+        "longitude": -5.45,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2522013 (Algeciras), https://www.geonames.org/2522013",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gibraltar",
+      "narrative_name": "Gibraltar",
+      "modern_name": "Gibraltar",
+      "kind": "port",
+      "description": "Prisoners on parole and closing court martial; town feature reference only.",
+      "geography": {
+        "type": "point",
+        "latitude": 36.14,
+        "longitude": -5.35,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2411585 (Gibraltar), https://www.geonames.org/2411585",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mahon-chapel",
+      "narrative_name": "Ruined chapel near Mahon",
+      "modern_name": null,
+      "kind": "unlocated-building",
+      "description": "Stephen’s lodging outside town before sailing; north-of-town relation reported, precise site unknown.",
+      "geography": null
+    },
+    {
+      "id": "mahon-hospital",
+      "narrative_name": "Naval hospital at Mahon",
+      "modern_name": null,
+      "kind": "unlocated-building",
+      "description": "Hospital visited by Stephen; precise historical building identity not established.",
+      "geography": null
+    }
+  ],
+  "principal_track": [
+    {
+      "id": "01-mahon-opening",
+      "place_id": "port-mahon",
+      "chapter": 1,
+      "carrier": "ashore",
+      "type": "land-visit",
+      "reader_scale": "regional",
+      "reader_significance": "Music and first meeting; appointment to Sophie",
+      "location_relation": "town; Governor’s House and Crown not precisely located",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "primary-01-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Opening scene at the Governor’s House in Port Mahon; Aubrey receives appointment in town.",
+          "classification": "primary-attested"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 1",
+          "assertion": "First meeting and commission in Mahon.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-mahon-command",
+      "place_id": "port-mahon",
+      "chapter": 1,
+      "carrier": "HMS Sophie",
+      "type": "port-call",
+      "reader_scale": "local",
+      "reader_significance": "First boarding as commander",
+      "location_relation": "in harbour; berth unknown",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 1",
+          "assertion": "Aubrey goes aboard Sophie in Mahon and subsequently returns ashore.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-mahon-trial",
+      "place_id": "mahon-roadstead",
+      "chapter": 2,
+      "carrier": "HMS Sophie",
+      "type": "offshore-passage",
+      "reader_scale": "local",
+      "reader_significance": "Trial of Sophie and guns",
+      "location_relation": "outside harbour, position unknown",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 2",
+          "assertion": "Sophie sails for trials and returns to port.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 2",
+          "assertion": "First trial exposes a problem with armament weight.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-mahon-embark",
+      "place_id": "port-mahon",
+      "chapter": 2,
+      "carrier": "HMS Sophie",
+      "type": "port-call",
+      "reader_scale": "regional",
+      "reader_significance": "Stephen embarks; first convoy departure",
+      "location_relation": "harbour; distinct return after trial",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 2",
+          "assertion": "Returned to harbour; Stephen joins as surgeon; convoy departure for Cagliari.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 2",
+          "assertion": "Ship returns to port before Stephen boards.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-convoy-sea",
+      "place_id": "western-med",
+      "chapter": 3,
+      "carrier": "HMS Sophie",
+      "type": "sea-passage",
+      "reader_scale": "regional",
+      "reader_significance": "First convoy and Stephen’s introduction to sea life",
+      "location_relation": "open sea en route to Sardinia",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 3",
+          "assertion": "Convoy underway.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 3",
+          "assertion": "Convoy sailing.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-algerine-encounter",
+      "place_id": "western-med",
+      "chapter": 4,
+      "carrier": "HMS Sophie",
+      "type": "naval-encounter",
+      "reader_scale": "regional",
+      "reader_significance": "First action while escorting convoy",
+      "location_relation": "sea before convoy destination; position unknown",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 4",
+          "assertion": "Convoy encounter precedes its arrival.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 4",
+          "assertion": "Convoy attacked before arriving at Cagliari.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-cagliari-convoy",
+      "place_id": "cagliari",
+      "chapter": 4,
+      "carrier": "HMS Sophie",
+      "type": "port-or-anchorage",
+      "reader_scale": "regional",
+      "reader_significance": "First convoy completes Sardinian passage",
+      "location_relation": "off port or harbour; exact arrival relation unresolved",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 2",
+          "assertion": "Cagliari named as convoy destination.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 4",
+          "assertion": "Convoy reaches Cagliari.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-01-archive-2007",
+          "locator": "Plot summary (archived 6 March 2007 revision)",
+          "assertion": "Sophie reaches waters off Cagliari.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-candidate-leghorn",
+      "place_id": "leghorn",
+      "chapter": 4,
+      "carrier": "HMS Sophie",
+      "type": "port-or-anchorage",
+      "reader_scale": "regional",
+      "reader_significance": "Possible second escort duty on Italian coast",
+      "location_relation": "candidate only; no proven stop or entry",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "wiki-01-archive-2007",
+          "locator": "Plot summary (archived 6 March 2007 revision)",
+          "assertion": "After Cagliari, synopsis reports an escort to Leghorn.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 4",
+          "assertion": "Account compresses sequence to Cagliari and new orders; no Leghorn visit stated.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-candidate-genoa",
+      "place_id": "genoa",
+      "chapter": 4,
+      "carrier": "HMS Sophie",
+      "type": "rendezvous",
+      "reader_scale": "regional",
+      "reader_significance": "Possible Keith rendezvous before prize cruise",
+      "location_relation": "candidate Genoa roads, not confirmed; alternate Cagliari account",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "wiki-01-archive-2007",
+          "locator": "Plot summary (archived 6 March 2007 revision)",
+          "assertion": "Synopsis locates report to Keith off Genoa.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "bookrags-01",
+          "locator": "Objects preview, Genoa entry",
+          "assertion": "Places meeting with Queenie at Genoa.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 4",
+          "assertion": "Places meeting with Keith and Queenie at Cagliari instead.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-first-cruise",
+      "place_id": "first-cruise-sea",
+      "chapter": 5,
+      "carrier": "HMS Sophie",
+      "type": "sea-passage",
+      "reader_scale": "regional",
+      "reader_significance": "Cruising orders and storm",
+      "location_relation": "unlocated Mediterranean waters",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 5",
+          "assertion": "Gale and plague-vessel encounter precede captures.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 5",
+          "assertion": "New cruise begins with heavy weather.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-aimable-capture",
+      "place_id": "first-cruise-sea",
+      "chapter": 5,
+      "carrier": "HMS Sophie",
+      "type": "naval-encounter",
+      "reader_scale": "regional",
+      "reader_significance": "First prize sent separately to Mahon",
+      "location_relation": "unlocated sea; separate prize crew",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 5",
+          "assertion": "L’Aimable Louise taken and goes separately into Mahon.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 5",
+          "assertion": "First named prize taken during cruise.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-citoyen-capture",
+      "place_id": "first-cruise-sea",
+      "chapter": 5,
+      "carrier": "HMS Sophie",
+      "type": "naval-encounter",
+      "reader_scale": "regional",
+      "reader_significance": "Second prize; Dillon and Stephen aboard",
+      "location_relation": "unlocated encounter; merchant origin at Agde is not position",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 5",
+          "assertion": "Citoyen Durand taken; Stephen goes aboard; Dillon takes prize into Mahon.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 5",
+          "assertion": "Second prize acquired with useful cargo.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-mahon-first-prizes",
+      "place_id": "port-mahon",
+      "chapter": 6,
+      "carrier": "HMS Sophie",
+      "type": "port-call",
+      "reader_scale": "regional",
+      "reader_significance": "First prize cruise ends at home port",
+      "location_relation": "town/harbour; no precise entry",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 6",
+          "assertion": "Jack and Stephen are ashore in Mahon after cruising.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 6",
+          "assertion": "Sophie returns to Mahon.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-cape-nao-cruise",
+      "place_id": "cape-nao",
+      "chapter": 7,
+      "carrier": "HMS Sophie",
+      "type": "offshore-passage",
+      "reader_scale": "regional",
+      "reader_significance": "Southern limit of cruise off eastern Spain",
+      "location_relation": "sighting/vicinity, not a precise rounding",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 7",
+          "assertion": "Cape Nao marks the cruise’s southern reach.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 7",
+          "assertion": "Sophie sails as far as Cape Nao.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-almoraira-action",
+      "place_id": "almoraira",
+      "chapter": 7,
+      "carrier": "HMS Sophie / prize / ashore",
+      "type": "coastal-action",
+      "reader_scale": "local",
+      "reader_significance": "Coastal battery episode and quicksilver prize",
+      "location_relation": "near bay, with boat/prize operation; exact positions unclear",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 7",
+          "assertion": "Almoraira episode: Jack goes ashore while Dillon commands Sophie.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 7",
+          "assertion": "Coastal action at Cape Almoraira.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 13; novel locator 7:221–225",
+          "assertion": "Action near Almoraira identified.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-stephen-separation",
+      "place_id": "spanish-coast",
+      "chapter": 7,
+      "carrier": "HMS Sophie",
+      "type": "offshore-stop",
+      "reader_scale": "local",
+      "reader_significance": "Watering and Stephen’s independent shore journey",
+      "location_relation": "shore vicinity; exact location unverified",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 7",
+          "assertion": "Stephen goes ashore while Sophie proceeds elsewhere.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 7",
+          "assertion": "Maturin visits inland after helping locate water.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-interception",
+      "place_id": "second-cruise-sea",
+      "chapter": 7,
+      "carrier": "HMS Sophie",
+      "type": "naval-encounter",
+      "reader_scale": "regional",
+      "reader_significance": "Sophie diverted from Stephen’s rendezvous",
+      "location_relation": "sea; exact point not located",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 7",
+          "assertion": "Orders lead to interception of American vessel.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 7",
+          "assertion": "San Fiorenzo rendezvous and subsequent American vessel encounter.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-stephen-rejoin",
+      "place_id": "spanish-coast",
+      "chapter": 8,
+      "carrier": "HMS Sophie",
+      "type": "rendezvous",
+      "reader_scale": "local",
+      "reader_significance": "Pick-up of Stephen after independent excursion",
+      "location_relation": "unnamed beach/offshore rendezvous",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 8",
+          "assertion": "Stephen rejoins ship from shore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 14; novel locator 8:255",
+          "assertion": "Recovery of Stephen from shore described.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-first-cacafuego",
+      "place_id": "second-cruise-sea",
+      "chapter": 8,
+      "carrier": "HMS Sophie",
+      "type": "naval-encounter",
+      "reader_scale": "regional",
+      "reader_significance": "Encounter with Cacafuego without engagement",
+      "location_relation": "offshore encounter; exact site not located",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 8",
+          "assertion": "Sophie encounters Cacafuego in disguise, without battle; earlier fleeting sighting mentioned.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 8",
+          "assertion": "Disguised encounter ends without engagement.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-mahon-second-cruise",
+      "place_id": "port-mahon",
+      "chapter": 8,
+      "carrier": "HMS Sophie",
+      "type": "port-call",
+      "reader_scale": "regional",
+      "reader_significance": "Return after Spanish coast cruise; orders east",
+      "location_relation": "town/harbour",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 8",
+          "assertion": "Orders for Alexandria and social events in port.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 8",
+          "assertion": "Explicit return to Mahon before Alexandria orders.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "goodreads-01-ch08",
+          "locator": "Chapter 8 reading thread, opening recap",
+          "assertion": "At Mahon before Alexandria errand.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-eastern-passage",
+      "place_id": "eastern-med",
+      "chapter": 9,
+      "carrier": "HMS Sophie",
+      "type": "sea-crossing",
+      "reader_scale": "regional",
+      "reader_significance": "Long eastward traverse of Mediterranean",
+      "location_relation": "sea route; no individual transit points",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Stephen recounts missed Greek and Egyptian sites and sailing conditions.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 9",
+          "assertion": "Mediterranean traverse follows Alexandria orders.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-alexandria-errand",
+      "place_id": "alexandria",
+      "chapter": 9,
+      "carrier": "HMS Sophie",
+      "type": "transition-gap",
+      "reader_scale": "regional",
+      "reader_significance": "Eastern destination named, actual port call not confirmed",
+      "location_relation": "ordered destination only; whether approached or entered unresolved",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 8",
+          "assertion": "Orders name Alexandria.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Eastern voyage reported but precise arrival omitted.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 8",
+          "assertion": "Orders for Alexandria.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 9",
+          "assertion": "Cross-Mediterranean voyage; no explicit Alexandria arrival.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-dedaigneuse",
+      "place_id": "dedaigneuse-area",
+      "chapter": 9,
+      "carrier": "HMS Sophie",
+      "type": "naval-encounter",
+      "reader_scale": "regional",
+      "reader_significance": "French frigate encounter during passage",
+      "location_relation": "unlocated sea, before return to Mahon",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Encounter and escape before next Mahon arrival.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 14; novel locator 9:285–291",
+          "assertion": "Henry Ellis recovery and related encounter.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-mahon-east-return",
+      "place_id": "port-mahon",
+      "chapter": 9,
+      "carrier": "HMS Sophie",
+      "type": "port-call",
+      "reader_scale": "regional",
+      "reader_significance": "Returns short of water; resumes cruising",
+      "location_relation": "harbour and town",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Sophie returns to Mahon after escape.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 9",
+          "assertion": "Return to Mahon.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-ciudadela-diversion",
+      "place_id": "ciudadela",
+      "chapter": 9,
+      "carrier": "HMS Sophie / ashore",
+      "type": "land-visit",
+      "reader_scale": "local",
+      "reader_significance": "Jack diverts to visit Molly",
+      "location_relation": "port vicinity and shore; exact house unknown",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Jack changes course to Ciudadela and goes ashore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 14; novel locator 9:300–10:302",
+          "assertion": "Ciudadela shore episode.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-cape-salou",
+      "place_id": "cape-salou",
+      "chapter": 10,
+      "carrier": "HMS Sophie",
+      "type": "coastal-action",
+      "reader_scale": "regional",
+      "reader_significance": "Capture on coastal cruise before Barcelona",
+      "location_relation": "reported vicinity; not precise prize location",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "bookrags-01",
+          "locator": "Chapter 10 public preview",
+          "assertion": "Cape Salou named following Ciudadela.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 14; novel locator 10:302",
+          "assertion": "Capture episode in early chapter 10.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-barcelona-first",
+      "place_id": "barcelona",
+      "chapter": 10,
+      "carrier": "HMS Sophie",
+      "type": "offshore-duty",
+      "reader_scale": "regional",
+      "reader_significance": "First offshore encounters with Barcelona boats and prizes",
+      "location_relation": "off Barcelona, not harbour entry",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 10",
+          "assertion": "Barcelona gunboats and privateer episode.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 10",
+          "assertion": "Barcelona boats encounter Sophie during prize cruise.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-barcelona-night",
+      "place_id": "barcelona",
+      "chapter": 10,
+      "carrier": "HMS Sophie",
+      "type": "offshore-passage",
+      "reader_scale": "local",
+      "reader_significance": "Night offshore between encounters",
+      "location_relation": "offshore distance and course not established",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 10",
+          "assertion": "Subsequent offshore interval precedes renewed encounter.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-barcelona-cacafuego",
+      "place_id": "barcelona",
+      "chapter": 10,
+      "carrier": "HMS Sophie",
+      "type": "naval-encounter",
+      "reader_scale": "regional",
+      "reader_significance": "Capture of Cacafuego",
+      "location_relation": "off Barcelona; no exact battle fix",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 10",
+          "assertion": "Second encounter culminating in capture off Barcelona.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 10",
+          "assertion": "Barcelona boats and Cacafuego action.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 15; novel locator 10:325–333",
+          "assertion": "Cacafuego action and its consequences.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-mahon-cacafuego",
+      "place_id": "port-mahon",
+      "chapter": 11,
+      "carrier": "HMS Sophie / Cacafuego",
+      "type": "port-call",
+      "reader_scale": "regional",
+      "reader_significance": "Return with Cacafuego; consequences of victory",
+      "location_relation": "town/harbour; exact carrier during return not established",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "Prize brought back to Mahon; Jack and Stephen ashore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 11",
+          "assertion": "Victory celebrated back at Mahon.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-malta-refit",
+      "place_id": "malta",
+      "chapter": 11,
+      "carrier": "HMS Sophie",
+      "type": "port-or-anchorage",
+      "reader_scale": "regional",
+      "reader_significance": "Refit and crew changes",
+      "location_relation": "Malta, dockyard/harbour not confirmed",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "Refit visit to Malta; Stephen investigates shore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 11",
+          "assertion": "Sophie sent to Malta for refit.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-mahon-packet-departure",
+      "place_id": "port-mahon",
+      "chapter": 11,
+      "carrier": "HMS Sophie",
+      "type": "port-call",
+      "reader_scale": "regional",
+      "reader_significance": "Possible return after Malta; final packet departure",
+      "location_relation": "explicit departure from Mahon in one commentary; transit details omitted",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "After Malta visit, commentary identifies packet escort departure as Mahon.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 11",
+          "assertion": "Reports packet voyage after Malta without naming departure port.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-final-bay",
+      "place_id": "final-coastal-bay",
+      "chapter": 11,
+      "carrier": "HMS Sophie",
+      "type": "coastal-action",
+      "reader_scale": "regional",
+      "reader_significance": "Last coastal diversion while escorting Ventura",
+      "location_relation": "shallow bay, possible Cabo Roig; no coordinate",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "Off shallow bay during packet escort.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 11",
+          "assertion": "Names Cabo Roig as coastal merchantmen locality.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-sophie-surrender",
+      "place_id": "capture-sea",
+      "chapter": 11,
+      "carrier": "HMS Sophie",
+      "type": "forced-displacement",
+      "reader_scale": "regional",
+      "reader_significance": "Loss of Sophie to French squadron",
+      "location_relation": "at sea, exact position not established",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "Sophie captured after packet escort.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 16; novel locator 11:377",
+          "assertion": "Surrender episode.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-algeciras-desaix",
+      "place_id": "algeciras-bay",
+      "chapter": 12,
+      "carrier": "Desaix",
+      "type": "forced-displacement",
+      "reader_scale": "regional",
+      "reader_significance": "Prisoners aboard French captor during first battle",
+      "location_relation": "anchorage in bay; not exact location",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Captives aboard Desaix in Algeciras Bay.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 12",
+          "assertion": "Aboard Desaix during opening battle.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 17; novel locator 12:391–412",
+          "assertion": "Closing captive and battle episodes.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-algeciras-shore",
+      "place_id": "algeciras",
+      "chapter": 12,
+      "carrier": "ashore",
+      "type": "detention",
+      "reader_scale": "local",
+      "reader_significance": "Prisoners disembark on Spanish side",
+      "location_relation": "shore, exact building unknown",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Prisoners put ashore at Algeciras.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 12",
+          "assertion": "Prisoners put ashore before exchange.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-gibraltar-parole",
+      "place_id": "gibraltar",
+      "chapter": 12,
+      "carrier": "ashore / transfer",
+      "type": "land-visit",
+      "reader_scale": "regional",
+      "reader_significance": "Transfer on parole; observe second naval battle",
+      "location_relation": "Gibraltar shore; exact embarkation/transfer method unclear",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Transfer to Gibraltar and witness later battle.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 12",
+          "assertion": "Sent to Gibraltar following release/exchange.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-01",
+          "locator": "Plot section",
+          "assertion": "Prisoners paroled to Gibraltar, observe second battle.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-gibraltar-court",
+      "place_id": "gibraltar",
+      "chapter": 12,
+      "carrier": "HMS Pompee",
+      "type": "book-end",
+      "reader_scale": "local",
+      "reader_significance": "Court martial and acquittal; book ends",
+      "location_relation": "aboard ship at Gibraltar; no onward voyage asserted",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Court martial aboard Pompee.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 17; novel locator 12:391–412",
+          "assertion": "Court martial and verdict.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 12",
+          "assertion": "Book closes with acquittal.",
+          "classification": "secondary-reported"
+        }
+      ]
+    }
+  ],
+  "legs": [
+    {
+      "id": "01-leg-mahon-opening--mahon-command",
+      "from_occurrence_id": "01-mahon-opening",
+      "to_occurrence_id": "01-mahon-command",
+      "mode": "mixed",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 1",
+          "assertion": "Aubrey goes aboard Sophie in Mahon and subsequently returns ashore.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Local movement aboard; not a distinct voyage.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-mahon-command--mahon-trial",
+      "from_occurrence_id": "01-mahon-command",
+      "to_occurrence_id": "01-mahon-trial",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 2",
+          "assertion": "Sophie sails for trials and returns to port.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 2",
+          "assertion": "First trial exposes a problem with armament weight.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Harbour exit for trial; no course.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-mahon-trial--mahon-embark",
+      "from_occurrence_id": "01-mahon-trial",
+      "to_occurrence_id": "01-mahon-embark",
+      "mode": "sea",
+      "continuity": "reported-return",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 2",
+          "assertion": "Returned to harbour; Stephen joins as surgeon; convoy departure for Cagliari.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 2",
+          "assertion": "Ship returns to port before Stephen boards.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Distinct harbour return.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-mahon-embark--convoy-sea",
+      "from_occurrence_id": "01-mahon-embark",
+      "to_occurrence_id": "01-convoy-sea",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 3",
+          "assertion": "Convoy underway.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 3",
+          "assertion": "Convoy sailing.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Convoy leaves Mahon.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-convoy-sea--algerine-encounter",
+      "from_occurrence_id": "01-convoy-sea",
+      "to_occurrence_id": "01-algerine-encounter",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 4",
+          "assertion": "Convoy encounter precedes its arrival.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 4",
+          "assertion": "Convoy attacked before arriving at Cagliari.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Encounter en route; no offshore point.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-algerine-encounter--cagliari-convoy",
+      "from_occurrence_id": "01-algerine-encounter",
+      "to_occurrence_id": "01-cagliari-convoy",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 2",
+          "assertion": "Cagliari named as convoy destination.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 4",
+          "assertion": "Convoy reaches Cagliari.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-01-archive-2007",
+          "locator": "Plot summary (archived 6 March 2007 revision)",
+          "assertion": "Sophie reaches waters off Cagliari.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Destination reported; entry/anchorage unclear.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-cagliari-convoy--candidate-leghorn",
+      "from_occurrence_id": "01-cagliari-convoy",
+      "to_occurrence_id": "01-candidate-leghorn",
+      "mode": "sea",
+      "continuity": "reported-passage-with-conflict",
+      "evidence": [
+        {
+          "source_id": "wiki-01-archive-2007",
+          "locator": "Plot summary (archived 6 March 2007 revision)",
+          "assertion": "After Cagliari, synopsis reports an escort to Leghorn.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 4",
+          "assertion": "Account compresses sequence to Cagliari and new orders; no Leghorn visit stated.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Conditional candidate only; do not draw, Cagliari-only account differs.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-candidate-leghorn--candidate-genoa",
+      "from_occurrence_id": "01-candidate-leghorn",
+      "to_occurrence_id": "01-candidate-genoa",
+      "mode": "sea",
+      "continuity": "reported-passage-with-conflict",
+      "evidence": [
+        {
+          "source_id": "wiki-01-archive-2007",
+          "locator": "Plot summary (archived 6 March 2007 revision)",
+          "assertion": "Synopsis locates report to Keith off Genoa.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "bookrags-01",
+          "locator": "Objects preview, Genoa entry",
+          "assertion": "Places meeting with Queenie at Genoa.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 4",
+          "assertion": "Places meeting with Keith and Queenie at Cagliari instead.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Conditional candidate only; Keith meeting location disputed.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-candidate-genoa--first-cruise",
+      "from_occurrence_id": "01-candidate-genoa",
+      "to_occurrence_id": "01-first-cruise",
+      "mode": "sea",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 5",
+          "assertion": "Gale and plague-vessel encounter precede captures.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 5",
+          "assertion": "New cruise begins with heavy weather.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Orders for cruise known, departure from candidate Genoa or Cagliari not resolved.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-first-cruise--aimable-capture",
+      "from_occurrence_id": "01-first-cruise",
+      "to_occurrence_id": "01-aimable-capture",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 5",
+          "assertion": "L’Aimable Louise taken and goes separately into Mahon.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 5",
+          "assertion": "First named prize taken during cruise.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Capture sequence during same cruise.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-aimable-capture--citoyen-capture",
+      "from_occurrence_id": "01-aimable-capture",
+      "to_occurrence_id": "01-citoyen-capture",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 5",
+          "assertion": "Citoyen Durand taken; Stephen goes aboard; Dillon takes prize into Mahon.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 5",
+          "assertion": "Second prize acquired with useful cargo.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Serial prize captures; no reconstructed circuit.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-citoyen-capture--mahon-first-prizes",
+      "from_occurrence_id": "01-citoyen-capture",
+      "to_occurrence_id": "01-mahon-first-prizes",
+      "mode": "sea",
+      "continuity": "reported-return",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 6",
+          "assertion": "Jack and Stephen are ashore in Mahon after cruising.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 6",
+          "assertion": "Sophie returns to Mahon.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Jack returns; separate prize movements excluded from principal passage.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-mahon-first-prizes--cape-nao-cruise",
+      "from_occurrence_id": "01-mahon-first-prizes",
+      "to_occurrence_id": "01-cape-nao-cruise",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 7",
+          "assertion": "Cape Nao marks the cruise’s southern reach.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 7",
+          "assertion": "Sophie sails as far as Cape Nao.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Eastern Spanish cruise; no track through intervening islands.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-cape-nao-cruise--almoraira-action",
+      "from_occurrence_id": "01-cape-nao-cruise",
+      "to_occurrence_id": "01-almoraira-action",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 7",
+          "assertion": "Almoraira episode: Jack goes ashore while Dillon commands Sophie.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 7",
+          "assertion": "Coastal action at Cape Almoraira.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 13; novel locator 7:221–225",
+          "assertion": "Action near Almoraira identified.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Local operation; exact carrier transfer point and shore excursion unknown.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-almoraira-action--stephen-separation",
+      "from_occurrence_id": "01-almoraira-action",
+      "to_occurrence_id": "01-stephen-separation",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 7",
+          "assertion": "Stephen goes ashore while Sophie proceeds elsewhere.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 7",
+          "assertion": "Maturin visits inland after helping locate water.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Watering stop and Stephen separates.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-stephen-separation--interception",
+      "from_occurrence_id": "01-stephen-separation",
+      "to_occurrence_id": "01-interception",
+      "mode": "sea",
+      "continuity": "reported-deviation",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 7",
+          "assertion": "Orders lead to interception of American vessel.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 7",
+          "assertion": "San Fiorenzo rendezvous and subsequent American vessel encounter.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Sophie goes elsewhere instead of rendezvous.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-interception--stephen-rejoin",
+      "from_occurrence_id": "01-interception",
+      "to_occurrence_id": "01-stephen-rejoin",
+      "mode": "sea",
+      "continuity": "reported-return",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 8",
+          "assertion": "Stephen rejoins ship from shore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 14; novel locator 8:255",
+          "assertion": "Recovery of Stephen from shore described.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Recovery from unnamed shoreline.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-stephen-rejoin--first-cacafuego",
+      "from_occurrence_id": "01-stephen-rejoin",
+      "to_occurrence_id": "01-first-cacafuego",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 8",
+          "assertion": "Sophie encounters Cacafuego in disguise, without battle; earlier fleeting sighting mentioned.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 8",
+          "assertion": "Disguised encounter ends without engagement.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Encounter at sea, no fix.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-first-cacafuego--mahon-second-cruise",
+      "from_occurrence_id": "01-first-cacafuego",
+      "to_occurrence_id": "01-mahon-second-cruise",
+      "mode": "sea",
+      "continuity": "reported-return",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 8",
+          "assertion": "Orders for Alexandria and social events in port.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 8",
+          "assertion": "Explicit return to Mahon before Alexandria orders.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "goodreads-01-ch08",
+          "locator": "Chapter 8 reading thread, opening recap",
+          "assertion": "At Mahon before Alexandria errand.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Return to Mahon.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-mahon-second-cruise--eastern-passage",
+      "from_occurrence_id": "01-mahon-second-cruise",
+      "to_occurrence_id": "01-eastern-passage",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Stephen recounts missed Greek and Egyptian sites and sailing conditions.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 9",
+          "assertion": "Mediterranean traverse follows Alexandria orders.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Long traverse; no interpolation.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-eastern-passage--alexandria-errand",
+      "from_occurrence_id": "01-eastern-passage",
+      "to_occurrence_id": "01-alexandria-errand",
+      "mode": "sea",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 8",
+          "assertion": "Orders name Alexandria.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Eastern voyage reported but precise arrival omitted.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 8",
+          "assertion": "Orders for Alexandria.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 9",
+          "assertion": "Cross-Mediterranean voyage; no explicit Alexandria arrival.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Destination order only; omit from any actual route render unless verified.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-alexandria-errand--dedaigneuse",
+      "from_occurrence_id": "01-alexandria-errand",
+      "to_occurrence_id": "01-dedaigneuse",
+      "mode": "sea",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Encounter and escape before next Mahon arrival.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 14; novel locator 9:285–291",
+          "assertion": "Henry Ellis recovery and related encounter.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Eastern route and whether Alexandria reached not established.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-dedaigneuse--mahon-east-return",
+      "from_occurrence_id": "01-dedaigneuse",
+      "to_occurrence_id": "01-mahon-east-return",
+      "mode": "sea",
+      "continuity": "reported-return",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Sophie returns to Mahon after escape.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 9",
+          "assertion": "Return to Mahon.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Return from eastern journey.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-mahon-east-return--ciudadela-diversion",
+      "from_occurrence_id": "01-mahon-east-return",
+      "to_occurrence_id": "01-ciudadela-diversion",
+      "mode": "sea",
+      "continuity": "reported-deviation",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Jack changes course to Ciudadela and goes ashore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 14; novel locator 9:300–10:302",
+          "assertion": "Ciudadela shore episode.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Deviation for visit; no exact sailing or shore itinerary.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-ciudadela-diversion--cape-salou",
+      "from_occurrence_id": "01-ciudadela-diversion",
+      "to_occurrence_id": "01-cape-salou",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "bookrags-01",
+          "locator": "Chapter 10 public preview",
+          "assertion": "Cape Salou named following Ciudadela.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 14; novel locator 10:302",
+          "assertion": "Capture episode in early chapter 10.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Coastal encounter reported by chapter preview; no exact course.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-cape-salou--barcelona-first",
+      "from_occurrence_id": "01-cape-salou",
+      "to_occurrence_id": "01-barcelona-first",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 10",
+          "assertion": "Barcelona gunboats and privateer episode.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 10",
+          "assertion": "Barcelona boats encounter Sophie during prize cruise.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Proceed along cruise to offshore Barcelona.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-barcelona-first--barcelona-night",
+      "from_occurrence_id": "01-barcelona-first",
+      "to_occurrence_id": "01-barcelona-night",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 10",
+          "assertion": "Subsequent offshore interval precedes renewed encounter.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Distinct interval, not motion to a city point.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-barcelona-night--barcelona-cacafuego",
+      "from_occurrence_id": "01-barcelona-night",
+      "to_occurrence_id": "01-barcelona-cacafuego",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 10",
+          "assertion": "Second encounter culminating in capture off Barcelona.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 10",
+          "assertion": "Barcelona boats and Cacafuego action.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 15; novel locator 10:325–333",
+          "assertion": "Cacafuego action and its consequences.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Second engagement in same coastal area.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-barcelona-cacafuego--mahon-cacafuego",
+      "from_occurrence_id": "01-barcelona-cacafuego",
+      "to_occurrence_id": "01-mahon-cacafuego",
+      "mode": "sea",
+      "continuity": "reported-return",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "Prize brought back to Mahon; Jack and Stephen ashore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 11",
+          "assertion": "Victory celebrated back at Mahon.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Return with prize; ships’ exact paths unknown.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-mahon-cacafuego--malta-refit",
+      "from_occurrence_id": "01-mahon-cacafuego",
+      "to_occurrence_id": "01-malta-refit",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "Refit visit to Malta; Stephen investigates shore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 11",
+          "assertion": "Sophie sent to Malta for refit.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Voyage skipped in commentary; refit establishes end.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-malta-refit--mahon-packet-departure",
+      "from_occurrence_id": "01-malta-refit",
+      "to_occurrence_id": "01-mahon-packet-departure",
+      "mode": "sea",
+      "continuity": "reported-order-with-uncertainty",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "After Malta visit, commentary identifies packet escort departure as Mahon.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 11",
+          "assertion": "Reports packet voyage after Malta without naming departure port.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "One explicit departure from Mahon following Malta; source omits intermediate voyage.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-mahon-packet-departure--final-bay",
+      "from_occurrence_id": "01-mahon-packet-departure",
+      "to_occurrence_id": "01-final-bay",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "Off shallow bay during packet escort.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 11",
+          "assertion": "Names Cabo Roig as coastal merchantmen locality.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Packet duty towards Gibraltar; bay identity unresolved.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-final-bay--sophie-surrender",
+      "from_occurrence_id": "01-final-bay",
+      "to_occurrence_id": "01-sophie-surrender",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "Sophie captured after packet escort.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 16; novel locator 11:377",
+          "assertion": "Surrender episode.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Capture follows diversion; position unknown.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-sophie-surrender--algeciras-desaix",
+      "from_occurrence_id": "01-sophie-surrender",
+      "to_occurrence_id": "01-algeciras-desaix",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Captives aboard Desaix in Algeciras Bay.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 12",
+          "assertion": "Aboard Desaix during opening battle.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 17; novel locator 12:391–412",
+          "assertion": "Closing captive and battle episodes.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Carrier changes at capture; no historical route substituted.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-algeciras-desaix--algeciras-shore",
+      "from_occurrence_id": "01-algeciras-desaix",
+      "to_occurrence_id": "01-algeciras-shore",
+      "mode": "mixed",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Prisoners put ashore at Algeciras.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 12",
+          "assertion": "Prisoners put ashore before exchange.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Disembarkation; no exact landing.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-algeciras-shore--gibraltar-parole",
+      "from_occurrence_id": "01-algeciras-shore",
+      "to_occurrence_id": "01-gibraltar-parole",
+      "mode": "mixed",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Transfer to Gibraltar and witness later battle.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 12",
+          "assertion": "Sent to Gibraltar following release/exchange.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-01",
+          "locator": "Plot section",
+          "assertion": "Prisoners paroled to Gibraltar, observe second battle.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Transfer across/around bay; method not established.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "01-leg-gibraltar-parole--gibraltar-court",
+      "from_occurrence_id": "01-gibraltar-parole",
+      "to_occurrence_id": "01-gibraltar-court",
+      "mode": "mixed",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Court martial aboard Pompee.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 17; novel locator 12:391–412",
+          "assertion": "Court martial and verdict.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 12",
+          "assertion": "Book closes with acquittal.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Local transfer to court ship; no subsequent route.",
+      "shaping_geometry": null
+    }
+  ],
+  "subsidiary_tracks": [
+    {
+      "id": "01-stephen-mahon-opening",
+      "actor": "Stephen Maturin",
+      "diverges_from": null,
+      "rejoins_at": "01-mahon-embark",
+      "sequence": [
+        {
+          "id": "01-stephen-chapel",
+          "place_id": "mahon-chapel",
+          "type": "land-visit",
+          "location_relation": "unlocated lodging near town",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 2",
+              "assertion": "Stephen lodges in ruined chapel.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "01-stephen-hospital",
+          "place_id": "mahon-hospital",
+          "type": "land-visit",
+          "location_relation": "unlocated hospital",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 2",
+              "assertion": "Stephen visits naval hospital.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "01-stephen-embark",
+          "place_id": "port-mahon",
+          "type": "rendezvous",
+          "location_relation": "joins Sophie in harbour",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 2",
+              "assertion": "Stephen joins Sophie.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 2",
+          "assertion": "Stephen ashore while Jack makes trial sail.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Partial branch before embarkation. Relative order of chapel/hospital details is provisional; no street-level route."
+    },
+    {
+      "id": "01-aimable-prize",
+      "actor": "L’Aimable Louise and prize crew",
+      "diverges_from": "01-aimable-capture",
+      "rejoins_at": null,
+      "sequence": [
+        {
+          "id": "01-aimable-depart",
+          "place_id": "first-cruise-sea",
+          "type": "departure",
+          "location_relation": "capture site unknown",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 5",
+              "assertion": "Prize sent separately toward Mahon.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "01-aimable-destination",
+          "place_id": "port-mahon",
+          "type": "port-arrival",
+          "location_relation": "Mahon arrival reported; precise landing not known",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 5",
+              "assertion": "Prize goes into Mahon with an officer and crew.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 5",
+          "assertion": "Prize dispatched separately.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Not Jack’s voyage. Arrival reported by commentary; exact timing and reunion not established."
+    },
+    {
+      "id": "01-citoyen-prize",
+      "actor": "James Dillon and Stephen Maturin aboard Citoyen Durand",
+      "diverges_from": "01-citoyen-capture",
+      "rejoins_at": "01-mahon-first-prizes",
+      "sequence": [
+        {
+          "id": "01-citoyen-depart",
+          "place_id": "first-cruise-sea",
+          "type": "departure",
+          "location_relation": "separation at unlocated capture",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 5",
+              "assertion": "Stephen goes aboard; Dillon takes charge.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "01-citoyen-destination",
+          "place_id": "port-mahon",
+          "type": "port-arrival",
+          "location_relation": "Mahon arrival reported, exact passage unverified",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 5",
+              "assertion": "Dillon takes prize into Mahon.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "01-stephen-mahon-reunion",
+          "place_id": "port-mahon",
+          "type": "rendezvous",
+          "location_relation": "Stephen with Jack again in town",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 6",
+              "assertion": "Jack and Stephen in Mahon.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 5",
+          "assertion": "Prize movement distinct from Sophie.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 6",
+          "assertion": "Stephen back with Jack in Mahon.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Rejoin marks Stephen’s reported reunion with Jack, not proof of the precise moment the prize or Dillon arrived."
+    },
+    {
+      "id": "01-stephen-spanish-shore",
+      "actor": "Stephen Maturin",
+      "diverges_from": "01-stephen-separation",
+      "rejoins_at": "01-stephen-rejoin",
+      "sequence": [
+        {
+          "id": "01-stephen-inland",
+          "place_id": "spanish-coast",
+          "type": "land-visit",
+          "location_relation": "unlocated walk inland in Catalonia (reported)",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 7",
+              "assertion": "Stephen leaves ship for land excursion.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "logan-01",
+              "locator": "28 November 2011, chapter 7",
+              "assertion": "Walks inland.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "01-stephen-rendezvous-gap",
+          "place_id": null,
+          "type": "journey-gap",
+          "location_relation": "return route and delay not established",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 7",
+              "assertion": "Sophie called away from original meeting.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 8",
+              "assertion": "Stephen picked up after absence.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "01-stephen-beach",
+          "place_id": "spanish-coast",
+          "type": "rendezvous",
+          "location_relation": "unlocated beach; recovery",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "Master and Commander, chapter 8",
+              "assertion": "Stephen rejoins.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 14; novel locator 8:255",
+              "assertion": "Beach recovery episode.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 7",
+          "assertion": "Stephen ashore while Sophie diverted.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 8",
+          "assertion": "Reunited.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Do not geocode inland journey or imply he followed Sophie."
+    },
+    {
+      "id": "01-prisoners-island",
+      "actor": "Prisoners transferred from Sophie",
+      "diverges_from": "01-interception",
+      "rejoins_at": null,
+      "sequence": [
+        {
+          "id": "01-prisoners-island-reported",
+          "place_id": "unnamed-island",
+          "type": "disembarkation",
+          "location_relation": "unnamed island; method and exact timing unresolved",
+          "evidence": [
+            {
+              "source_id": "goodreads-01-ch08",
+              "locator": "Chapter 8 reading thread, opening recap",
+              "assertion": "Prisoners had been left on an island before return to Mahon.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 7",
+          "assertion": "Sophie receives prisoners during diversion.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "goodreads-01-ch08",
+          "locator": "Chapter 8 reading thread, opening recap",
+          "assertion": "Island episode recounted while in Mahon.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Low confidence branch: actors disembarked; whether Jack personally went ashore, island identity and exact ordering relative to other chapter 7–8 events remain unresolved."
+    }
+  ],
+  "incidents": [
+    {
+      "id": "01-governors-house",
+      "place_id": "port-mahon",
+      "anchor_occurrence_id": "01-mahon-opening",
+      "description": "Concert at Governor’s House; exact building site not established.",
+      "evidence": [
+        {
+          "source_id": "primary-01-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Port Mahon opening at Governor’s House.",
+          "classification": "primary-attested"
+        }
+      ]
+    },
+    {
+      "id": "01-crown",
+      "place_id": "port-mahon",
+      "anchor_occurrence_id": "01-mahon-opening",
+      "description": "Crown inn, local setting; exact address not identified.",
+      "evidence": [
+        {
+          "source_id": "primary-01-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Aubrey at Crown in opening sample.",
+          "classification": "primary-attested"
+        }
+      ]
+    },
+    {
+      "id": "01-convoy-action",
+      "place_id": "western-med",
+      "anchor_occurrence_id": "01-algerine-encounter",
+      "description": "Algerine vessel encounter while escorting convoy; not a call at Algiers.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 4",
+          "assertion": "Encounter during convoy.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-plague-felucca",
+      "place_id": "first-cruise-sea",
+      "anchor_occurrence_id": "01-first-cruise",
+      "description": "Felucca encountered during cruise; reported origin is not a visited place.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 5",
+          "assertion": "Felucca suspected of plague.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-almoraira-fort",
+      "place_id": "almoraira",
+      "anchor_occurrence_id": "01-almoraira-action",
+      "description": "Battery and prize episode; exact historical battery, shore landing and carrier positions unverified.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 13; novel locator 7:221–225",
+          "assertion": "Almoraira action.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 7",
+          "assertion": "Local operation.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-spanish-water",
+      "place_id": "spanish-coast",
+      "anchor_occurrence_id": "01-stephen-separation",
+      "description": "Watering and shore departure; watering source not identified.",
+      "evidence": [
+        {
+          "source_id": "logan-01",
+          "locator": "28 November 2011, chapter 7",
+          "assertion": "Stephen shows watering location and walks inland.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-dedaigneuse-recovery",
+      "place_id": "dedaigneuse-area",
+      "anchor_occurrence_id": "01-dedaigneuse",
+      "description": "Henry Ellis recovered during encounter; no precise location.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 14; novel locator 9:285–291",
+          "assertion": "Encounter and rescue.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-ciudadela-visit",
+      "place_id": "ciudadela",
+      "anchor_occurrence_id": "01-ciudadela-diversion",
+      "description": "Personal visit ashore; house not identified.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Jack makes diversion and visits ashore.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-cacafuego-action",
+      "place_id": "barcelona",
+      "anchor_occurrence_id": "01-barcelona-cacafuego",
+      "description": "Decisive encounter and subsequent return with prize. Exact point near Barcelona unknown.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 10",
+          "assertion": "Offshore engagement with Cacafuego.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 15; novel locator 10:325–333",
+          "assertion": "Cacafuego action.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-malta-shore",
+      "place_id": "malta",
+      "anchor_occurrence_id": "01-malta-refit",
+      "description": "Stephen’s natural-history excursion on Malta; specific shoreline not verified.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "Stephen collects natural-history specimens at Malta.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-first-algeciras",
+      "place_id": "algeciras-bay",
+      "anchor_occurrence_id": "01-algeciras-desaix",
+      "description": "First engagement seen by prisoners aboard captor in bay; battle geography not plotted.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Captives witness the battle.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-second-algeciras",
+      "place_id": "gibraltar",
+      "anchor_occurrence_id": "01-gibraltar-parole",
+      "description": "Later battle observed from Gibraltar, not a voyage by Jack through the Strait.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Witnesses later battle after transfer.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-01",
+          "locator": "Plot section",
+          "assertion": "Second engagement observed from Gibraltar.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-pompee-court",
+      "place_id": "gibraltar",
+      "anchor_occurrence_id": "01-gibraltar-court",
+      "description": "Court martial aboard Pompee at Gibraltar; no later travel established.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Court aboard Pompee.",
+          "classification": "secondary-reported"
+        }
+      ]
+    }
+  ],
+  "non_travel_references": [
+    {
+      "id": "01-gibraltar-prior",
+      "name": "Gibraltar (earlier reference)",
+      "category": "retrospective",
+      "reason": "Earlier mentions in opening are not occurrences; closing actual visit separately recorded.",
+      "evidence": [
+        {
+          "source_id": "primary-01-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Opening sample refers to prior naval experience.",
+          "classification": "primary-attested"
+        }
+      ]
+    },
+    {
+      "id": "01-gulf-lions",
+      "name": "Gulf of Lions / Adriatic",
+      "category": "retrospective-or-context",
+      "reason": "Opening mentions not evidence of current travel or a transit waypoint.",
+      "evidence": [
+        {
+          "source_id": "primary-01-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Opening refers to other maritime areas in conversation/background.",
+          "classification": "primary-attested"
+        }
+      ]
+    },
+    {
+      "id": "01-agde-origin",
+      "name": "Agde",
+      "category": "other-vessel-origin",
+      "reason": "Citoyen Durand reported from Agde; no Sophie port arrival implied.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 5",
+          "assertion": "Merchantman had left Agde.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-tangier",
+      "name": "Tangier",
+      "category": "other-vessel-origin",
+      "reason": "Possible origin of plague felucca; neither a confirmed origin nor Jack’s port call.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 5",
+          "assertion": "Felucca associated with Tangier.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-algiers",
+      "name": "Algiers",
+      "category": "disguise-or-context",
+      "reason": "Algerine identity and later disguise claim do not establish visits.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 4",
+          "assertion": "Algerine encounter.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 8",
+          "assertion": "Disguise during encounter.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-greece-egypt",
+      "name": "Classical sites of Greece and Egypt",
+      "category": "not-visited",
+      "reason": "Stephen regrets missed opportunities; do not create individual shore visits.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Stephen records sites he did not get to visit.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-ionian",
+      "name": "Ionian Sea",
+      "category": "context-not-fix",
+      "reason": "Reference to Ionian wind does not establish specific sea-region boundary transit or position.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Stephen describes Ionian breeze.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-alexandria-ordered",
+      "name": "Alexandria",
+      "category": "ordered-not-confirmed",
+      "reason": "Eastern errand actual arrival not yet attested; candidate placeholder on principal record must not render as confirmed call.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 8",
+          "assertion": "Orders for Alexandria.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 9",
+          "assertion": "Eastward voyage and return, no explicit arrival in commentary.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-gibraltar-intent",
+      "name": "Gibraltar (Ventura destination)",
+      "category": "ordered-not-completed-by-Sophie",
+      "reason": "Packet escort ordered for Gibraltar; Sophie captured before arrival. Jack subsequently arrives as prisoner/parolee.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 11",
+          "assertion": "Gibraltar escort order and capture.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Later transfer to Gibraltar.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-strait",
+      "name": "Strait of Gibraltar",
+      "category": "observed-not-traversed",
+      "reason": "Closing second action observed from land; do not add an offshore crossing by Jack.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "Master and Commander, chapter 12",
+          "assertion": "Later battle observed after release.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "01-historical-comparator",
+      "name": "HMS Speedy / historical actions",
+      "category": "historical-analogue",
+      "reason": "Real-world track and dates are not evidence of fictional movement.",
+      "evidence": [
+        {
+          "source_id": "gunroom-seltzer",
+          "locator": "Master and Commander section",
+          "assertion": "Chronology distinguishes historical and fictional events.",
+          "classification": "secondary-reported"
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
-  "register_version": "0.2",
+  "register_version": "0.3",
   "research_protocol_version": "0.1",
   "as_of": "2026-12-24",
-  "phase": "Phase 2 — first pilot, HMS Surprise",
-  "scope_note": "Phase 1 retained; Phase 2 additions document actual book 03 consultation and per-feature geographic references. Source rights remain separately assessed; working record not cleared for publication.",
+  "phase": "Phase 2 — second pilot checkpoint (books 03 and 01)",
+  "scope_note": "Phase 1 retained; Phase 2 additions document actual book 03 consultation and per-feature geographic references. Source rights remain separately assessed; working record not cleared for publication. Book 01 chapter sources and individual geographic references added; no specialist routes imported; full primary text not accessed.",
   "sources": [
     {
       "id": "bib-norton-2011",
@@ -61,13 +61,14 @@
       "type": "primary_novel_sample",
       "url": "https://www.perlego.com/book/670133/master-and-commander-pdf",
       "version": "HarperCollins ebook (2011), ISBN 9780007429288",
-      "accessed_on": "2026-12-23",
-      "access_status": "public sample read; full subscription access not tested",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public opening sample re-read; full subscription not accessed.",
       "consulted_locators": [
-        "Chapter One, opening at Port Mahon"
+        "Chapter One, opening at Port Mahon",
+        "Chapter One public sample, Governor’s House, Crown and appointment scenes"
       ],
       "coverage": "Master and Commander",
-      "assessment": "Actual novel excerpt anchors the opening; cannot establish the full Mediterranean itinerary.",
+      "assessment": "Actual novel excerpt anchors the opening; cannot establish the full Mediterranean itinerary. Book 01 second pilot: Primary only for actually readable opening. Full text not accessed.",
       "rights": {
         "known_terms": "Copyrighted novel; Perlego subscription platform, no open corpus or redistribution grant identified.",
         "permission_status": "Sample consultation only. Full authorized access and any automation requirements unresolved.",
@@ -77,7 +78,8 @@
         "Primary literary work; all secondary descriptions ultimately refer to it."
       ],
       "phase1_use": "consulted_for_assessment",
-      "additional_urls": []
+      "additional_urls": [],
+      "phase2_use": "consulted_book_01"
     },
     {
       "id": "primary-03-sample",
@@ -138,13 +140,14 @@
       "type": "general_narrative_summary",
       "url": "https://en.wikipedia.org/wiki/Master_and_Commander",
       "version": "Live article; exact revision not captured",
-      "accessed_on": "2026-12-23",
-      "access_status": "public article read",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public article revisited.",
       "consulted_locators": [
-        "Plot or Plot summary section"
+        "Plot or Plot summary section",
+        "Plot section, closing Algeciras and Gibraltar"
       ],
       "coverage": "Novel 01",
-      "assessment": "Broad Mediterranean setting, opening and closing locations, but cruise details compressed.",
+      "assessment": "Broad Mediterranean setting, opening and closing locations, but cruise details compressed. Book 01 second pilot: Closing parole and observation corroborate broad sequence; no exact locations. Source independence uncertain.",
       "rights": {
         "known_terms": "Wikipedia text generally CC BY-SA 4.0 (and often GFDL); see https://en.wikipedia.org/wiki/Wikipedia:Copyrights. Underlying novel rights are separate.",
         "permission_status": "Consult for brief original claim-level observations. Do not copy plot prose; review applicable attribution/share-alike and downstream publication rights.",
@@ -154,7 +157,8 @@
         "Editorial sources and dependencies of individual plot claims have not been established; don't assume independent corroboration."
       ],
       "phase1_use": "sampled_narrative",
-      "additional_urls": []
+      "additional_urls": [],
+      "phase2_use": "consulted_book_01"
     },
     {
       "id": "wiki-03",
@@ -241,15 +245,16 @@
       "type": "commercial_study_guide",
       "url": "https://www.supersummary.com/master-and-commander/summary/",
       "version": "Guide identifies 1990 W. W. Norton edition; current site",
-      "accessed_on": "2026-12-23",
+      "accessed_on": "2026-12-24",
       "access_status": "public overview and limited chapter sample read; later material gated",
       "consulted_locators": [
         "Plot Summary",
         "Chapters 1–2 sample",
-        "Chapters 3–4 sample (blurred/gated after opening)"
+        "Chapters 3–4 sample (blurred/gated after opening)",
+        "Public plot overview re-read"
       ],
       "coverage": "Novel 01",
-      "assessment": "Independent-looking account, but lacks complete port sequence. Edition attribution useful; no complete free chapter guide verified.",
+      "assessment": "Independent-looking account, but lacks complete port sequence. Edition attribution useful; no complete free chapter guide verified. Book 01 second pilot: Broad capture and release account compresses Algeciras shore stage; chapter guide not reliably fully accessible; no gated text admitted.",
       "rights": {
         "known_terms": "All rights reserved; subscriber content and site terms apply.",
         "permission_status": "Limited public consultation only; no copying or subscription bypass.",
@@ -262,7 +267,8 @@
       "additional_urls": [
         "https://www.supersummary.com/master-and-commander/chapters-1-2-summary/",
         "https://www.supersummary.com/master-and-commander/chapters-3-4-summary/"
-      ]
+      ],
+      "phase2_use": "consulted_book_01"
     },
     {
       "id": "schuyler-bill",
@@ -272,16 +278,17 @@
       "url": "https://www.patrickobrian.com/butchers%20bill.pdf",
       "version": "2006; 286-page PDF; Norton paperback pagination explained in front matter",
       "accessed_on": "2026-12-24",
-      "access_status": "Public PDF, book 03 section read",
+      "access_status": "Public PDF; book 03 and selected book 01 sections consulted.",
       "consulted_locators": [
         "Title page / introduction pp. 4–8",
         "Novel 01 pp. 10–17, especially p. 13 (ch. 7:221–225)",
         "Novel 03 pp. 41, 47 (ch. 5–6, 11)",
         "Novel 10 pp. 128–134, especially pp. 129–131 (ch. 4–6)",
-        "Novel 03, printed PDF pp. 39–47; chapter and novel page locators where relevant"
+        "Novel 03, printed PDF pp. 39–47; chapter and novel page locators where relevant",
+        "Book 01 selected printed pp. 12–17, 23; especially p. 13 (7:221–225), p. 14 (8:255, 9:285–291, 9:300–10:302), p. 15 (10:325–333), pp. 16–17 (11:377; chapter 12 closing)"
       ],
       "coverage": "20 completed novels and unfinished 21st; selected incident coverage",
-      "assessment": "High value incident-finding aid with chapter/page references. Includes recollections, other ships and events not involving principal pair. Not continuous voyage log; claims and locator pagination must be checked. Phase 2: Useful for Port Vendres, Garden House and shipboard episodes; p. 46 incorrectly or ambiguously reports Bombay after the engagement, contrary to consecutive chapter commentary and general synopsis. Page 47 prints an anomalous 11:237 for the closing reunion, so do not assume that locator is accurate.",
+      "assessment": "High value incident-finding aid with chapter/page references. Includes recollections, other ships and events not involving principal pair. Not continuous voyage log; claims and locator pagination must be checked. Phase 2: Useful for Port Vendres, Garden House and shipboard episodes; p. 46 incorrectly or ambiguously reports Bombay after the engagement, contrary to consecutive chapter commentary and general synopsis. Page 47 prints an anomalous 11:237 for the closing reunion, so do not assume that locator is accurate. Book 01 second pilot: Incident anchors and chapter locators useful, not continuous itinerary; printed locator range around chapter 11 may contain a pagination anomaly.",
       "rights": {
         "known_terms": "Copyright 2006 Michael R. Schuyler; all rights reserved on title page.",
         "permission_status": "Reference narrowly with attribution, no wholesale extraction; permission needed before adapting curated index. Full text verification still required for primary-attested status.",
@@ -292,7 +299,7 @@
       ],
       "phase1_use": "sampled_narrative",
       "additional_urls": [],
-      "phase2_use": "consulted_book_03"
+      "phase2_use": "consulted_books_03_and_01"
     },
     {
       "id": "press-gang",
@@ -302,7 +309,7 @@
       "url": "https://vappleman.wordpress.com/",
       "version": "Blog posts dated 2014–2024 in sample",
       "accessed_on": "2026-12-24",
-      "access_status": "All eleven public chapter commentaries retrieved and consulted for book 03",
+      "access_status": "All 11 book 03 and 12 book 01 public chapter commentaries retrieved and consulted.",
       "consulted_locators": [
         "HMS Surprise — Chapter Five (17 Dec 2014)",
         "HMS Surprise — Chapter Eleven (24 Mar 2022)",
@@ -317,10 +324,22 @@
         "HMS Surprise, chapter 8: https://vappleman.wordpress.com/2022/02/25/hms-surprise-chapter-8/",
         "HMS Surprise, chapter 9: https://vappleman.wordpress.com/2022/02/26/hms-surprise-chapter-nine/",
         "HMS Surprise, chapter 10: https://vappleman.wordpress.com/2022/03/06/hms-surprise-chapter-ten/",
-        "HMS Surprise, chapter 11: https://vappleman.wordpress.com/2022/03/24/hms-surprise-chapter-eleven/"
+        "HMS Surprise, chapter 11: https://vappleman.wordpress.com/2022/03/24/hms-surprise-chapter-eleven/",
+        "Master and Commander, chapter 1: https://vappleman.wordpress.com/2014/06/30/master-and-commander-chapter-one/",
+        "Master and Commander, chapter 2: https://vappleman.wordpress.com/2014/07/02/master-and-commander-chapter-2/",
+        "Master and Commander, chapter 3: https://vappleman.wordpress.com/2014/07/03/master-and-commander-chapter-three/",
+        "Master and Commander, chapter 4: https://vappleman.wordpress.com/2014/07/05/master-and-commander-chapter-four/",
+        "Master and Commander, chapter 5: https://vappleman.wordpress.com/2014/07/07/master-and-commander-chapter-five/",
+        "Master and Commander, chapter 6: https://vappleman.wordpress.com/2014/07/08/master-and-commander-chapter-six/",
+        "Master and Commander, chapter 7: https://vappleman.wordpress.com/2014/07/10/master-and-commander-chapter-seven/",
+        "Master and Commander, chapter 8: https://vappleman.wordpress.com/2014/07/12/master-and-commander-chapter-eight/",
+        "Master and Commander, chapter 9: https://vappleman.wordpress.com/2014/07/16/master-and-commander-chapter-9/",
+        "Master and Commander, chapter 10: https://vappleman.wordpress.com/2014/07/16/master-and-commander-chapter-ten/",
+        "Master and Commander, chapter 11: https://vappleman.wordpress.com/2014/07/24/master-and-commander-chapter-eleven/",
+        "Master and Commander, chapter 12: https://vappleman.wordpress.com/2014/07/27/master-and-commander-chapter-twelve/"
       ],
-      "coverage": "All 11 chapters of book 03 confirmed; sample in book 07, rest of series unaudited",
-      "assessment": "Useful chronological close reading and distinction of scene/mention; ch. 5 is especially rich in incident geography. Narrative commentary, not authoritative coordinate source. Home page did not establish coverage for book 10. Phase 2: Primary practical research source for this pilot, with strong local detail and ordered episode references. No full primary-text verification; individual omissions and interpretations possible.",
+      "coverage": "All chapters of books 01 and 03 confirmed; book 07 sample; rest unaudited.",
+      "assessment": "Useful chronological close reading and distinction of scene/mention; ch. 5 is especially rich in incident geography. Narrative commentary, not authoritative coordinate source. Home page did not establish coverage for book 10. Phase 2: Primary practical research source for this pilot, with strong local detail and ordered episode references. No full primary-text verification; individual omissions and interpretations possible. Book 01 second pilot: All 12 chapters consulted; good local/narrative episodes, but skips convoy destinations and Malta return details; does not establish complete track.",
       "rights": {
         "known_terms": "No reuse license verified; may contain novel excerpts and third-party illustrations.",
         "permission_status": "Cite individual original observations, do not reproduce text or images.",
@@ -341,9 +360,21 @@
         "https://vappleman.wordpress.com/2022/02/21/hms-surprise-chapter-seven/",
         "https://vappleman.wordpress.com/2022/02/25/hms-surprise-chapter-8/",
         "https://vappleman.wordpress.com/2022/02/26/hms-surprise-chapter-nine/",
-        "https://vappleman.wordpress.com/2022/03/06/hms-surprise-chapter-ten/"
+        "https://vappleman.wordpress.com/2022/03/06/hms-surprise-chapter-ten/",
+        "https://vappleman.wordpress.com/2014/06/30/master-and-commander-chapter-one/",
+        "https://vappleman.wordpress.com/2014/07/02/master-and-commander-chapter-2/",
+        "https://vappleman.wordpress.com/2014/07/03/master-and-commander-chapter-three/",
+        "https://vappleman.wordpress.com/2014/07/05/master-and-commander-chapter-four/",
+        "https://vappleman.wordpress.com/2014/07/07/master-and-commander-chapter-five/",
+        "https://vappleman.wordpress.com/2014/07/08/master-and-commander-chapter-six/",
+        "https://vappleman.wordpress.com/2014/07/10/master-and-commander-chapter-seven/",
+        "https://vappleman.wordpress.com/2014/07/12/master-and-commander-chapter-eight/",
+        "https://vappleman.wordpress.com/2014/07/16/master-and-commander-chapter-9/",
+        "https://vappleman.wordpress.com/2014/07/16/master-and-commander-chapter-ten/",
+        "https://vappleman.wordpress.com/2014/07/24/master-and-commander-chapter-eleven/",
+        "https://vappleman.wordpress.com/2014/07/27/master-and-commander-chapter-twelve/"
       ],
-      "phase2_use": "consulted_book_03"
+      "phase2_use": "consulted_books_03_and_01"
     },
     {
       "id": "corey-03",
@@ -381,10 +412,11 @@
       "access_status": "Public chronology revisited",
       "consulted_locators": [
         "Introduction; Master and Commander; HMS Surprise; From The Surgeon's Mate to The Commodore",
-        "HMS Surprise section, blockade, Cape Town bypass and chronology caveats"
+        "HMS Surprise section, blockade, Cape Town bypass and chronology caveats",
+        "Master and Commander section re-read, historical/fictional sequence distinctions"
       ],
       "coverage": "Series-level historical chronology; later stretch grouped",
-      "assessment": "Useful discriminator between fictional order and real dates; acknowledges contradictions. Not granular route evidence. Explicitly differentiates historical dates from fiction. Phase 2: Distinguishes historical comparator and fictional events. Return Cape passage only an inference; England in 1806 is from retrospective evidence, not closing book scene.",
+      "assessment": "Useful discriminator between fictional order and real dates; acknowledges contradictions. Not granular route evidence. Explicitly differentiates historical dates from fiction. Phase 2: Distinguishes historical comparator and fictional events. Return Cape passage only an inference; England in 1806 is from retrospective evidence, not closing book scene. Book 01 second pilot: Historical parallels and fictional chronology differ; no actual Speedy track adopted.",
       "rights": {
         "known_terms": "No reuse license verified.",
         "permission_status": "Consult narrowly; no wholesale reproduction.",
@@ -395,7 +427,7 @@
       ],
       "phase1_use": "sampled_narrative",
       "additional_urls": [],
-      "phase2_use": "consulted_book_03"
+      "phase2_use": "consulted_books_03_and_01"
     },
     {
       "id": "bookrags-10",
@@ -604,10 +636,21 @@
         "GeoNames 1264187 (Malabar Hill, HLL), https://www.geonames.org/1264187/malabar-hill.html",
         "GeoNames 1275004 (Kolkata, PPLA), https://www.geonames.org/1275004/kolkata.html",
         "GeoNames 2510529 (Tenerife, ISL), https://www.geonames.org/2510529/tenerife.html",
-        "GeoNames 2266874 (Ilha da Madeira, ISL), https://www.geonames.org/2266874/ilha-da-madeira.html"
+        "GeoNames 2266874 (Ilha da Madeira, ISL), https://www.geonames.org/2266874/ilha-da-madeira.html",
+        "GeoNames 2525473 (Cagliari), https://www.geonames.org/2525473",
+        "GeoNames 3174659 (Livorno), https://www.geonames.org/3174659",
+        "GeoNames 3176219 (Genova), https://www.geonames.org/3176219",
+        "GeoNames 6424473 (Agde), https://www.geonames.org/6424473",
+        "GeoNames 361058 (Alexandria), https://www.geonames.org/361058",
+        "GeoNames 6533939 (Ciutadella de Menorca), https://www.geonames.org/6533939",
+        "GeoNames 3128760 (Barcelona), https://www.geonames.org/3128760",
+        "GeoNames 2562768 (Maltese Islands), https://www.geonames.org/2562768",
+        "GeoNames 2411584 (Bay of Gibraltar), https://www.geonames.org/2411584",
+        "GeoNames 2522013 (Algeciras), https://www.geonames.org/2522013",
+        "GeoNames 2411585 (Gibraltar), https://www.geonames.org/2411585"
       ],
       "coverage": "Global, settlements and physical features",
-      "assessment": "Good standard WGS84 candidate; homonyms demonstrably dangerous. Use feature IDs/class, point precision and local context, not first name match. Phase 2: Individual feature identifiers/locators in pilot; coordinates rounded to hundredths of a degree for reference anchors. Mahon uses linked town coordinate from postcode record; Port Vendres commune; other classes noted. No ship fix implied.",
+      "assessment": "Good standard WGS84 candidate; homonyms demonstrably dangerous. Use feature IDs/class, point precision and local context, not first name match. Phase 2: Individual feature identifiers/locators in pilot; coordinates rounded to hundredths of a degree for reference anchors. Mahon uses linked town coordinate from postcode record; Port Vendres commune; other classes noted. No ship fix implied. Book 01 second pilot: Individual city, municipality, island-group and bay records only; same Mahon town anchor retained; no coordinates for ambiguous events.",
       "rights": {
         "known_terms": "CC BY; attribution to GeoNames required, commercial use allowed; data supplied as-is. See export page and confirm exact release.",
         "permission_status": "Individual coordinate references used with attribution to GeoNames; retain attribution and verify applicable release terms before distribution.",
@@ -635,9 +678,20 @@
         "https://www.geonames.org/1264187/malabar-hill.html",
         "https://www.geonames.org/1275004/kolkata.html",
         "https://www.geonames.org/2510529/tenerife.html",
-        "https://www.geonames.org/2266874/ilha-da-madeira.html"
+        "https://www.geonames.org/2266874/ilha-da-madeira.html",
+        "https://www.geonames.org/2525473",
+        "https://www.geonames.org/3174659",
+        "https://www.geonames.org/3176219",
+        "https://www.geonames.org/6424473",
+        "https://www.geonames.org/361058",
+        "https://www.geonames.org/6533939",
+        "https://www.geonames.org/3128760",
+        "https://www.geonames.org/2562768",
+        "https://www.geonames.org/2411584",
+        "https://www.geonames.org/2522013",
+        "https://www.geonames.org/2411585"
       ],
-      "phase2_use": "consulted_book_03"
+      "phase2_use": "consulted_books_03_and_01"
     },
     {
       "id": "geo-marine-regions",
@@ -804,6 +858,204 @@
       "phase1_use": "not consulted",
       "phase2_use": "consulted_book_03",
       "additional_urls": []
+    },
+    {
+      "id": "logan-01",
+      "author": "Blue Lou Logan",
+      "title": "Aubrey-Maturin in Brief: 1. Master and Commander",
+      "type": "reader_chapter_commentary",
+      "url": "https://blueloulogan.blogspot.com/2011/11/aubrey-maturin-in-brief-1-master-and.html",
+      "version": "28 November 2011",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Chapter-numbered paragraphs 1–12"
+      ],
+      "coverage": "Book 01",
+      "assessment": "Self-described rereading notes. Independent-looking but independence not verified. Explicit Cagliari meeting conflicts with archived synopsis; Cabo Roig and Alexandria sequence are useful leads, not exact evidence.",
+      "rights": {
+        "known_terms": "No open license verified; references to novel and third-party illustrations.",
+        "permission_status": "Limited claim-level consultation; no prose/illustrations reproduced.",
+        "contact": null
+      },
+      "relationships": [
+        "Author describes rereading and making notes; external links, dependencies uncertain."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_01"
+    },
+    {
+      "id": "wiki-01-archive-2007",
+      "author": "Wikipedia contributors (archived mirror)",
+      "title": "Master and Commander",
+      "type": "archived_general_narrative_summary",
+      "url": "https://wikipedia2007.classicistranieri.com/en/m/a/s/Master_and_Commander_b175.html",
+      "version": "Mirror page last modified 6 March 2007",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Plot summary; footer and bibliography"
+      ],
+      "coverage": "Book 01",
+      "assessment": "Specific Italian convoy sequence omitted by other commentaries; meeting location conflicts. Candidate only. Second mirrored version belongs to same family; not independent.",
+      "rights": {
+        "known_terms": "Mirror footer specifies GFDL; underlying novel rights separate.",
+        "permission_status": "Brief original claim-level findings only; verify attribution and terms before release.",
+        "contact": null
+      },
+      "relationships": [
+        "Earlier Wikipedia article; bibliography includes Dean King. No route geometry copied; dependency of individual stops unknown."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [
+        "https://wikipedia.classicistranieri.com/en/articles/m/a/s/Master_and_Commander_b175.html"
+      ],
+      "phase2_use": "consulted_book_01"
+    },
+    {
+      "id": "bookrags-01",
+      "author": "BookRags",
+      "title": "Master and Commander — Objects and Chapter 10 previews",
+      "type": "commercial_study_guide",
+      "url": "https://www.bookrags.com/lessonplan/master-and-commander/objects.html",
+      "version": "Live public previews",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Objects: Genoa entry",
+        "Chapter 10 public preview"
+      ],
+      "coverage": "Book 01",
+      "assessment": "Genoa meeting and Cape Salou lead; commercial partial guide, cannot validate full chapter sequence. Distinct from misassigned book 10 guide.",
+      "rights": {
+        "known_terms": "Copyright; no reuse grant verified.",
+        "permission_status": "Limited public preview; no copying or access bypass.",
+        "contact": null
+      },
+      "relationships": [
+        "Underlying novel; editorial dependencies unknown."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [
+        "https://www.bookrags.com/studyguide-master-and-commander/chapanal010.html"
+      ],
+      "phase2_use": "consulted_book_01"
+    },
+    {
+      "id": "goodreads-01-ch08",
+      "author": "The History Book Club participants",
+      "title": "Master and Commander chapter 8 discussion",
+      "type": "reader_discussion",
+      "url": "https://www.goodreads.com/topic/show/328764-8-hf---master-and-commander---chapter-8-272---308-06-21-10---06-27",
+      "version": "June 2010 chapter discussion",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Opening chapter recap (chapter 8, reading pp. 272–308)"
+      ],
+      "coverage": "Book 01 chapter 8",
+      "assessment": "Reader report of Mahon return and unnamed island prisoner episode; approximate only.",
+      "rights": {
+        "known_terms": "User-contributed comments; no reuse grant verified.",
+        "permission_status": "Brief original claim-level notes, no copied post text.",
+        "contact": null
+      },
+      "relationships": [
+        "Participants discuss the novel, independence and editions uncertain."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_01"
+    },
+    {
+      "id": "geo-mapcarta",
+      "author": "Mapcarta / underlying GeoNames and OpenStreetMap contributors",
+      "title": "Individual place pages",
+      "type": "modern_gazetteer",
+      "url": "https://mapcarta.com/",
+      "version": "Live individual records",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Cap de la Nau: https://mapcarta.com/17372438",
+        "Rada de Moraira: https://mapcarta.com/17369832",
+        "Cap de Salou: https://mapcarta.com/18567648"
+      ],
+      "coverage": "Three Spanish coastal features",
+      "assessment": "Individual modern feature coordinates, rounded; Mapcarta integrates underlying sources. Rada is a locality/bay reference, not polygon.",
+      "rights": {
+        "known_terms": "Site and underlying data terms not fully verified; GeoNames attribution and OSM ODbL may apply.",
+        "permission_status": "Reference only, confirm direct gazetteer and applicable license/attribution before public release; no map geometry copied.",
+        "contact": null
+      },
+      "relationships": [
+        "GeoNames and OpenStreetMap are not independent when displayed via Mapcarta."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [
+        "https://mapcarta.com/17372438",
+        "https://mapcarta.com/17369832",
+        "https://mapcarta.com/18567648"
+      ],
+      "phase2_use": "consulted_book_01"
+    },
+    {
+      "id": "geo-enciclopedia-moraira",
+      "author": "Enciclopèdia Catalana",
+      "title": "Moraira",
+      "type": "historical_toponym_reference",
+      "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/moraira",
+      "version": "Live encyclopedia entry",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Moraira entry, historical alias and bay"
+      ],
+      "coverage": "Almoraira/Moraira",
+      "assessment": "Historical alias and bay description support modern identity; no guarantee of exact fictional battery or landing.",
+      "rights": {
+        "known_terms": "Copyright; reuse grant not verified.",
+        "permission_status": "Individual factual observation only.",
+        "contact": null
+      },
+      "relationships": [
+        "Modern historical-geographic encyclopedia."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_01"
+    },
+    {
+      "id": "geo-cabo-roig-candidates",
+      "author": "Getty Research Institute; GeoNames; US NGA",
+      "title": "Cabo Roig homonym check",
+      "type": "geographic_identity_lead",
+      "url": "https://www.getty.edu/vow/TGNFullDisplay?english=N&find=&nation=germany&place=country&subjectid=7323786",
+      "version": "Live Getty TGN record 7323786; GeoNames record 2511758; NGA Pub. 131 excerpt",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Getty TGN Roig, Cabo, Girona",
+        "GeoNames Cabo Roig locality, Orihuela",
+        "NGA Sailing Directions Pub. 131, section 3.4"
+      ],
+      "coverage": "Candidate Spanish headlands",
+      "assessment": "Two distinct places share name. Getty Girona 41.8761 N, 3.1813 E; NGA Alicante coast vicinity 37°54′N, 0°43′W; local GeoNames record recategorised as populated place. No unique match or coordinate selected.",
+      "rights": {
+        "known_terms": "Underlying source terms differ and not verified for redistribution.",
+        "permission_status": "Identity lead only; not used as a coordinate source.",
+        "contact": null
+      },
+      "relationships": [
+        "Getty/NGA/GeoNames dependencies possible."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [
+        "https://www.geonames.org/2511758/cabo-roig.html",
+        "https://msi.pub.kubic.nga.mil/api/publications/download?key=16694491%2FSFH00000%2FPub131bk.pdf#page=61"
+      ],
+      "phase2_use": "consulted_book_01"
     }
   ]
 }

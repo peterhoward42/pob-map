@@ -1,7 +1,7 @@
 # Unresolved questions and decisions
 
-**Version:** 0.2 — 24 December 2026  
-**Scope:** Phase 2 first-pilot checkpoint. IDs below are stable question identifiers; record eventual decisions rather than deleting them.
+**Version:** 0.3 — 24 December 2026  
+**Scope:** Phase 2 second-pilot checkpoint. IDs below are stable question identifiers; record eventual decisions rather than deleting them.
 
 ## Initiator review and decisions
 
@@ -11,7 +11,7 @@
 | Q-02 | When to approach Tom Horn; whether to seek a data collaboration | First build one small independent pilot; then approach Horn before systematic collection. Do not copy or trace his existing routes. | A relationship and permitted data could save substantial work, but may alter model, workflow and scope. |
 | Q-03 | Approve proposed pilot sequence and seam-test plan? | HMS Surprise first, then Master and Commander, then The Far Side of the World. Retain the third for uncertain Pacific geography; use separate synthetic seam test if no actual crossing is proven. | Tests broad, dense and uncertain routes without adding an entire fourth pilot; book 15 remains a possible real crossing test. |
 
-**Decision record (24 December 2026):** initiator accepted the Phase 1 output and authorized the next step: first provisional pilot. Q-01 and Q-03 adopted for pilot purposes; Q-02 independently researched first pilot delivered, with collaboration decision now pending. No permission to use curated routes or publish the resulting dataset implied.
+**Decision record (24 December 2026):** initiator accepted the Phase 1 output and authorized the next step: first provisional pilot. Q-01 and Q-03 adopted for pilot purposes; Q-02 independently researched first pilot delivered, with collaboration decision now pending. No permission to use curated routes or publish the resulting dataset implied. Subsequent decision: initiator accepted book 03 and authorised book 01; second pilot now awaits review. Q-02 still open; no contact made.
 
 ## Access and quality obstacles
 
@@ -25,11 +25,11 @@
 
 ## Questions to carry into pilot research
 
-- **Q-09 — Book 01:** verify intermediate Mediterranean passage order and repeated calls. Confirm the identity of historical Almoraira and other locally named features; examine whether prize vessels went separately.
+- **Q-09 — Book 01 (partially resolved):** second provisional pilot delivered; distinct Mahon visits and separate prize voyages established at secondary-report level. Almoraira historical alias of Moraira identified, exact local action unresolved. Verify ch. 4 Cagliari versus Leghorn/Genoa sequence and Keith location; actual Alexandria arrival; ch. 11 Malta/Mahon return and Cabo Roig name/homonym; precise Cape Nao/Almoraira battery, unnamed watering site, Stephen’s inland/recovery path, prisoner island, Cape Salou and Barcelona offshore sequence, capture site, Algeciras shore and Gibraltar transfer. See notes/01-master-and-commander.md for targeted checks.
 - **Q-10 — Book 03 (partially resolved; primary verification outstanding):** first secondary-derived pilot delivered. Rocks separation and return represented; exact duration disputed. First Brazil repair/provisioning stop before Rio established but unnamed. Mission terminates on unidentified island before Sunda Strait; no precise course inferred. End at sea after Madeira; England not a current-narrative arrival. Still verify French signal station, Minorca rendezvous, Gibraltar call, departure port/Plymouth, Wolmer Cross and Mapes Court, precise Brazilian landfall, cape/storm sequence and Madagascar relation, turnback island, fleet/battle position and sequence, Calcutta vs Bombay conflict in Schuyler, local Indian scenes, Madeira anchorage and ending position. See notes/03-hms-surprise.md.
 - **Q-11 — Book 10:** distinguish preceding-voyage mentions from current narrative; verify the São Francisco river passage and Penedo incident; identify or explicitly leave unresolved the Pacific island/reef locations. Establish actual travel vs intended pursuit direction. Check whether the antimeridian is crossed; currently not established.
-- **Q-12 — Model:** settle how to store subsidiary movements, repeated visits, sea-region extents and genuinely broken continuity after the pilots. Preserve separation of primary/secondary/inferred/illustrative assertions. Consider stable place and occurrence IDs, with separate identity/location/ordering certainty; do not adopt a rigid schema prematurely.
-- **Q-13 — Geographic resources:** GeoNames / Marine Regions / Natural Earth are viable candidates. Record exact version, per-feature identity/precision, attribution and license when using them. Check individual historical-map rights if needed. No bulk geospatial dataset imported; first pilot has individual rounded GeoNames and other site reference points plus partial constraints. Review representation of offshore relationships and geographic-reference metadata in Phase 3.
+- **Q-12 — Model:** settle how to store subsidiary movements, repeated visits, sea-region extents and genuinely broken continuity after the pilots. Preserve separation of primary/secondary/inferred/illustrative assertions. Consider stable place and occurrence IDs, with separate identity/location/ordering certainty; do not adopt a rigid schema prematurely. Book 01 exposes conditional alternative sequences (Italian convoy), ordered-only destination in principal array, repeated calls versus local scenes, actor/carrier roles and partial reunions, and distinct offshore/shore relationships. Retain explicit no-render candidate/gap semantics until separate hypothesis representation considered after third pilot.
+- **Q-13 — Geographic resources:** GeoNames / Marine Regions / Natural Earth are viable candidates. Record exact version, per-feature identity/precision, attribution and license when using them. Check individual historical-map rights if needed. No bulk geospatial dataset imported; first pilot has individual rounded GeoNames and other site reference points plus partial constraints. Review representation of offshore relationships and geographic-reference metadata in Phase 3. Book 01 uses individual feature references; Mapcarta displayed data dependencies and terms require verification and direct source attribution before public release. Cabo Roig has multiple identities; no coordinate chosen.
 - **Q-14 — Source dependencies:** verify independence of individual narrative summaries where practicable. Horn's atlas is derived from his mapping project; GeoNames aggregates other gazetteers. Multiple sites or citations alone do not establish independence.
 
 ## Permissions and publication gates
