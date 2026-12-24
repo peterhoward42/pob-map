@@ -1,0 +1,2693 @@
+{
+  "schema_version": "0.1-pilot",
+  "protocol_version": "0.1",
+  "novel": {
+    "id": "03-hms-surprise",
+    "publication_order": 3,
+    "title": "HMS Surprise",
+    "research_status": "provisional-secondary-sourced-pilot",
+    "publication_clearance": "not-cleared",
+    "researched_on": "2026-12-24"
+  },
+  "scope": {
+    "principal_actor": "Jack Aubrey",
+    "start": "First geographically established Aubrey scene: Toulon blockade; Stephen opening branch precedes/overlaps this.",
+    "end": "At sea after Madeira, after reunion with Sophia.",
+    "coordinate_convention": "WGS 84 latitude and longitude in decimal degrees; all points are geographic feature anchors, not fixes. Null indicates no defensible point or extent.",
+    "ordering": "Array order is narrative/principal travel order; branch sequences are selected subsidiary occurrences. Reported relative order is not an assertion of direct route.",
+    "confidence": "Narrative evidence classifications secondary-reported, inferred or unresolved; geographic-reference is separate metadata, not literary attestation. Reported means supported by consulted source, not primary verification.",
+    "limitations": "No full primary-text access; no continuous navigation, chronology or geometry reconstructed; local detail incomplete; disputed reports retained."
+  },
+  "places": [
+    {
+      "id": "toulon",
+      "narrative_name": "Toulon",
+      "modern_name": "Toulon, France",
+      "kind": "port",
+      "description": "Blockade offshore; town point only.",
+      "geography": {
+        "type": "point",
+        "latitude": 43.12,
+        "longitude": 5.93,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2972328 (Toulon, PPLA2), https://www.geonames.org/2972328",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "french-coast-battery",
+      "narrative_name": "Unnamed French coast signal station",
+      "modern_name": null,
+      "kind": "unresolved",
+      "description": "Coastal station attacked before Port Vendres; exact location unverified.",
+      "geography": null
+    },
+    {
+      "id": "port-vendres",
+      "narrative_name": "Port Vendres",
+      "modern_name": "Port-Vendres, France",
+      "kind": "port",
+      "description": "Coastal actions in the vicinity, not an asserted harbour call.",
+      "geography": {
+        "type": "point",
+        "latitude": 42.52,
+        "longitude": 3.1,
+        "precision": "commune-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 6614580 (Port-Vendres, ADM4), https://www.geonames.org/6614580/port-vendres.html",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minorca",
+      "narrative_name": "Minorca",
+      "modern_name": "Menorca, Spain",
+      "kind": "island",
+      "description": "Rendezvous in vicinity; site not identified.",
+      "geography": {
+        "type": "point",
+        "latitude": 39.97,
+        "longitude": 4.07,
+        "precision": "island reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2513925 (Minorca, ISL), https://www.geonames.org/2513925/minorca.html",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "port-mahon",
+      "narrative_name": "Port Mahon",
+      "modern_name": "Maó / Mahón, Menorca, Spain",
+      "kind": "port",
+      "description": "Town and harbour area; no exact wharf or Garden House location.",
+      "geography": {
+        "type": "point",
+        "latitude": 39.89,
+        "longitude": 4.27,
+        "precision": "town-level, postal reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 07701 Mao postal record 4315844, linked to Maó, https://www.geonames.org/postal-codes/4315844",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "portsmouth",
+      "narrative_name": "Portsmouth",
+      "modern_name": "Portsmouth, England",
+      "kind": "port",
+      "description": "Landfall and English narrative setting.",
+      "geography": {
+        "type": "point",
+        "latitude": 50.8,
+        "longitude": -1.09,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2639996 (Portsmouth, PPLA2), https://www.geonames.org/2639996/portsmouth.html",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "london",
+      "narrative_name": "London",
+      "modern_name": "London, England",
+      "kind": "city",
+      "description": "Grapes and meetings, locations within the city not fixed.",
+      "geography": {
+        "type": "point",
+        "latitude": 51.51,
+        "longitude": -0.13,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2643743 (London, PPLC), https://www.geonames.org/2643743/london.html",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bath",
+      "narrative_name": "Bath",
+      "modern_name": "Bath, England",
+      "kind": "city",
+      "description": "Stephen’s convalescence.",
+      "geography": {
+        "type": "point",
+        "latitude": 51.38,
+        "longitude": -2.36,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2656173 (Bath, PPLA2), https://www.geonames.org/2656173/bath.html",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mapes-court",
+      "narrative_name": "Mapes Court",
+      "modern_name": null,
+      "kind": "unresolved",
+      "description": "House associated with the Williams family; exact site not established.",
+      "geography": null
+    },
+    {
+      "id": "wolmer-cross",
+      "narrative_name": "Wolmer Cross",
+      "modern_name": null,
+      "kind": "unresolved",
+      "description": "Road rendezvous; name retained without matching to modern locality.",
+      "geography": null
+    },
+    {
+      "id": "plymouth",
+      "narrative_name": "Plymouth",
+      "modern_name": "Plymouth, England",
+      "kind": "port",
+      "description": "Intended destination to join Surprise; actual departure port not established in consulted evidence.",
+      "geography": {
+        "type": "point",
+        "latitude": 50.37,
+        "longitude": -4.14,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2640194 (Plymouth, PPLA2), https://www.geonames.org/2640194",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-england",
+      "narrative_name": "English departure port (unconfirmed)",
+      "modern_name": null,
+      "kind": "unresolved",
+      "description": "Transition from overland narrative to ocean passage; Plymouth is a candidate, not a confirmed embarkation.",
+      "geography": null
+    },
+    {
+      "id": "equatorial-atlantic",
+      "narrative_name": "Equatorial Atlantic, west of Greenwich",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Reported near longitude 30° W before equator crossing; no latitude or exact point.",
+      "geography": null,
+      "partial_coordinate_constraint": {
+        "longitude_approx": -30,
+        "latitude_relation": "north of equator",
+        "evidence": [
+          {
+            "source_id": "press-gang",
+            "locator": "HMS Surprise, chapter 5",
+            "assertion": "Approximate longitude and position north of equator reported.",
+            "classification": "secondary-reported"
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-pauls-rocks",
+      "narrative_name": "St Paul’s Rocks",
+      "modern_name": "Saint Peter and Saint Paul Archipelago, Brazil",
+      "kind": "rocky-islets",
+      "description": "Equatorial Atlantic rocky outcrop; representative archipelago location.",
+      "geography": {
+        "type": "point",
+        "latitude": 0.92,
+        "longitude": -29.34,
+        "precision": "islet-group reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-spspa-study",
+            "locator": "Government-hosted research compilation, PDF p. 98 of 472, Study sites, SPSPA",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "storm-separation-atlantic",
+      "narrative_name": "Atlantic storm displacement",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Displaced from St Paul’s Rocks; course, length and maximum distance unknown.",
+      "geography": null
+    },
+    {
+      "id": "equator-crossing",
+      "narrative_name": "Equator crossing, Atlantic",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Southbound crossing between St Paul’s Rocks and Brazil; longitude not established.",
+      "geography": null,
+      "partial_coordinate_constraint": {
+        "latitude": 0,
+        "longitude_relation": "unknown",
+        "evidence": [
+          {
+            "source_id": "press-gang",
+            "locator": "HMS Surprise, chapter 6",
+            "assertion": "Crossing of equator reported.",
+            "classification": "secondary-reported"
+          }
+        ]
+      }
+    },
+    {
+      "id": "brazil-first-stop",
+      "narrative_name": "Brazilian coast — first stop",
+      "modern_name": null,
+      "kind": "unresolved",
+      "description": "Provisioning landfall before Rio; name and position unverified.",
+      "geography": null
+    },
+    {
+      "id": "rio",
+      "narrative_name": "Rio",
+      "modern_name": "Rio de Janeiro, Brazil",
+      "kind": "port",
+      "description": "Port/city reference, not an identified berth.",
+      "geography": {
+        "type": "point",
+        "latitude": -22.91,
+        "longitude": -43.18,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3451190 (Rio de Janeiro, PPLA), https://www.geonames.org/3451190",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cape-good-hope",
+      "narrative_name": "The Cape",
+      "modern_name": "Cape of Good Hope, South Africa",
+      "kind": "cape",
+      "description": "Reference landmark for offshore rounding; not a stop at the cape.",
+      "geography": {
+        "type": "point",
+        "latitude": -34.35,
+        "longitude": 18.48,
+        "precision": "cape feature",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3367577 (Cape of Good Hope, CAPE), https://www.geonames.org/3367577",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "southern-ocean-storm",
+      "narrative_name": "Southern high-latitude passage",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Roaring forties and heavy weather, exact sequence relative to cape and coordinates unresolved.",
+      "geography": null
+    },
+    {
+      "id": "madagascar-astern",
+      "narrative_name": "Indian Ocean, Madagascar astern",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Relative geographic reference; no island visit or specific side of Madagascar established.",
+      "geography": null
+    },
+    {
+      "id": "bombay",
+      "narrative_name": "Bombay",
+      "modern_name": "Mumbai, India",
+      "kind": "port",
+      "description": "Representative modern city point; historical waterfront not fixed.",
+      "geography": {
+        "type": "point",
+        "latitude": 19.07,
+        "longitude": 72.88,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 1275339 (Mumbai, PPLA), https://www.geonames.org/1275339",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "malabar-hill",
+      "narrative_name": "Malabar Hill",
+      "modern_name": "Malabar Hill, Mumbai, India",
+      "kind": "hill",
+      "description": "Slopes below Towers of Silence; exact meeting point not known.",
+      "geography": {
+        "type": "point",
+        "latitude": 18.95,
+        "longitude": 72.8,
+        "precision": "hill reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 1264187 (Malabar Hill, HLL), https://www.geonames.org/1264187/malabar-hill.html",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "elephanta",
+      "narrative_name": "Elephanta caves",
+      "modern_name": "Elephanta Caves, Maharashtra, India",
+      "kind": "island-site",
+      "description": "Excursion to island caves; source point is World Heritage property reference.",
+      "geography": {
+        "type": "point",
+        "latitude": 18.97,
+        "longitude": 72.94,
+        "precision": "site reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-unesco-elephanta",
+            "locator": "World Heritage List entry 244rev, coordinates field",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bombay-bazaar",
+      "narrative_name": "Bombay bazaar",
+      "modern_name": null,
+      "kind": "local-unresolved",
+      "description": "Market scenes with Dil; exact market not established.",
+      "geography": null
+    },
+    {
+      "id": "bombay-burning-ghats",
+      "narrative_name": "Bombay burning ghats",
+      "modern_name": null,
+      "kind": "local-unresolved",
+      "description": "Funeral site by the shore; precise ghat unverified.",
+      "geography": null
+    },
+    {
+      "id": "outbound-east-indies",
+      "narrative_name": "Indian Ocean toward Sunda Strait",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Continued diplomatic voyage; no demonstrated strait transit.",
+      "geography": null
+    },
+    {
+      "id": "stanhope-island",
+      "narrative_name": "Island with enclosed bay",
+      "modern_name": null,
+      "kind": "unresolved",
+      "description": "Unnamed or not identified in consulted summaries; burial ashore; mission abandoned before reaching destination.",
+      "geography": null
+    },
+    {
+      "id": "china-fleet-encounter",
+      "narrative_name": "China Fleet rendezvous",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Longitude reported as 89° E, no latitude; not historically mapped Pulo Aura.",
+      "geography": null,
+      "partial_coordinate_constraint": {
+        "longitude_approx": 89,
+        "latitude_relation": "unknown",
+        "evidence": [
+          {
+            "source_id": "press-gang",
+            "locator": "HMS Surprise, chapter 9",
+            "assertion": "Longitude 89° E reported, latitude absent from commentary.",
+            "classification": "secondary-reported"
+          }
+        ]
+      }
+    },
+    {
+      "id": "linois-engagement",
+      "narrative_name": "First encounter with Linois",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Location relative to fleet only; separate position and time interval not established.",
+      "geography": null
+    },
+    {
+      "id": "china-fleet-rejoin",
+      "narrative_name": "China Fleet rejoined",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Convoy rejoined before subsequent engagement; location not established.",
+      "geography": null
+    },
+    {
+      "id": "fleet-defence",
+      "narrative_name": "China Fleet defence",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Subsequent confrontation with French squadron while defending convoy; exact position not established.",
+      "geography": null
+    },
+    {
+      "id": "hooghly",
+      "narrative_name": "Hooghly River",
+      "modern_name": "Hugli / Hooghly River, West Bengal, India",
+      "kind": "river-region",
+      "description": "Calcutta river approach/setting; no verified ship fix.",
+      "geography": null
+    },
+    {
+      "id": "calcutta",
+      "narrative_name": "Calcutta",
+      "modern_name": "Kolkata, India",
+      "kind": "port",
+      "description": "Representative modern city point; historical port berth not established.",
+      "geography": {
+        "type": "point",
+        "latitude": 22.56,
+        "longitude": 88.36,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 1275004 (Kolkata, PPLA), https://www.geonames.org/1275004/kolkata.html",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maidan",
+      "narrative_name": "The Maidan",
+      "modern_name": "Maidan, Kolkata, India",
+      "kind": "park",
+      "description": "Park in which the duel is set; point represents park, not duel site.",
+      "geography": {
+        "type": "point",
+        "latitude": 22.55,
+        "longitude": 88.34,
+        "precision": "park reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-maidan",
+            "locator": "LatLong.net The Maidan, Kolkata, latitude and longitude field",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "return-cape-region",
+      "narrative_name": "Southern African passage on return",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Inferred broad passage bypassing Cape Town; exact rounding and course not established.",
+      "geography": null
+    },
+    {
+      "id": "st-helena-bypass",
+      "narrative_name": "St Helena bypass",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Bypassed island; route distance and bearing not established.",
+      "geography": null
+    },
+    {
+      "id": "tenerife",
+      "narrative_name": "Tenerife",
+      "modern_name": "Tenerife, Canary Islands, Spain",
+      "kind": "island",
+      "description": "Peak sighted from sea; island reference only.",
+      "geography": {
+        "type": "point",
+        "latitude": 28.33,
+        "longitude": -16.51,
+        "precision": "island reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2510529 (Tenerife, ISL), https://www.geonames.org/2510529/tenerife.html",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "madeira",
+      "narrative_name": "Madeira",
+      "modern_name": "Madeira, Portugal",
+      "kind": "island",
+      "description": "Island call; port/anchorage not confirmed by sources consulted.",
+      "geography": {
+        "type": "point",
+        "latitude": 32.73,
+        "longitude": -17.0,
+        "precision": "island reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2266874 (Ilha da Madeira, ISL), https://www.geonames.org/2266874/ilha-da-madeira.html",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "closing-at-sea",
+      "narrative_name": "At sea after Madeira",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Reunion with Sophia via British ships; end of novel, no exact fix.",
+      "geography": null
+    }
+  ],
+  "principal_track": [
+    {
+      "id": "03-toulon-blockade",
+      "place_id": "toulon",
+      "chapter": 2,
+      "carrier": "HMS Lively",
+      "type": "offshore-duty",
+      "reader_scale": "regional",
+      "reader_significance": "Opening naval setting",
+      "location_relation": "offshore vicinity, not land point",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 2",
+          "assertion": "Lively on blockade off Toulon.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-seltzer",
+          "locator": "HMS Surprise section",
+          "assertion": "Jack on blockade off Toulon.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-coast-station",
+      "place_id": "french-coast-battery",
+      "chapter": 2,
+      "carrier": "HMS Lively",
+      "type": "coastal-action",
+      "reader_scale": "local",
+      "reader_significance": "Action along French coast",
+      "location_relation": "unlocated coastal site",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 39; novel locator 2:42",
+          "assertion": "A shore signal station is attacked before the Port Vendres operations.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 2",
+          "assertion": "Letter describes attack on coast battery.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-port-vendres-action",
+      "place_id": "port-vendres",
+      "chapter": 2,
+      "carrier": "HMS Lively",
+      "type": "coastal-action",
+      "reader_scale": "local",
+      "reader_significance": "Capture of gunboat later used at Mahon",
+      "location_relation": "near port",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 39; novel locator 2:44–50",
+          "assertion": "Actions at Port Vendres include failed capture of store ship and capture of gunboat.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 2",
+          "assertion": "Coastal action and captured gunboats reported.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-minorca-rendezvous",
+      "place_id": "minorca",
+      "chapter": 2,
+      "carrier": "HMS Lively",
+      "type": "rendezvous",
+      "reader_scale": "regional",
+      "reader_significance": "Message prompts rescue",
+      "location_relation": "island vicinity",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 2",
+          "assertion": "Jack makes rendezvous at Minorca; Stephen absent.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-mahon-rescue",
+      "place_id": "port-mahon",
+      "chapter": 3,
+      "carrier": "captured gunboat",
+      "type": "port-entry",
+      "reader_scale": "regional",
+      "reader_significance": "Stephen rescued",
+      "location_relation": "town/harbour, precise site unknown",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 40; novel locator 3:66–73",
+          "assertion": "Jack uses gunboat to enter Port Mahon and recover Stephen.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 3",
+          "assertion": "Rescue followed by departure.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-portsmouth-return",
+      "place_id": "portsmouth",
+      "chapter": 4,
+      "carrier": "unconfirmed vessel / ashore",
+      "type": "port-arrival",
+      "reader_scale": "regional",
+      "reader_significance": "Return to England; change of circumstances",
+      "location_relation": "city/port context",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 4",
+          "assertion": "Narrative resumes in Portsmouth after Mahon.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "They return to England.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-london-grapes",
+      "place_id": "london",
+      "chapter": 4,
+      "carrier": "ashore",
+      "type": "land-visit",
+      "reader_scale": "regional",
+      "reader_significance": "Jack sheltered from creditors",
+      "location_relation": "city, inn unlocated",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 4",
+          "assertion": "Jack leaves the Grapes after release from debt custody.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 41; novel locator 4:90",
+          "assertion": "Released Jack takes refuge at the Grapes.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-wolmer-rendezvous",
+      "place_id": "wolmer-cross",
+      "chapter": 4,
+      "carrier": "road transport",
+      "type": "land-rendezvous",
+      "reader_scale": "local",
+      "reader_significance": "Farewell meeting with Sophia",
+      "location_relation": "unlocated road junction",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 4",
+          "assertion": "Jack and Stephen meet at Wolmer Cross; Sophia is present.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-surprise-departure-gap",
+      "place_id": "departure-england",
+      "chapter": "4–5",
+      "carrier": "HMS Surprise",
+      "type": "transition-gap",
+      "reader_scale": "regional",
+      "reader_significance": "Change of ship and ocean voyage",
+      "location_relation": "departure point unconfirmed",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 4",
+          "assertion": "Jack is heading toward Plymouth and new command.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 5",
+          "assertion": "Surprise already in Atlantic.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "Chapters 4–5",
+          "assertion": "Joining the ship and setting out are implied by the transition; actual embarkation point not established.",
+          "classification": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "03-atlantic-calm",
+      "place_id": "equatorial-atlantic",
+      "chapter": 5,
+      "carrier": "HMS Surprise",
+      "type": "sea-passage",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Doldrums; scurvy on voyage",
+      "location_relation": "approximate meridian only",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 5",
+          "assertion": "Becalmed around 30° W before crossing the equator.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-rocks-first",
+      "place_id": "st-pauls-rocks",
+      "chapter": 5,
+      "carrier": "HMS Surprise",
+      "type": "offshore-stop",
+      "reader_scale": "regional",
+      "reader_significance": "Natural-history excursion",
+      "location_relation": "offshore at rocks",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 41; novel locator 5:130–6:138",
+          "assertion": "Ship near St Paul’s Rocks; Stephen goes ashore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 5",
+          "assertion": "Stephen and Nicolls travel to rocks by boat.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-rocks-storm-gap",
+      "place_id": "storm-separation-atlantic",
+      "chapter": "5–6",
+      "carrier": "HMS Surprise",
+      "type": "forced-displacement",
+      "reader_scale": "regional",
+      "reader_significance": "Ship blown away from rocks",
+      "location_relation": "unknown Atlantic displacement",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 41; novel locator 5:130–6:138",
+          "assertion": "Squall separates ship from Stephen.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-rocks-recovery",
+      "place_id": "st-pauls-rocks",
+      "chapter": 6,
+      "carrier": "HMS Surprise",
+      "type": "offshore-return",
+      "reader_scale": "regional",
+      "reader_significance": "Stephen recovered",
+      "location_relation": "offshore at same rocks",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Barge takes Stephen off.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 41; novel locator 6:138",
+          "assertion": "Ship returns to rescue Stephen.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-equator-southbound",
+      "place_id": "equator-crossing",
+      "chapter": 6,
+      "carrier": "HMS Surprise",
+      "type": "sea-crossing",
+      "reader_scale": "intercontinental",
+      "reader_significance": "South into tropical Atlantic",
+      "location_relation": "latitude constraint only, longitude unknown",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Crosses the line after Stephen’s rescue.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-brazil-provision",
+      "place_id": "brazil-first-stop",
+      "chapter": 6,
+      "carrier": "HMS Surprise",
+      "type": "port-or-anchorage",
+      "reader_scale": "regional",
+      "reader_significance": "Fresh provisions and sloth",
+      "location_relation": "unidentified Brazilian coastal stop",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Brazil provisioning stop and sloth before Rio.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 42; novel locator 6:149",
+          "assertion": "Sloth comes aboard before Rio.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "First Brazilian stop described as repair stop.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-rio-call",
+      "place_id": "rio",
+      "chapter": 6,
+      "carrier": "HMS Surprise",
+      "type": "port-call",
+      "reader_scale": "regional",
+      "reader_significance": "Repairs, letters and naturalising",
+      "location_relation": "port vicinity",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Rio call for improvements and naturalising.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 42; novel locator 6:156–157",
+          "assertion": "Letters arrive at Rio.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-cape-outbound",
+      "place_id": "cape-good-hope",
+      "chapter": 6,
+      "carrier": "HMS Surprise",
+      "type": "offshore-passage",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Rounding southern Africa; no Cape Town stop",
+      "location_relation": "cape as offshore reference",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Departs Rio to round Cape.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-seltzer",
+          "locator": "HMS Surprise section",
+          "assertion": "Cape Town bypassed.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-southern-storm",
+      "place_id": "southern-ocean-storm",
+      "chapter": 6,
+      "carrier": "HMS Surprise",
+      "type": "sea-passage",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Heavy weather damages ship",
+      "location_relation": "high southern latitudes; no fix",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Roaring forties and storm during passage.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Heavy storm on voyage toward India.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-madagascar-astern",
+      "place_id": "madagascar-astern",
+      "chapter": 6,
+      "carrier": "HMS Surprise",
+      "type": "relative-waypoint",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Indian Ocean after storm",
+      "location_relation": "Madagascar astern, no fix",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Madagascar astern when narrative resumes.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-bombay-call",
+      "place_id": "bombay",
+      "chapter": 7,
+      "carrier": "HMS Surprise",
+      "type": "port-call",
+      "reader_scale": "regional",
+      "reader_significance": "Refit; Dil and Diana episodes",
+      "location_relation": "port/city vicinity",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 7",
+          "assertion": "Bombay refit and shore visits.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 43; novel locator 7:197–199",
+          "assertion": "Stephen spends time ashore at Bombay.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-east-indies-passage",
+      "place_id": "outbound-east-indies",
+      "chapter": 8,
+      "carrier": "HMS Surprise",
+      "type": "sea-passage",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Diplomatic voyage resumes",
+      "location_relation": "toward Sunda Strait, no point",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 8",
+          "assertion": "Voyage continues toward Kampong.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Heads toward Sunda Strait.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-stanhope-island-stop",
+      "place_id": "stanhope-island",
+      "chapter": 8,
+      "carrier": "HMS Surprise",
+      "type": "emergency-stop",
+      "reader_scale": "regional",
+      "reader_significance": "Envoy dies; mission ends",
+      "location_relation": "unidentified island/bay",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 8",
+          "assertion": "Island selected for treatment; Stanhope dies and is buried.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Mission abandoned after death ashore before strait.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-china-fleet-meet",
+      "place_id": "china-fleet-encounter",
+      "chapter": 9,
+      "carrier": "HMS Surprise",
+      "type": "rendezvous",
+      "reader_scale": "regional",
+      "reader_significance": "Homeward-bound merchant convoy encountered",
+      "location_relation": "reported 89° E only; latitude unknown",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 9",
+          "assertion": "Fleet encountered at reported 89° E; latitude not supplied.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-linois-action",
+      "place_id": "linois-engagement",
+      "chapter": 9,
+      "carrier": "HMS Surprise",
+      "type": "naval-encounter",
+      "reader_scale": "regional",
+      "reader_significance": "First encounter away from merchant convoy",
+      "location_relation": "unknown sea position",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Surprise departs convoy and encounters French squadron before returning.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-fleet-rejoin",
+      "place_id": "china-fleet-rejoin",
+      "chapter": 9,
+      "carrier": "HMS Surprise",
+      "type": "rendezvous",
+      "reader_scale": "regional",
+      "reader_significance": "Return to warn the convoy",
+      "location_relation": "unknown sea position",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Returns to merchant convoy before main confrontation.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-fleet-defence",
+      "place_id": "fleet-defence",
+      "chapter": 9,
+      "carrier": "HMS Surprise",
+      "type": "naval-encounter",
+      "reader_scale": "regional",
+      "reader_significance": "Defence of convoy; repairs afterward",
+      "location_relation": "unknown sea position",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 9",
+          "assertion": "Defence of fleet and damage to Surprise.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 46; novel locator 9:329",
+          "assertion": "Convoy provides repair assistance.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-calcutta-call",
+      "place_id": "calcutta",
+      "chapter": 10,
+      "carrier": "HMS Surprise",
+      "type": "port-call",
+      "reader_scale": "regional",
+      "reader_significance": "Reward, Diana and duel aftermath",
+      "location_relation": "city/port vicinity",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 9",
+          "assertion": "Jack insists on escorting fleet to Calcutta.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 10",
+          "assertion": "Next chapter set in Calcutta.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 46; novel locator 9:329",
+          "assertion": "Index instead names Bombay after the engagement; conflicting report.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Next port is Calcutta.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-cape-return-region",
+      "place_id": "return-cape-region",
+      "chapter": 11,
+      "carrier": "HMS Surprise",
+      "type": "inferred-passage",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Return from Indian Ocean",
+      "location_relation": "broad southern Africa region, no fix",
+      "location_certainty": "inferred",
+      "evidence": [
+        {
+          "source_id": "gunroom-seltzer",
+          "locator": "HMS Surprise section",
+          "assertion": "Return appears to bypass Cape Town.",
+          "classification": "inferred"
+        },
+        {
+          "source_id": "gunroom-seltzer",
+          "locator": "HMS Surprise section",
+          "assertion": "Southern Africa return passage retained as inference, not established waypoint.",
+          "classification": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "03-st-helena-bypass",
+      "place_id": "st-helena-bypass",
+      "chapter": 11,
+      "carrier": "HMS Surprise",
+      "type": "bypass",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Return voyage without island call",
+      "location_relation": "sea passage relative to island",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "St Helena bypassed, no visit.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-tenerife-sighting",
+      "place_id": "tenerife",
+      "chapter": 11,
+      "carrier": "HMS Surprise",
+      "type": "sighting",
+      "reader_scale": "regional",
+      "reader_significance": "Approaching Madeira",
+      "location_relation": "island seen at distance",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "Peak of Tenerife sighted before Madeira.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-madeira-call",
+      "place_id": "madeira",
+      "chapter": 11,
+      "carrier": "HMS Surprise",
+      "type": "island-call",
+      "reader_scale": "regional",
+      "reader_significance": "Awaiting Sophia; Diana’s letter",
+      "location_relation": "island port unspecified",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "At Madeira; Sophie not yet present.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 47; novel locator 11:371, 375–377",
+          "assertion": "Letters at Madeira and later encounter.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-closing-reunion",
+      "place_id": "closing-at-sea",
+      "chapter": 11,
+      "carrier": "HMS Surprise",
+      "type": "book-end",
+      "reader_scale": "regional",
+      "reader_significance": "Sophia rejoins Jack",
+      "location_relation": "sea after departing Madeira; no fix",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "Encounter with Euryalus and Ethalion after Madeira; Sophia aboard Ethalion.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Reunion at sea after departure.",
+          "classification": "secondary-reported"
+        }
+      ]
+    }
+  ],
+  "legs": [
+    {
+      "id": "03-leg-toulon-blockade--coast-station",
+      "from_occurrence_id": "03-toulon-blockade",
+      "to_occurrence_id": "03-coast-station",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 2",
+          "assertion": "Blockade then coastal action.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Coastal track not described.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-coast-station--port-vendres-action",
+      "from_occurrence_id": "03-coast-station",
+      "to_occurrence_id": "03-port-vendres-action",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 39; novel locator 2:42–50",
+          "assertion": "Coastal station followed by Port Vendres operations.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Exact first station and run unknown.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-port-vendres-action--minorca-rendezvous",
+      "from_occurrence_id": "03-port-vendres-action",
+      "to_occurrence_id": "03-minorca-rendezvous",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 2",
+          "assertion": "After gunboat capture they head for Minorca.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No course/landfalls known.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-minorca-rendezvous--mahon-rescue",
+      "from_occurrence_id": "03-minorca-rendezvous",
+      "to_occurrence_id": "03-mahon-rescue",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 40; novel locator 3:66–73",
+          "assertion": "Rescue party takes captured gunboat after rendezvous fails.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Aubrey switches to gunboat; Lively position not fixed.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-mahon-rescue--portsmouth-return",
+      "from_occurrence_id": "03-mahon-rescue",
+      "to_occurrence_id": "03-portsmouth-return",
+      "mode": "sea",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 3",
+          "assertion": "Departure from Mahon.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 4",
+          "assertion": "Narrative resumes in Portsmouth.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Gibraltar ordered earlier but not verified as a call; reboarding Lively unverified.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-portsmouth-return--london-grapes",
+      "from_occurrence_id": "03-portsmouth-return",
+      "to_occurrence_id": "03-london-grapes",
+      "mode": "land",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 4",
+          "assertion": "Portsmouth followed by scenes in London; Jack shelters at Grapes.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Exact transfer and arrest location not verified.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-london-grapes--wolmer-rendezvous",
+      "from_occurrence_id": "03-london-grapes",
+      "to_occurrence_id": "03-wolmer-rendezvous",
+      "mode": "land",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 4",
+          "assertion": "Jack hastens from the Grapes to rendezvous at Wolmer Cross.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Road route unknown.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-wolmer-rendezvous--surprise-departure-gap",
+      "from_occurrence_id": "03-wolmer-rendezvous",
+      "to_occurrence_id": "03-surprise-departure-gap",
+      "mode": "mixed",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 4",
+          "assertion": "On way to new command.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 5",
+          "assertion": "Surprise now at sea.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No verified departure port.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-surprise-departure-gap--atlantic-calm",
+      "from_occurrence_id": "03-surprise-departure-gap",
+      "to_occurrence_id": "03-atlantic-calm",
+      "mode": "sea",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 5",
+          "assertion": "Ship in Atlantic after long passage.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Omitted Atlantic departure passage, no intermediate stops established.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-atlantic-calm--rocks-first",
+      "from_occurrence_id": "03-atlantic-calm",
+      "to_occurrence_id": "03-rocks-first",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 5",
+          "assertion": "Calm and boat excursion to rocks.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Near-equatorial position only.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-rocks-first--rocks-storm-gap",
+      "from_occurrence_id": "03-rocks-first",
+      "to_occurrence_id": "03-rocks-storm-gap",
+      "mode": "sea",
+      "continuity": "reported-deviation",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 41; novel locator 5:130–6:138",
+          "assertion": "Storm blows Surprise away.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No displacement geometry.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-rocks-storm-gap--rocks-recovery",
+      "from_occurrence_id": "03-rocks-storm-gap",
+      "to_occurrence_id": "03-rocks-recovery",
+      "mode": "sea",
+      "continuity": "reported-return",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Stephen recovered.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 41; novel locator 6:138",
+          "assertion": "Ship returns after separation.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Unknown time/distance.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-rocks-recovery--equator-southbound",
+      "from_occurrence_id": "03-rocks-recovery",
+      "to_occurrence_id": "03-equator-southbound",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Equator crossed after rocks episode.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Longitude unknown.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-equator-southbound--brazil-provision",
+      "from_occurrence_id": "03-equator-southbound",
+      "to_occurrence_id": "03-brazil-provision",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Heads for Brazil for green provisions.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Unidentified landfall.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-brazil-provision--rio-call",
+      "from_occurrence_id": "03-brazil-provision",
+      "to_occurrence_id": "03-rio-call",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Further sailing before Rio.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Separate calls retained.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-rio-call--cape-outbound",
+      "from_occurrence_id": "03-rio-call",
+      "to_occurrence_id": "03-cape-outbound",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Sails east and south to round Cape.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-seltzer",
+          "locator": "HMS Surprise section",
+          "assertion": "Cape Town bypassed.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No Cape Town port call.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-cape-outbound--southern-storm",
+      "from_occurrence_id": "03-cape-outbound",
+      "to_occurrence_id": "03-southern-storm",
+      "mode": "sea",
+      "continuity": "reported-order-with-uncertainty",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Rounding passage in roaring forties and storms.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Storm after rounding.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Relative order provisional; may overlap.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-southern-storm--madagascar-astern",
+      "from_occurrence_id": "03-southern-storm",
+      "to_occurrence_id": "03-madagascar-astern",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Later Madagascar astern.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No side of Madagascar established.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-madagascar-astern--bombay-call",
+      "from_occurrence_id": "03-madagascar-astern",
+      "to_occurrence_id": "03-bombay-call",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Heads to Bombay.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 7",
+          "assertion": "Refitting at Bombay.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No intervening call verified.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-bombay-call--east-indies-passage",
+      "from_occurrence_id": "03-bombay-call",
+      "to_occurrence_id": "03-east-indies-passage",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 7",
+          "assertion": "Ship ready to sail.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 8",
+          "assertion": "Kampong mission continues.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Sunda transit not established.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-east-indies-passage--stanhope-island-stop",
+      "from_occurrence_id": "03-east-indies-passage",
+      "to_occurrence_id": "03-stanhope-island-stop",
+      "mode": "sea",
+      "continuity": "reported-deviation",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 8",
+          "assertion": "Operation sought on island; envoy dies.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Island identity unresolved.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-stanhope-island-stop--china-fleet-meet",
+      "from_occurrence_id": "03-stanhope-island-stop",
+      "to_occurrence_id": "03-china-fleet-meet",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 8",
+          "assertion": "Mission abandoned.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 9",
+          "assertion": "China Fleet encounter.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Turnback course unverified.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-china-fleet-meet--linois-action",
+      "from_occurrence_id": "03-china-fleet-meet",
+      "to_occurrence_id": "03-linois-action",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Surprise departs convoy before meeting Linois.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No battle coordinates.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-linois-action--fleet-rejoin",
+      "from_occurrence_id": "03-linois-action",
+      "to_occurrence_id": "03-fleet-rejoin",
+      "mode": "sea",
+      "continuity": "reported-return",
+      "evidence": [
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Returns to merchant convoy to warn them.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Exact courses unknown.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-fleet-rejoin--fleet-defence",
+      "from_occurrence_id": "03-fleet-rejoin",
+      "to_occurrence_id": "03-fleet-defence",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Main encounter follows return to convoy.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 9",
+          "assertion": "Defence of fleet.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No geographic fix; separate occurrence preserves order.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-fleet-defence--calcutta-call",
+      "from_occurrence_id": "03-fleet-defence",
+      "to_occurrence_id": "03-calcutta-call",
+      "mode": "sea",
+      "continuity": "reported-passage-with-conflict",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 9",
+          "assertion": "Escort to Calcutta.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 10",
+          "assertion": "Calcutta scene.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 46; novel locator 9:329",
+          "assertion": "Index says Bombay.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Prefer consecutive chapters; flag index discrepancy.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-calcutta-call--cape-return-region",
+      "from_occurrence_id": "03-calcutta-call",
+      "to_occurrence_id": "03-cape-return-region",
+      "mode": "sea",
+      "continuity": "inferred",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "Heads home.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-seltzer",
+          "locator": "HMS Surprise section",
+          "assertion": "Return appears to bypass Cape Town.",
+          "classification": "inferred"
+        }
+      ],
+      "comment": "No intermediate passage established.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-cape-return-region--st-helena-bypass",
+      "from_occurrence_id": "03-cape-return-region",
+      "to_occurrence_id": "03-st-helena-bypass",
+      "mode": "sea",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "Bypass St Helena.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-seltzer",
+          "locator": "HMS Surprise section",
+          "assertion": "Apparent Cape Town bypass.",
+          "classification": "inferred"
+        }
+      ],
+      "comment": "No exact order beyond broad ocean geography.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-st-helena-bypass--tenerife-sighting",
+      "from_occurrence_id": "03-st-helena-bypass",
+      "to_occurrence_id": "03-tenerife-sighting",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "St Helena bypass before Tenerife sighting.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No ship positions.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-tenerife-sighting--madeira-call",
+      "from_occurrence_id": "03-tenerife-sighting",
+      "to_occurrence_id": "03-madeira-call",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "Tenerife then Madeira.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No Tenerife visit.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "03-leg-madeira-call--closing-reunion",
+      "from_occurrence_id": "03-madeira-call",
+      "to_occurrence_id": "03-closing-reunion",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "Leaves Madeira, meets British frigates.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Reunion at sea after Madeira.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No England landfall within novel.",
+      "shaping_geometry": null
+    }
+  ],
+  "subsidiary_tracks": [
+    {
+      "id": "03-stephen-opening",
+      "actor": "Stephen Maturin",
+      "diverges_from": null,
+      "rejoins_at": "03-mahon-rescue",
+      "sequence": [
+        {
+          "id": "03-opening-mapes",
+          "place_id": "mapes-court",
+          "type": "visit",
+          "location_relation": "unlocated house",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 1",
+              "assertion": "Stephen visits Sophia at Mapes Court.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-opening-london",
+          "place_id": "london",
+          "type": "visit",
+          "location_relation": "city-level",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 1",
+              "assertion": "Entomological Society meeting and intelligence discussion in London.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-opening-mission-gap",
+          "place_id": null,
+          "type": "journey-gap",
+          "location_relation": "route to Minorca not established",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 1",
+              "assertion": "Mission to Spain planned.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 2",
+              "assertion": "Stephen held in Minorca.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-opening-mahon",
+          "place_id": "port-mahon",
+          "type": "detention",
+          "location_relation": "town/house area",
+          "evidence": [
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 40; novel locator 3:66–73",
+              "assertion": "Stephen detained in Port Mahon.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 1",
+          "assertion": "Stephen’s opening scenes occur while Jack is away.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 3",
+          "assertion": "Reunited through rescue.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "No independent route to Spain fabricated."
+    },
+    {
+      "id": "03-stephen-convalescence",
+      "actor": "Stephen Maturin",
+      "diverges_from": "03-portsmouth-return",
+      "rejoins_at": "03-wolmer-rendezvous",
+      "sequence": [
+        {
+          "id": "03-convalescence-london",
+          "place_id": "london",
+          "type": "visit",
+          "location_relation": "city-level",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 4",
+              "assertion": "Stephen recovering at Grapes.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-convalescence-bath",
+          "place_id": "bath",
+          "type": "visit",
+          "location_relation": "city-level",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 4",
+              "assertion": "Convalesces in Bath.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-convalescence-pickup",
+          "place_id": "mapes-court",
+          "type": "nearby-rendezvous",
+          "location_relation": "near Sophia’s home, site unknown",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 4",
+              "assertion": "Picks Sophia up near her house.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-convalescence-wolmer",
+          "place_id": "wolmer-cross",
+          "type": "rejoin",
+          "location_relation": "road junction unlocated",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 4",
+              "assertion": "Meets Jack at Wolmer Cross.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 4",
+          "assertion": "Separate overland journeys end in common rendezvous.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Route roads unknown."
+    },
+    {
+      "id": "03-stephen-rocks",
+      "actor": "Stephen Maturin and Lt Nicolls",
+      "diverges_from": "03-rocks-first",
+      "rejoins_at": "03-rocks-recovery",
+      "sequence": [
+        {
+          "id": "03-rocks-landing",
+          "place_id": "st-pauls-rocks",
+          "type": "landing",
+          "location_relation": "on rocks",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 5",
+              "assertion": "Two men reach rocks by boat.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-rocks-stranded",
+          "place_id": "st-pauls-rocks",
+          "type": "stay",
+          "location_relation": "on rocks",
+          "evidence": [
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 41; novel locator 5:130–6:138",
+              "assertion": "Squall leaves Stephen marooned; Nicolls lost.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-rocks-pickup",
+          "place_id": "st-pauls-rocks",
+          "type": "pickup",
+          "location_relation": "on rocks / boat transfer",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 6",
+              "assertion": "Barge takes Stephen off.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 5",
+          "assertion": "Boat excursion and separation.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Recovered.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Duration contradictory: retain no exact elapsed time."
+    },
+    {
+      "id": "03-stephen-bombay-local",
+      "actor": "Stephen Maturin (with other characters where reported)",
+      "diverges_from": "03-bombay-call",
+      "rejoins_at": "03-bombay-call",
+      "sequence": [
+        {
+          "id": "03-bombay-market",
+          "place_id": "bombay-bazaar",
+          "type": "visit",
+          "location_relation": "market unidentified",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 7",
+              "assertion": "Dil encountered amid city streets and market scenes.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-bombay-hill",
+          "place_id": "malabar-hill",
+          "type": "visit",
+          "location_relation": "slopes below Towers of Silence",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 7",
+              "assertion": "Stephen meets a Parsee near Towers of Silence on Malabar Hill.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-bombay-elephanta",
+          "place_id": "elephanta",
+          "type": "excursion",
+          "location_relation": "island caves",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 7",
+              "assertion": "Excursion with Diana and diplomatic party to Elephanta caves.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-bombay-market-return",
+          "place_id": "bombay-bazaar",
+          "type": "return",
+          "location_relation": "market unidentified",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 7",
+              "assertion": "Stephen goes back to bazaar seeking Dil.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "03-bombay-funeral",
+          "place_id": "bombay-burning-ghats",
+          "type": "visit",
+          "location_relation": "unidentified waterfront ghat",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 7",
+              "assertion": "Stephen carries Dil to the burning ghats.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 7",
+          "assertion": "Multiple shore episodes while refitting.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Selected relative order from commentary; not a complete walking route. Rejoin at same principal port occurrence."
+    },
+    {
+      "id": "03-stephen-calcutta-local",
+      "actor": "Stephen Maturin",
+      "diverges_from": "03-calcutta-call",
+      "rejoins_at": "03-calcutta-call",
+      "sequence": [
+        {
+          "id": "03-calcutta-maidan",
+          "place_id": "maidan",
+          "type": "visit",
+          "location_relation": "park, precise site unknown",
+          "evidence": [
+            {
+              "source_id": "press-gang",
+              "locator": "HMS Surprise, chapter 10",
+              "assertion": "Duel on Maidan near Hooghly.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 10",
+          "assertion": "Duel during Calcutta stay.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "Recuperation aboard.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "No exact duel position or local route."
+    }
+  ],
+  "incidents": [
+    {
+      "id": "03-garden-house",
+      "place_id": "port-mahon",
+      "anchor_occurrence_id": "03-mahon-rescue",
+      "description": "Rescue at Garden House in the town; exact site unresolved.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 40; novel locator 3:66–73",
+          "assertion": "Garden House identified as rescue setting.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-marooning",
+      "place_id": "st-pauls-rocks",
+      "anchor_occurrence_id": "03-rocks-first",
+      "description": "Stephen’s shore excursion becomes a prolonged separation after a squall.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 5",
+          "assertion": "Shore excursion and storm.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Rescue.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 41; novel locator 5:130–6:138",
+          "assertion": "Several days reported.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-brazil-sloth",
+      "place_id": "brazil-first-stop",
+      "anchor_occurrence_id": "03-brazil-provision",
+      "description": "Provisions and Stephen’s sloth obtained on Brazilian coast.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "First Brazil stop and sloth.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-rio-sloth",
+      "place_id": "rio",
+      "anchor_occurrence_id": "03-rio-call",
+      "description": "Sloth left behind at Rio; mail and ship work.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 43; novel locator 6:166",
+          "assertion": "Sloth left with Franciscans at Rio.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Ship improvements and letters.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-cape-storm",
+      "place_id": "southern-ocean-storm",
+      "anchor_occurrence_id": "03-southern-storm",
+      "description": "Heavy weather damages the ship on southern passage.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 6",
+          "assertion": "Storm during passage to India.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-dil",
+      "place_id": "bombay-bazaar",
+      "anchor_occurrence_id": "03-bombay-call",
+      "description": "Dil’s story unfolds during Stephen’s city explorations; exact market not fixed.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 7",
+          "assertion": "Dil and bazaar episodes.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-dil-funeral",
+      "place_id": "bombay-burning-ghats",
+      "anchor_occurrence_id": "03-bombay-call",
+      "description": "Stephen arranges Dil’s funeral at the burning ghats; exact site not fixed.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 7",
+          "assertion": "Carries Dil to burning ghats.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-stanhope",
+      "place_id": "stanhope-island",
+      "anchor_occurrence_id": "03-stanhope-island-stop",
+      "description": "Landing to try to save Stanhope ends with burial ashore and cancellation of mission.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 8",
+          "assertion": "Envoy dies and is buried on island.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-duel",
+      "place_id": "maidan",
+      "anchor_occurrence_id": "03-calcutta-call",
+      "description": "Duel on the Maidan; Stephen later receives treatment aboard.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 10",
+          "assertion": "Duel location.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "Treatment afterwards.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-hooghly-setting",
+      "place_id": "hooghly",
+      "anchor_occurrence_id": "03-calcutta-call",
+      "description": "Hooghly is the river setting of Calcutta; no independent vessel waypoint fixed.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 10",
+          "assertion": "Mentions Hooghly and Maidan overlooking river.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-reunion",
+      "place_id": "closing-at-sea",
+      "anchor_occurrence_id": "03-closing-reunion",
+      "description": "Sophia arrives via Ethalion after Surprise’s Madeira stop.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "Euryalus and Ethalion encounter; Sophia passenger.",
+          "classification": "secondary-reported"
+        }
+      ]
+    }
+  ],
+  "non_travel_references": [
+    {
+      "id": "03-gibraltar-intent",
+      "name": "Gibraltar",
+      "category": "ordered-not-confirmed",
+      "reason": "Orders name Gibraltar, but actual call not established; do not connect via a port waypoint.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 2",
+          "assertion": "Ordered to Gibraltar after Minorca.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 4",
+          "assertion": "Passage after Mahon not described; commentary speculates Gibraltar.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-plymouth-intent",
+      "name": "Plymouth",
+      "category": "intended-not-confirmed",
+      "reason": "Heading for Plymouth and new ship; not verified embarkation or sailing port.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 4",
+          "assertion": "Intent to reach Plymouth and Surprise.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 5",
+          "assertion": "Narrative resumes at sea.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-kampong-intent",
+      "name": "Kampong",
+      "category": "planned-not-reached",
+      "reason": "Mission abandoned at island before arrival.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 8",
+          "assertion": "Mission ended after Stanhope’s death.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-sunda-intent",
+      "name": "Sunda Strait",
+      "category": "approach-not-transit",
+      "reason": "Reported direction, no confirmed passage through strait.",
+      "evidence": [
+        {
+          "source_id": "wiki-03",
+          "locator": "Plot section",
+          "assertion": "Toward Sunda Strait; mission abandoned.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-cape-town",
+      "name": "Cape Town",
+      "category": "bypassed",
+      "reason": "Not an actual call.",
+      "evidence": [
+        {
+          "source_id": "gunroom-seltzer",
+          "locator": "HMS Surprise section",
+          "assertion": "Cape Town bypassed outward; apparent bypass on return.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-pulo-aura",
+      "name": "Pulo Aura",
+      "category": "historical-analogue",
+      "reason": "Real-world site of historical event not admissible as fictional engagement location.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 9",
+          "assertion": "Reported longitude differs from historical battle.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-seltzer",
+          "locator": "HMS Surprise section",
+          "assertion": "Historical analogue occurred earlier.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-st-helena",
+      "name": "St Helena",
+      "category": "bypassed",
+      "reason": "Retain bypass as sea occurrence, not landing.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "Island bypassed.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-tinnevelly",
+      "name": "Tinnevelly",
+      "category": "mentioned-not-visited",
+      "reason": "Pearl-fishery reference is not travel evidence.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 10",
+          "assertion": "Tinnevelly mentioned in connection with pearls.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-hermione-recollection",
+      "name": "La Guayra / Puerto Cabello",
+      "category": "recollection",
+      "reason": "Earlier Hermione incident reported as reminiscence, not present-voyage call.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 42; novel locator 6:147–148",
+          "assertion": "Earlier cutting-out episode recounted.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "03-england-end",
+      "name": "England (return)",
+      "category": "future-not-reached",
+      "reason": "Homeward intention is not book-end landfall.",
+      "evidence": [
+        {
+          "source_id": "press-gang",
+          "locator": "HMS Surprise, chapter 11",
+          "assertion": "Reunion at sea and plan to go home.",
+          "classification": "secondary-reported"
+        }
+      ]
+    }
+  ]
+}

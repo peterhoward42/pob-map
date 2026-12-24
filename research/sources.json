@@ -1,0 +1,809 @@
+{
+  "register_version": "0.2",
+  "research_protocol_version": "0.1",
+  "as_of": "2026-12-24",
+  "phase": "Phase 2 — first pilot, HMS Surprise",
+  "scope_note": "Phase 1 retained; Phase 2 additions document actual book 03 consultation and per-feature geographic references. Source rights remain separately assessed; working record not cleared for publication.",
+  "sources": [
+    {
+      "id": "bib-norton-2011",
+      "author": "W. W. Norton & Company",
+      "title": "Patrick O’Brian’s Acclaimed Aubrey/Maturin Series to Be Released in e-Book Format",
+      "type": "publisher_bibliography",
+      "url": "https://www.patrickobrian.com/pobebookrelease.pdf",
+      "version": "21 Nov 2011 press release",
+      "accessed_on": "2026-12-23",
+      "access_status": "public PDF read",
+      "consulted_locators": [
+        "p. 1: series order",
+        "p. 3: ebook ISBNs and brief descriptions"
+      ],
+      "coverage": "All 20 completed novels",
+      "assessment": "Authoritative US publisher inventory and evidence of ebook publication, not full text or route evidence.",
+      "rights": {
+        "known_terms": "Publisher press material; no general reuse license established.",
+        "permission_status": "Bibliographic citation only; no text reproduced.",
+        "contact": null
+      },
+      "relationships": [
+        "Hosted by the Patrick O'Brian Compendium, not authored by that site."
+      ],
+      "phase1_use": "inventory_verification",
+      "additional_urls": []
+    },
+    {
+      "id": "bib-compendium",
+      "author": "Tony Townsend",
+      "title": "Aubrey Maturin Series Chronology",
+      "type": "bibliography",
+      "url": "https://www.patrickobrian.com/am_chrono.htm",
+      "version": "Site copyright 2000–2014",
+      "accessed_on": "2026-12-23",
+      "access_status": "public page read",
+      "consulted_locators": [
+        "Publication-order list, items 1–21"
+      ],
+      "coverage": "20 completed plus unfinished 21st",
+      "assessment": "Confirms order and British title Clarissa Oakes vs US The Truelove.",
+      "rights": {
+        "known_terms": "All rights reserved, as indicated in footer.",
+        "permission_status": "Bibliographic citation only.",
+        "contact": "Compendium home page: jack@patrickobrian.com"
+      },
+      "relationships": [],
+      "phase1_use": "inventory_verification",
+      "additional_urls": []
+    },
+    {
+      "id": "primary-01-sample",
+      "author": "Patrick O’Brian",
+      "title": "Master and Commander",
+      "type": "primary_novel_sample",
+      "url": "https://www.perlego.com/book/670133/master-and-commander-pdf",
+      "version": "HarperCollins ebook (2011), ISBN 9780007429288",
+      "accessed_on": "2026-12-23",
+      "access_status": "public sample read; full subscription access not tested",
+      "consulted_locators": [
+        "Chapter One, opening at Port Mahon"
+      ],
+      "coverage": "Master and Commander",
+      "assessment": "Actual novel excerpt anchors the opening; cannot establish the full Mediterranean itinerary.",
+      "rights": {
+        "known_terms": "Copyrighted novel; Perlego subscription platform, no open corpus or redistribution grant identified.",
+        "permission_status": "Sample consultation only. Full authorized access and any automation requirements unresolved.",
+        "contact": "HarperCollins / relevant territory publisher and O’Brian estate; use publisher permissions channels."
+      },
+      "relationships": [
+        "Primary literary work; all secondary descriptions ultimately refer to it."
+      ],
+      "phase1_use": "consulted_for_assessment",
+      "additional_urls": []
+    },
+    {
+      "id": "primary-03-sample",
+      "author": "Patrick O’Brian",
+      "title": "HMS Surprise",
+      "type": "primary_novel_sample",
+      "url": "https://www.perlego.com/book/670135/hms-surprise-pdf",
+      "version": "HarperCollins ebook (2011), ISBN 9780007429301",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public opening sample revisited; full novel not accessible",
+      "consulted_locators": [
+        "Chapter One, opening Admiralty meeting",
+        "Opening chapter preview revisited; no route claims admitted as primary-attested"
+      ],
+      "coverage": "HMS Surprise",
+      "assessment": "Actual opening prose accessible; little geographical evidence for the later voyage in the sampled portion. Phase 2: No sufficient primary route evidence admitted to pilot.",
+      "rights": {
+        "known_terms": "Copyrighted novel; Perlego subscription platform, no open corpus or redistribution grant identified.",
+        "permission_status": "Sample consultation only. Full authorized access and any automation requirements unresolved.",
+        "contact": "HarperCollins / relevant territory publisher and O’Brian estate; use publisher permissions channels."
+      },
+      "relationships": [
+        "Primary literary work; all secondary descriptions ultimately refer to it."
+      ],
+      "phase1_use": "consulted_for_assessment",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_03"
+    },
+    {
+      "id": "primary-10-sample",
+      "author": "Patrick O’Brian",
+      "title": "The Far Side of the World",
+      "type": "primary_novel_sample",
+      "url": "https://www.perlego.com/book/670142/the-far-side-of-the-world-pdf",
+      "version": "HarperCollins ebook (2011), ISBN 9780007429370",
+      "accessed_on": "2026-12-23",
+      "access_status": "public sample read; full subscription access not tested",
+      "consulted_locators": [
+        "Chapter One, opening report to Commander-in-Chief; Gibraltar shore scene"
+      ],
+      "coverage": "The Far Side of the World",
+      "assessment": "Actual text distinguishes recollections of the preceding mission from current setting; does not verify Pacific itinerary.",
+      "rights": {
+        "known_terms": "Copyrighted novel; Perlego subscription platform, no open corpus or redistribution grant identified.",
+        "permission_status": "Sample consultation only. Full authorized access and any automation requirements unresolved.",
+        "contact": "HarperCollins / relevant territory publisher and O’Brian estate; use publisher permissions channels."
+      },
+      "relationships": [
+        "Primary literary work; all secondary descriptions ultimately refer to it."
+      ],
+      "phase1_use": "consulted_for_assessment",
+      "additional_urls": []
+    },
+    {
+      "id": "wiki-01",
+      "author": "Wikipedia contributors",
+      "title": "Master and Commander",
+      "type": "general_narrative_summary",
+      "url": "https://en.wikipedia.org/wiki/Master_and_Commander",
+      "version": "Live article; exact revision not captured",
+      "accessed_on": "2026-12-23",
+      "access_status": "public article read",
+      "consulted_locators": [
+        "Plot or Plot summary section"
+      ],
+      "coverage": "Novel 01",
+      "assessment": "Broad Mediterranean setting, opening and closing locations, but cruise details compressed.",
+      "rights": {
+        "known_terms": "Wikipedia text generally CC BY-SA 4.0 (and often GFDL); see https://en.wikipedia.org/wiki/Wikipedia:Copyrights. Underlying novel rights are separate.",
+        "permission_status": "Consult for brief original claim-level observations. Do not copy plot prose; review applicable attribution/share-alike and downstream publication rights.",
+        "contact": null
+      },
+      "relationships": [
+        "Editorial sources and dependencies of individual plot claims have not been established; don't assume independent corroboration."
+      ],
+      "phase1_use": "sampled_narrative",
+      "additional_urls": []
+    },
+    {
+      "id": "wiki-03",
+      "author": "Wikipedia contributors",
+      "title": "HMS Surprise (novel)",
+      "type": "general_narrative_summary",
+      "url": "https://en.wikipedia.org/wiki/HMS_Surprise_(novel)",
+      "version": "Live article; exact revision not captured",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public article plot and selected character context read",
+      "consulted_locators": [
+        "Plot or Plot summary section",
+        "Plot section, including Brazil, first encounter/rejoin/convoy defence, Calcutta and closing reunion",
+        "Characters section, Pullings / approach toward Sunda Strait"
+      ],
+      "coverage": "Novel 03",
+      "assessment": "Substantial sequence including several oceanic and Indian Ocean passages; distinguishes intended mission from later change of plan, but not complete local geography. Phase 2: High-level backbone and independent-looking corroboration, not proof of independence. Exact revision remains uncaptured; accessed date retained. No source prose copied.",
+      "rights": {
+        "known_terms": "Wikipedia text generally CC BY-SA 4.0 (and often GFDL); see https://en.wikipedia.org/wiki/Wikipedia:Copyrights. Underlying novel rights are separate.",
+        "permission_status": "Consult for brief original claim-level observations. Do not copy plot prose; review applicable attribution/share-alike and downstream publication rights.",
+        "contact": null
+      },
+      "relationships": [
+        "Editorial sources and dependencies of individual plot claims have not been established; don't assume independent corroboration."
+      ],
+      "phase1_use": "sampled_narrative",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_03"
+    },
+    {
+      "id": "wiki-10",
+      "author": "Wikipedia contributors",
+      "title": "The Far Side of the World",
+      "type": "general_narrative_summary",
+      "url": "https://en.wikipedia.org/wiki/The_Far_Side_of_the_World",
+      "version": "Live article; exact revision not captured",
+      "accessed_on": "2026-12-23",
+      "access_status": "public article read",
+      "consulted_locators": [
+        "Plot or Plot summary section"
+      ],
+      "coverage": "Novel 10",
+      "assessment": "Useful broad Atlantic-to-eastern-Pacific topology; final island and storm course not placed exactly; destination language must not be treated as arrival.",
+      "rights": {
+        "known_terms": "Wikipedia text generally CC BY-SA 4.0 (and often GFDL); see https://en.wikipedia.org/wiki/Wikipedia:Copyrights. Underlying novel rights are separate.",
+        "permission_status": "Consult for brief original claim-level observations. Do not copy plot prose; review applicable attribution/share-alike and downstream publication rights.",
+        "contact": null
+      },
+      "relationships": [
+        "Editorial sources and dependencies of individual plot claims have not been established; don't assume independent corroboration."
+      ],
+      "phase1_use": "sampled_narrative",
+      "additional_urls": []
+    },
+    {
+      "id": "wiki-15",
+      "author": "Wikipedia contributors",
+      "title": "Clarissa Oakes",
+      "type": "general_narrative_summary",
+      "url": "https://en.wikipedia.org/wiki/Clarissa_Oakes",
+      "version": "Live article; exact revision not captured",
+      "accessed_on": "2026-12-23",
+      "access_status": "public article read",
+      "consulted_locators": [
+        "Plot or Plot summary section"
+      ],
+      "coverage": "Novel 15",
+      "assessment": "Possible later antimeridian test candidate; Sydney-area departure, Tonga and a fictional Pacific destination reported.",
+      "rights": {
+        "known_terms": "Wikipedia text generally CC BY-SA 4.0 (and often GFDL); see https://en.wikipedia.org/wiki/Wikipedia:Copyrights. Underlying novel rights are separate.",
+        "permission_status": "Consult for brief original claim-level observations. Do not copy plot prose; review applicable attribution/share-alike and downstream publication rights.",
+        "contact": null
+      },
+      "relationships": [
+        "Editorial sources and dependencies of individual plot claims have not been established; don't assume independent corroboration."
+      ],
+      "phase1_use": "sampled_narrative",
+      "additional_urls": []
+    },
+    {
+      "id": "summary-super-01",
+      "author": "SuperSummary",
+      "title": "Master and Commander — summary and chapter guide",
+      "type": "commercial_study_guide",
+      "url": "https://www.supersummary.com/master-and-commander/summary/",
+      "version": "Guide identifies 1990 W. W. Norton edition; current site",
+      "accessed_on": "2026-12-23",
+      "access_status": "public overview and limited chapter sample read; later material gated",
+      "consulted_locators": [
+        "Plot Summary",
+        "Chapters 1–2 sample",
+        "Chapters 3–4 sample (blurred/gated after opening)"
+      ],
+      "coverage": "Novel 01",
+      "assessment": "Independent-looking account, but lacks complete port sequence. Edition attribution useful; no complete free chapter guide verified.",
+      "rights": {
+        "known_terms": "All rights reserved; subscriber content and site terms apply.",
+        "permission_status": "Limited public consultation only; no copying or subscription bypass.",
+        "contact": null
+      },
+      "relationships": [
+        "Depends on named Norton edition; independence from other summaries not established."
+      ],
+      "phase1_use": "sampled_narrative",
+      "additional_urls": [
+        "https://www.supersummary.com/master-and-commander/chapters-1-2-summary/",
+        "https://www.supersummary.com/master-and-commander/chapters-3-4-summary/"
+      ]
+    },
+    {
+      "id": "schuyler-bill",
+      "author": "Michael R. Schuyler",
+      "title": "The Butcher’s Bill",
+      "type": "specialist_narrative_incident_index",
+      "url": "https://www.patrickobrian.com/butchers%20bill.pdf",
+      "version": "2006; 286-page PDF; Norton paperback pagination explained in front matter",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public PDF, book 03 section read",
+      "consulted_locators": [
+        "Title page / introduction pp. 4–8",
+        "Novel 01 pp. 10–17, especially p. 13 (ch. 7:221–225)",
+        "Novel 03 pp. 41, 47 (ch. 5–6, 11)",
+        "Novel 10 pp. 128–134, especially pp. 129–131 (ch. 4–6)",
+        "Novel 03, printed PDF pp. 39–47; chapter and novel page locators where relevant"
+      ],
+      "coverage": "20 completed novels and unfinished 21st; selected incident coverage",
+      "assessment": "High value incident-finding aid with chapter/page references. Includes recollections, other ships and events not involving principal pair. Not continuous voyage log; claims and locator pagination must be checked. Phase 2: Useful for Port Vendres, Garden House and shipboard episodes; p. 46 incorrectly or ambiguously reports Bombay after the engagement, contrary to consecutive chapter commentary and general synopsis. Page 47 prints an anomalous 11:237 for the closing reunion, so do not assume that locator is accurate.",
+      "rights": {
+        "known_terms": "Copyright 2006 Michael R. Schuyler; all rights reserved on title page.",
+        "permission_status": "Reference narrowly with attribution, no wholesale extraction; permission needed before adapting curated index. Full text verification still required for primary-attested status.",
+        "contact": "Michael@schuyler.com (printed in PDF; current validity not verified)."
+      },
+      "relationships": [
+        "Hosted by Tony Townsend's Compendium; cites Norton paperback novels; not a mapping dataset."
+      ],
+      "phase1_use": "sampled_narrative",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_03"
+    },
+    {
+      "id": "press-gang",
+      "author": "spectioneer (blog byline)",
+      "title": "Press Gang — chapter-by-chapter commentary",
+      "type": "reader_chapter_commentary",
+      "url": "https://vappleman.wordpress.com/",
+      "version": "Blog posts dated 2014–2024 in sample",
+      "accessed_on": "2026-12-24",
+      "access_status": "All eleven public chapter commentaries retrieved and consulted for book 03",
+      "consulted_locators": [
+        "HMS Surprise — Chapter Five (17 Dec 2014)",
+        "HMS Surprise — Chapter Eleven (24 Mar 2022)",
+        "Home page: The Surgeon’s Mate ch. 3 (23 Aug 2024)",
+        "HMS Surprise, chapter 1: https://vappleman.wordpress.com/2014/11/23/hms-surprise-chapter-one/",
+        "HMS Surprise, chapter 2: https://vappleman.wordpress.com/2014/11/24/hms-surprise-chapter-two/",
+        "HMS Surprise, chapter 3: https://vappleman.wordpress.com/2014/11/25/hms-surprise-chapter-three/",
+        "HMS Surprise, chapter 4: https://vappleman.wordpress.com/2014/11/29/hms-surprise-chapter-four/",
+        "HMS Surprise, chapter 5: https://vappleman.wordpress.com/2014/12/17/hms-surprise-chapter-five/",
+        "HMS Surprise, chapter 6: https://vappleman.wordpress.com/2015/02/04/hms-surprise-chapter-six/",
+        "HMS Surprise, chapter 7: https://vappleman.wordpress.com/2022/02/21/hms-surprise-chapter-seven/",
+        "HMS Surprise, chapter 8: https://vappleman.wordpress.com/2022/02/25/hms-surprise-chapter-8/",
+        "HMS Surprise, chapter 9: https://vappleman.wordpress.com/2022/02/26/hms-surprise-chapter-nine/",
+        "HMS Surprise, chapter 10: https://vappleman.wordpress.com/2022/03/06/hms-surprise-chapter-ten/",
+        "HMS Surprise, chapter 11: https://vappleman.wordpress.com/2022/03/24/hms-surprise-chapter-eleven/"
+      ],
+      "coverage": "All 11 chapters of book 03 confirmed; sample in book 07, rest of series unaudited",
+      "assessment": "Useful chronological close reading and distinction of scene/mention; ch. 5 is especially rich in incident geography. Narrative commentary, not authoritative coordinate source. Home page did not establish coverage for book 10. Phase 2: Primary practical research source for this pilot, with strong local detail and ordered episode references. No full primary-text verification; individual omissions and interpretations possible.",
+      "rights": {
+        "known_terms": "No reuse license verified; may contain novel excerpts and third-party illustrations.",
+        "permission_status": "Cite individual original observations, do not reproduce text or images.",
+        "contact": "Blog comment/contact mechanism; real name or email not confirmed."
+      },
+      "relationships": [
+        "Close reading of novels; specific edition and secondary dependencies not verified."
+      ],
+      "phase1_use": "sampled_narrative",
+      "additional_urls": [
+        "https://vappleman.wordpress.com/2014/12/17/hms-surprise-chapter-five/",
+        "https://vappleman.wordpress.com/2022/03/24/hms-surprise-chapter-eleven/",
+        "https://vappleman.wordpress.com/2014/11/23/hms-surprise-chapter-one/",
+        "https://vappleman.wordpress.com/2014/11/24/hms-surprise-chapter-two/",
+        "https://vappleman.wordpress.com/2014/11/25/hms-surprise-chapter-three/",
+        "https://vappleman.wordpress.com/2014/11/29/hms-surprise-chapter-four/",
+        "https://vappleman.wordpress.com/2015/02/04/hms-surprise-chapter-six/",
+        "https://vappleman.wordpress.com/2022/02/21/hms-surprise-chapter-seven/",
+        "https://vappleman.wordpress.com/2022/02/25/hms-surprise-chapter-8/",
+        "https://vappleman.wordpress.com/2022/02/26/hms-surprise-chapter-nine/",
+        "https://vappleman.wordpress.com/2022/03/06/hms-surprise-chapter-ten/"
+      ],
+      "phase2_use": "consulted_book_03"
+    },
+    {
+      "id": "corey-03",
+      "author": "Joshua Corey",
+      "title": "H.M.S. Surprise",
+      "type": "reader_literary_essay",
+      "url": "https://joshuacorey.substack.com/p/hms-surprise",
+      "version": "27 Dec 2021; page includes later reread preface",
+      "accessed_on": "2026-12-23",
+      "access_status": "public essay read",
+      "consulted_locators": [
+        "Opening discussion of rescue, India mission and equatorial island episode"
+      ],
+      "coverage": "Novel 03; broader essay series suggested but not audited",
+      "assessment": "Corroborative narrative reading and evidence of reader significance; not an itinerary.",
+      "rights": {
+        "known_terms": "No open reuse license verified.",
+        "permission_status": "Reference individually; no reproduction.",
+        "contact": null
+      },
+      "relationships": [
+        "Mentions Wikipedia for the island's geography; narrative account appears based on rereading, independence of every claim untested."
+      ],
+      "phase1_use": "sampled_narrative",
+      "additional_urls": []
+    },
+    {
+      "id": "gunroom-seltzer",
+      "author": "Don Seltzer",
+      "title": "Aubrey-Maturin Chronology",
+      "type": "specialist_chronology",
+      "url": "https://www.hmssurprise.org/aubrey-maturin-chronology",
+      "version": "Undated live page",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public chronology revisited",
+      "consulted_locators": [
+        "Introduction; Master and Commander; HMS Surprise; From The Surgeon's Mate to The Commodore",
+        "HMS Surprise section, blockade, Cape Town bypass and chronology caveats"
+      ],
+      "coverage": "Series-level historical chronology; later stretch grouped",
+      "assessment": "Useful discriminator between fictional order and real dates; acknowledges contradictions. Not granular route evidence. Explicitly differentiates historical dates from fiction. Phase 2: Distinguishes historical comparator and fictional events. Return Cape passage only an inference; England in 1806 is from retrospective evidence, not closing book scene.",
+      "rights": {
+        "known_terms": "No reuse license verified.",
+        "permission_status": "Consult narrowly; no wholesale reproduction.",
+        "contact": null
+      },
+      "relationships": [
+        "Hosted by Gunroom; cross-linked from Compendium via outdated URL."
+      ],
+      "phase1_use": "sampled_narrative",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_03"
+    },
+    {
+      "id": "bookrags-10",
+      "author": "BookRags",
+      "title": "The Far Side of the World — study guide",
+      "type": "commercial_study_guide",
+      "url": "https://www.bookrags.com/studyguide-the-far-side-of-the-world/",
+      "version": "Current page copyright 2026",
+      "accessed_on": "2026-12-23",
+      "access_status": "public overview read; full study guide sold",
+      "consulted_locators": [
+        "Overview, paragraphs describing return to England and West Africa mission",
+        "Chapter One sample"
+      ],
+      "coverage": "Purports to cover novel 10",
+      "assessment": "Reject as route evidence: overview is incompatible with the novel 10 opening and instead describes The Commodore; chapter sample also mismatches. An accurately titled page is not evidence of correct book.",
+      "rights": {
+        "known_terms": "All rights reserved.",
+        "permission_status": "Excluded; no purchase recommended for this title without independent correction.",
+        "contact": null
+      },
+      "relationships": [],
+      "phase1_use": "rejected",
+      "additional_urls": [
+        "https://www.bookrags.com/studyguide-the-far-side-of-the-world/chapanal001.html"
+      ]
+    },
+    {
+      "id": "muster-guide-lead",
+      "author": "Author not confirmed (Muster Book contributor)",
+      "title": "A Patrick O’Brian Literary Guide to Peter Weir’s 'Master and Commander' Movie",
+      "type": "specialist_narrative_lead",
+      "url": "https://www.saignon.org/FINE%20BOOKS/MC%20Movie%20Guide/Master%20and%20Commander.htm",
+      "version": "Undetermined",
+      "accessed_on": "2026-12-23",
+      "access_status": "search identified; direct open failed; HTTP 503 from independent request",
+      "consulted_locators": [],
+      "coverage": "Search result suggests chapter-referenced prose for books 01 and 10",
+      "assessment": "Potentially valuable, but mixes film and novel material; no content admitted into coverage tests.",
+      "rights": {
+        "known_terms": "Unknown",
+        "permission_status": "Unassessed; don't cite claims until accessible and authorship/rights checked.",
+        "contact": null
+      },
+      "relationships": [],
+      "phase1_use": "identified_only",
+      "additional_urls": []
+    },
+    {
+      "id": "horn-mapping",
+      "author": "Tom Horn",
+      "title": "The Patrick O’Brian Mapping Project",
+      "type": "specialist_mapping_dataset",
+      "url": "https://www.cannonade.net/index.php",
+      "version": "Project completed Apr 2020; statistics snapshot Sat 11 Apr 2020",
+      "accessed_on": "2026-12-23",
+      "access_status": "Index and stats read; pilot map shells reached; interactive layers not inspected",
+      "consulted_locators": [
+        "Completed Volumes list",
+        "Statistics: coverage, pages, points, quotations and images",
+        "Pilot map pages: footer and JavaScript requirement"
+      ],
+      "coverage": "All 21 volumes listed, including separate tracks for vessels and Maturin in The Mauritius Command",
+      "assessment": "Very rich potential benchmark. Author reports 6,514 pages considered, 14,710 mapped points, 2,988 quotations and 183 images. Self-reported completeness, not independently audited. HMS Surprise map returned HTTP 200 on direct request after web extractor failed. No map geometry or data payload read/imported.",
+      "rights": {
+        "known_terms": "Site copyright Tom Horn; embedded novel material credited to Norton and HarperCollins; no open dataset or export/reuse license found in consulted pages.",
+        "permission_status": "Assessment only. Written permission, data scope, underlying rights, attribution and redistribution conditions needed before systematic use.",
+        "contact": "https://www.cannonade.net/bio.php (public social/contact links; email not exposed in extracted page)."
+      },
+      "relationships": [
+        "Same underlying work as horn-atlas; not independent corroboration."
+      ],
+      "phase1_use": "consulted_for_assessment",
+      "additional_urls": [
+        "https://www.cannonade.net/statistics.php",
+        "https://www.cannonade.net/map.php?Master_and_Commander=",
+        "https://www.cannonade.net/map.php?HMS_Surprise=",
+        "https://www.cannonade.net/map.php?The_Far_Side_of_the_World="
+      ]
+    },
+    {
+      "id": "horn-atlas",
+      "author": "Tom Horn",
+      "title": "A Patrick O’Brian Atlas",
+      "type": "specialist_combined_map",
+      "url": "https://www.cannonade.net/blog/a-patrick-obrian-atlas",
+      "version": "17 May 2020",
+      "accessed_on": "2026-12-23",
+      "access_status": "post and captions read; no image traced or data extracted",
+      "consulted_locators": [
+        "Post text describing combined world rendering and gaps"
+      ],
+      "coverage": "Combined voyage map based on completed series project",
+      "assessment": "Existing artwork overlaps founding idea. Horn acknowledges discontinuities in journeys where positions cannot be recovered; important precedent for explicit gaps.",
+      "rights": {
+        "known_terms": "Copyright site; no open license located for rendered map.",
+        "permission_status": "Assessment only; not permission to copy/trace/adapt.",
+        "contact": "See horn-mapping."
+      },
+      "relationships": [
+        "Derived from horn-mapping."
+      ],
+      "phase1_use": "consulted_for_assessment",
+      "additional_urls": []
+    },
+    {
+      "id": "king-harbors",
+      "author": "Dean King with John B. Hattendorf; maps Jeffrey Ward, William Clipson, Adam Merton Cooper",
+      "title": "Harbors and High Seas: An Atlas and Geographical Guide to the Complete Aubrey-Maturin Novels of Patrick O’Brian",
+      "type": "published_specialist_geography",
+      "url": "https://us.macmillan.com/books/9780805066142/harborsandhighseas/",
+      "version": "3rd ed., Holt Paperbacks, 1 Oct 2000, ISBN 9780805066142, 288 pp.",
+      "accessed_on": "2026-12-23",
+      "access_status": "Publisher listing and public Everand contents/prefaces read; full book not read",
+      "consulted_locators": [
+        "Publisher Book Details",
+        "Everand book preview: contents, A Note on the Third Edition, Preface to the Second Edition"
+      ],
+      "coverage": "All 20 completed novels; per-novel maps and thematic place entries",
+      "assessment": "Excellent later comparison and historical-name resource. King's preface identifies subjective invented locations and contradictory cues; avoid treating them as ground truth. Contents demonstrate local detail but not sequence. No maps extracted.",
+      "rights": {
+        "known_terms": "Commercial publication; no open reuse permission identified.",
+        "permission_status": "Consult selected portions when lawfully available, but seek permission before adaptation/extraction or republication of maps/data.",
+        "contact": "Macmillan/Holt permissions form linked from publisher listing; may involve cartographers and other contributors."
+      },
+      "relationships": [
+        "Independent-looking literary geography; dependence on this work by other later sources not established."
+      ],
+      "phase1_use": "consulted_for_assessment",
+      "additional_urls": [
+        "https://www.everand.com/book/171082846/Harbors-and-High-Seas-An-Atlas-and-Geographical-Guide-to-the-Complete-Aubrey-Maturin-Novels-of-Patrick-O-Brian"
+      ]
+    },
+    {
+      "id": "community-gunroom",
+      "author": "The Gunroom",
+      "title": "Welcome / Patrick O’Brian reader community",
+      "type": "community",
+      "url": "https://www.hmssurprise.org/",
+      "version": "Live site",
+      "accessed_on": "2026-12-23",
+      "access_status": "public welcome page read",
+      "consulted_locators": [
+        "Welcome: mission and resources"
+      ],
+      "coverage": "Series-wide discussions and reference material",
+      "assessment": "Strong route for difficult questions and chapter-reference requests. Not evidence of any particular occurrence without a retrievable post or source.",
+      "rights": {
+        "known_terms": "Individual contributor rights; no common reuse grant verified.",
+        "permission_status": "Contact only if initiator agrees; obtain permission before republishing contributions.",
+        "contact": "GUNROOM@HMSSURPRISE.ORG (mailing list, not a private message address)."
+      },
+      "relationships": [
+        "Hosts gunroom-seltzer; links from Compendium."
+      ],
+      "phase1_use": "consulted_for_assessment",
+      "additional_urls": []
+    },
+    {
+      "id": "community-poas",
+      "author": "Patrick O’Brian Appreciation Society",
+      "title": "Facebook reader group",
+      "type": "community",
+      "url": "https://www.facebook.com/groups/patrickobrianappreciationsociety",
+      "version": "Live group; public interview lead",
+      "accessed_on": "2026-12-23",
+      "access_status": "direct address redirects to Facebook sign-in; group posts not read",
+      "consulted_locators": [],
+      "coverage": "Potential series-wide expertise",
+      "assessment": "Potential audience for future collaboration or narrowly posed research questions. Direct content and membership terms not verified.",
+      "rights": {
+        "known_terms": "Group/post rights and privacy unknown.",
+        "permission_status": "No participation, scraping or publication; seek member/author consent and respect group rules.",
+        "contact": "Group administrators, when legitimately accessible."
+      },
+      "relationships": [
+        "Identified in inception brief and publicly discussed by readers."
+      ],
+      "phase1_use": "identified_only",
+      "additional_urls": []
+    },
+    {
+      "id": "geo-geonames",
+      "author": "GeoNames contributors",
+      "title": "GeoNames geographical database",
+      "type": "modern_gazetteer",
+      "url": "https://www.geonames.org/export/",
+      "version": "Live individual feature records accessed 24 December 2026; no bulk release used",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public feature pages/search records checked individually; no bulk import",
+      "consulted_locators": [
+        "Terms and Conditions",
+        "Feature 12960883 (Penedo, Amazonas)",
+        "Feature 3392353 (Penedo, Bahia)",
+        "GeoNames 2972328 (Toulon, PPLA2), https://www.geonames.org/2972328",
+        "GeoNames 6614580 (Port-Vendres, ADM4), https://www.geonames.org/6614580/port-vendres.html",
+        "GeoNames 2513925 (Minorca, ISL), https://www.geonames.org/2513925/minorca.html",
+        "GeoNames 07701 Mao postal record 4315844, linked to Maó, https://www.geonames.org/postal-codes/4315844",
+        "GeoNames 2639996 (Portsmouth, PPLA2), https://www.geonames.org/2639996/portsmouth.html",
+        "GeoNames 2643743 (London, PPLC), https://www.geonames.org/2643743/london.html",
+        "GeoNames 2656173 (Bath, PPLA2), https://www.geonames.org/2656173/bath.html",
+        "GeoNames 2640194 (Plymouth, PPLA2), https://www.geonames.org/2640194",
+        "GeoNames 3451190 (Rio de Janeiro, PPLA), https://www.geonames.org/3451190",
+        "GeoNames 3367577 (Cape of Good Hope, CAPE), https://www.geonames.org/3367577",
+        "GeoNames 1275339 (Mumbai, PPLA), https://www.geonames.org/1275339",
+        "GeoNames 1264187 (Malabar Hill, HLL), https://www.geonames.org/1264187/malabar-hill.html",
+        "GeoNames 1275004 (Kolkata, PPLA), https://www.geonames.org/1275004/kolkata.html",
+        "GeoNames 2510529 (Tenerife, ISL), https://www.geonames.org/2510529/tenerife.html",
+        "GeoNames 2266874 (Ilha da Madeira, ISL), https://www.geonames.org/2266874/ilha-da-madeira.html"
+      ],
+      "coverage": "Global, settlements and physical features",
+      "assessment": "Good standard WGS84 candidate; homonyms demonstrably dangerous. Use feature IDs/class, point precision and local context, not first name match. Phase 2: Individual feature identifiers/locators in pilot; coordinates rounded to hundredths of a degree for reference anchors. Mahon uses linked town coordinate from postcode record; Port Vendres commune; other classes noted. No ship fix implied.",
+      "rights": {
+        "known_terms": "CC BY; attribution to GeoNames required, commercial use allowed; data supplied as-is. See export page and confirm exact release.",
+        "permission_status": "Individual coordinate references used with attribution to GeoNames; retain attribution and verify applicable release terms before distribution.",
+        "contact": "info@geonames.org"
+      },
+      "relationships": [
+        "Aggregates NGA and other gazetteers; do not count those as independent confirmation without checking provenance."
+      ],
+      "phase1_use": "consulted_for_assessment",
+      "additional_urls": [
+        "https://www.geonames.org/about.html",
+        "https://www.geonames.org/12960883/penedo.html",
+        "https://www.geonames.org/3392353/penedo.html",
+        "https://www.geonames.org/2972328",
+        "https://www.geonames.org/6614580/port-vendres.html",
+        "https://www.geonames.org/2513925/minorca.html",
+        "https://www.geonames.org/postal-codes/4315844",
+        "https://www.geonames.org/2639996/portsmouth.html",
+        "https://www.geonames.org/2643743/london.html",
+        "https://www.geonames.org/2656173/bath.html",
+        "https://www.geonames.org/2640194",
+        "https://www.geonames.org/3451190",
+        "https://www.geonames.org/3367577",
+        "https://www.geonames.org/1275339",
+        "https://www.geonames.org/1264187/malabar-hill.html",
+        "https://www.geonames.org/1275004/kolkata.html",
+        "https://www.geonames.org/2510529/tenerife.html",
+        "https://www.geonames.org/2266874/ilha-da-madeira.html"
+      ],
+      "phase2_use": "consulted_book_03"
+    },
+    {
+      "id": "geo-marine-regions",
+      "author": "Flanders Marine Institute (VLIZ)",
+      "title": "Marine Regions gazetteer",
+      "type": "marine_gazetteer",
+      "url": "https://www.marineregions.org/gazetteer.php",
+      "version": "Live; exact product version to record",
+      "accessed_on": "2026-12-23",
+      "access_status": "public description and license page read",
+      "consulted_locators": [
+        "Structure & technology",
+        "Disclaimer: license, terms, citation"
+      ],
+      "coverage": "Global marine features; stronger coverage in northeastern Atlantic and Belgian waters",
+      "assessment": "MRGID stable identifiers, named water features and points/lines/areas. Useful for capes/bays/straits/regions if coverage verified. No feature-level sample imported.",
+      "rights": {
+        "known_terms": "CC BY (products since 2019); terms not for navigational use; request link rather than mirroring products and notify VLIZ of publications. Check exact product terms.",
+        "permission_status": "Eligible subject to attribution and version-specific terms; no data imported.",
+        "contact": "info@marineregions.org"
+      },
+      "relationships": [],
+      "phase1_use": "consulted_for_assessment",
+      "additional_urls": [
+        "https://www.marineregions.org/disclaimer.php"
+      ]
+    },
+    {
+      "id": "geo-iphan-penedo",
+      "author": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN), Brazil",
+      "title": "Penedo (AL)",
+      "type": "historical_place_reference",
+      "url": "https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/conjuntos-urbanos-tombados-cidades-historicas/nordeste/penedo-al",
+      "version": "Live Portuguese-language government heritage page",
+      "accessed_on": "2026-12-23",
+      "access_status": "page read",
+      "consulted_locators": [
+        "Opening paragraphs and historic setting"
+      ],
+      "coverage": "Penedo, Alagoas on Rio São Francisco",
+      "assessment": "Provides local historical context and distinguishes the town from same-name places. Does not attest any fictional ship's presence or coordinates of a repair yard.",
+      "rights": {
+        "known_terms": "Specific reuse permission not checked; facts cited only.",
+        "permission_status": "No photo/text reproduction or geospatial import.",
+        "contact": null
+      },
+      "relationships": [],
+      "phase1_use": "consulted_for_assessment",
+      "additional_urls": []
+    },
+    {
+      "id": "geo-natural-earth",
+      "author": "Natural Earth contributors",
+      "title": "Natural Earth raster and vector data",
+      "type": "base_map",
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "version": "Live terms; release not yet selected",
+      "accessed_on": "2026-12-23",
+      "access_status": "public terms read",
+      "consulted_locators": [
+        "Terms of Use"
+      ],
+      "coverage": "World basemap, 1:10m, 1:50m, 1:110m",
+      "assessment": "Good diagnostic world/regional coastline candidate. Too generalized for many local anchorages; not historical geography or evidence of routes.",
+      "rights": {
+        "known_terms": "Natural Earth states its published raster/vector data are public domain, including modification and printing; credit optional.",
+        "permission_status": "Eligible for future diagnostic mapping; no download/import in Phase 1.",
+        "contact": "Natural Earth website."
+      },
+      "relationships": [],
+      "phase1_use": "consulted_for_assessment",
+      "additional_urls": []
+    },
+    {
+      "id": "geo-rumsey-lead",
+      "author": "David Rumsey Map Collection / Stanford University Libraries",
+      "title": "Historical Map Collection",
+      "type": "historical_map_archive_lead",
+      "url": "https://www.davidrumsey.com/about/copyright-and-permissions",
+      "version": "Live policy; no individual map selected",
+      "accessed_on": "2026-12-23",
+      "access_status": "identified in search; individual maps and permissions not consulted",
+      "consulted_locators": [],
+      "coverage": "Historical atlas and maritime chart candidates",
+      "assessment": "Potential fallback for historical names and shoreline detail; select a date-appropriate individual sheet and verify rights.",
+      "rights": {
+        "known_terms": "Search result indicates collection-specific license and item rights caveats; exact item terms unverified.",
+        "permission_status": "Not assessed for reuse; no maps consulted.",
+        "contact": null
+      },
+      "relationships": [],
+      "phase1_use": "identified_only",
+      "additional_urls": []
+    },
+    {
+      "id": "geo-spspa-study",
+      "author": "Karla Martins, Yuri Niella, Fernanda Albuquerque, Leandro Nolé, Paulo Travassos; government-hosted compilation",
+      "title": "Ontogenetic and spatial trophodynamics of yellowfin tuna at two insular regions of the Western Atlantic Ocean",
+      "type": "geographic_reference",
+      "url": "https://www.gov.br/mpa/pt-br/assuntos/cadastro-registro-e-monitoramento/pesquisa/projetos-de-pesquisa/2022/protuna-1-_compressed.pdf#page=98",
+      "version": "Government-hosted 2022 path; precise document edition not established",
+      "accessed_on": "2026-12-24",
+      "access_status": "public page or PDF section read",
+      "consulted_locators": [
+        "PDF p. 96, activity title and researchers",
+        "PDF p. 98 of 472, Study sites, SPSPA: 0.92° N, 29.34° W"
+      ],
+      "coverage": "St Peter and St Paul archipelago",
+      "assessment": "Specific coordinates in study text, not copied map. Rounded to 0.01°. Text north latitude corroborated by modern archipelago identity; figure caption transcription not used.",
+      "rights": {
+        "known_terms": "No open reuse license verified for this compilation.",
+        "permission_status": "Individual geographic fact used; no map, prose or dataset copied. Publication review still open.",
+        "contact": null
+      },
+      "relationships": [],
+      "phase1_use": "not consulted",
+      "phase2_use": "consulted_book_03",
+      "additional_urls": []
+    },
+    {
+      "id": "geo-unesco-elephanta",
+      "author": "UNESCO World Heritage Centre",
+      "title": "Elephanta Caves, World Heritage List",
+      "type": "geographic_reference",
+      "url": "https://whc.unesco.org/en/list/244",
+      "version": "Live list, dossier 244rev",
+      "accessed_on": "2026-12-24",
+      "access_status": "public page or PDF section read",
+      "consulted_locators": [
+        "Coordinates field, N18°58′0.012″ E72°56′8.988″"
+      ],
+      "coverage": "Elephanta Caves",
+      "assessment": "Official site reference, converted to decimal degrees and rounded; not a fix of excursion route.",
+      "rights": {
+        "known_terms": "No open terms assumed for UNESCO website or its maps.",
+        "permission_status": "Individual geographic fact used; no map, prose or dataset copied. Publication review still open.",
+        "contact": null
+      },
+      "relationships": [],
+      "phase1_use": "not consulted",
+      "phase2_use": "consulted_book_03",
+      "additional_urls": []
+    },
+    {
+      "id": "geo-maidan",
+      "author": "LatLong.net",
+      "title": "The Maidan, Kolkata, India",
+      "type": "geographic_reference",
+      "url": "https://www.latlong.net/place/the-maidan-kolkata-india-31532.html",
+      "version": "Live page, no edition date identified",
+      "accessed_on": "2026-12-24",
+      "access_status": "public page or PDF section read",
+      "consulted_locators": [
+        "Latitude and longitude field; 22.554443, 88.340569"
+      ],
+      "coverage": "Maidan park, Kolkata",
+      "assessment": "Individual representative coordinate rounded; park-level only, not exact duel location. Secondary modern location source.",
+      "rights": {
+        "known_terms": "No open reuse license verified.",
+        "permission_status": "Individual geographic fact used; no map, prose or dataset copied. Publication review still open.",
+        "contact": null
+      },
+      "relationships": [],
+      "phase1_use": "not consulted",
+      "phase2_use": "consulted_book_03",
+      "additional_urls": []
+    }
+  ]
+}
