@@ -1,9 +1,9 @@
 {
-  "register_version": "0.3",
+  "register_version": "0.4",
   "research_protocol_version": "0.1",
   "as_of": "2026-12-24",
-  "phase": "Phase 2 — second pilot checkpoint (books 03 and 01)",
-  "scope_note": "Phase 1 retained; Phase 2 additions document actual book 03 consultation and per-feature geographic references. Source rights remain separately assessed; working record not cleared for publication. Book 01 chapter sources and individual geographic references added; no specialist routes imported; full primary text not accessed.",
+  "phase": "Phase 2 — third pilot checkpoint (books 03, 01 and 10)",
+  "scope_note": "Phase 1 retained; Phase 2 additions document actual book 03 consultation and per-feature geographic references. Source rights remain separately assessed; working record not cleared for publication. Book 01 chapter sources and individual geographic references added; no specialist routes imported; full primary text not accessed. Book 10 sources and individual geographic references added. Primary opening only, no all-book verification or specialist route import. Misassigned BookRags study guide still excluded; distinct limited teaching previews inspected.",
   "sources": [
     {
       "id": "bib-norton-2011",
@@ -115,13 +115,14 @@
       "type": "primary_novel_sample",
       "url": "https://www.perlego.com/book/670142/the-far-side-of-the-world-pdf",
       "version": "HarperCollins ebook (2011), ISBN 9780007429370",
-      "accessed_on": "2026-12-23",
-      "access_status": "public sample read; full subscription access not tested",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public opening re-read; no full subscription access.",
       "consulted_locators": [
-        "Chapter One, opening report to Commander-in-Chief; Gibraltar shore scene"
+        "Chapter One, opening report to Commander-in-Chief; Gibraltar shore scene",
+        "Chapter One public opening, Caledonia, Ragged Staff landing and Parade/Alameda walk, prior mission recollections, intended Reid’s dinner"
       ],
       "coverage": "The Far Side of the World",
-      "assessment": "Actual text distinguishes recollections of the preceding mission from current setting; does not verify Pacific itinerary.",
+      "assessment": "Actual text distinguishes recollections of the preceding mission from current setting; does not verify Pacific itinerary. Book 10 third pilot: Opening actually read; geographic scene and recollections separated. No primary claims beyond readable excerpt.",
       "rights": {
         "known_terms": "Copyrighted novel; Perlego subscription platform, no open corpus or redistribution grant identified.",
         "permission_status": "Sample consultation only. Full authorized access and any automation requirements unresolved.",
@@ -131,7 +132,8 @@
         "Primary literary work; all secondary descriptions ultimately refer to it."
       ],
       "phase1_use": "consulted_for_assessment",
-      "additional_urls": []
+      "additional_urls": [],
+      "phase2_use": "consulted_book_10"
     },
     {
       "id": "wiki-01",
@@ -195,13 +197,14 @@
       "type": "general_narrative_summary",
       "url": "https://en.wikipedia.org/wiki/The_Far_Side_of_the_World",
       "version": "Live article; exact revision not captured",
-      "accessed_on": "2026-12-23",
-      "access_status": "public article read",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public article re-read.",
       "consulted_locators": [
-        "Plot or Plot summary section"
+        "Plot or Plot summary section",
+        "Plot summary re-read, current narrative and branch movements"
       ],
       "coverage": "Novel 10",
-      "assessment": "Useful broad Atlantic-to-eastern-Pacific topology; final island and storm course not placed exactly; destination language must not be treated as arrival.",
+      "assessment": "Useful broad Atlantic-to-eastern-Pacific topology; final island and storm course not placed exactly; destination language must not be treated as arrival. Book 10 third pilot: Broad topology; compresses Diego Ramirez and other Atlantic localities; misleading Galápagos wording about land contradicted by chapter 7 dialogue in Gunroom and Logan; Valparaiso actors not Jack; final return does not establish re-embarkation.",
       "rights": {
         "known_terms": "Wikipedia text generally CC BY-SA 4.0 (and often GFDL); see https://en.wikipedia.org/wiki/Wikipedia:Copyrights. Underlying novel rights are separate.",
         "permission_status": "Consult for brief original claim-level observations. Do not copy plot prose; review applicable attribution/share-alike and downstream publication rights.",
@@ -211,7 +214,8 @@
         "Editorial sources and dependencies of individual plot claims have not been established; don't assume independent corroboration."
       ],
       "phase1_use": "sampled_narrative",
-      "additional_urls": []
+      "additional_urls": [],
+      "phase2_use": "consulted_book_10"
     },
     {
       "id": "wiki-15",
@@ -278,17 +282,19 @@
       "url": "https://www.patrickobrian.com/butchers%20bill.pdf",
       "version": "2006; 286-page PDF; Norton paperback pagination explained in front matter",
       "accessed_on": "2026-12-24",
-      "access_status": "Public PDF; book 03 and selected book 01 sections consulted.",
+      "access_status": "Book 01, 03 and 10 selected PDF sections consulted.",
       "consulted_locators": [
         "Title page / introduction pp. 4–8",
         "Novel 01 pp. 10–17, especially p. 13 (ch. 7:221–225)",
         "Novel 03 pp. 41, 47 (ch. 5–6, 11)",
         "Novel 10 pp. 128–134, especially pp. 129–131 (ch. 4–6)",
         "Novel 03, printed PDF pp. 39–47; chapter and novel page locators where relevant",
-        "Book 01 selected printed pp. 12–17, 23; especially p. 13 (7:221–225), p. 14 (8:255, 9:285–291, 9:300–10:302), p. 15 (10:325–333), pp. 16–17 (11:377; chapter 12 closing)"
+        "Book 01 selected printed pp. 12–17, 23; especially p. 13 (7:221–225), p. 14 (8:255, 9:285–291, 9:300–10:302), p. 15 (10:325–333), pp. 16–17 (11:377; chapter 12 closing)",
+        "Book 10 printed PDF pp. 128–134; chapter/page pointers 4:115–154, 5:159–203, 6:209–237, 7:245–277, 8:286–293, 9:309–335, 10:354–365",
+        "Book 03 printed p. 41, retrospective book 10 locator 4:144"
       ],
       "coverage": "20 completed novels and unfinished 21st; selected incident coverage",
-      "assessment": "High value incident-finding aid with chapter/page references. Includes recollections, other ships and events not involving principal pair. Not continuous voyage log; claims and locator pagination must be checked. Phase 2: Useful for Port Vendres, Garden House and shipboard episodes; p. 46 incorrectly or ambiguously reports Bombay after the engagement, contrary to consecutive chapter commentary and general synopsis. Page 47 prints an anomalous 11:237 for the closing reunion, so do not assume that locator is accurate. Book 01 second pilot: Incident anchors and chapter locators useful, not continuous itinerary; printed locator range around chapter 11 may contain a pagination anomaly.",
+      "assessment": "High value incident-finding aid with chapter/page references. Includes recollections, other ships and events not involving principal pair. Not continuous voyage log; claims and locator pagination must be checked. Phase 2: Useful for Port Vendres, Garden House and shipboard episodes; p. 46 incorrectly or ambiguously reports Bombay after the engagement, contrary to consecutive chapter commentary and general synopsis. Page 47 prints an anomalous 11:237 for the closing reunion, so do not assume that locator is accurate. Book 01 second pilot: Incident anchors and chapter locators useful, not continuous itinerary; printed locator range around chapter 11 may contain a pagination anomaly. Book 10 third pilot: Dense chapter pointers, especially Penedo, Diego Ramirez and prize movements; ending index cites anomalous 10:264–66, and 7:291 appears after 8:286. Do not treat as primary or exact sequence; Diego Ramirez versus Juan Fernández opening requires text check.",
       "rights": {
         "known_terms": "Copyright 2006 Michael R. Schuyler; all rights reserved on title page.",
         "permission_status": "Reference narrowly with attribution, no wholesale extraction; permission needed before adapting curated index. Full text verification still required for primary-attested status.",
@@ -299,7 +305,7 @@
       ],
       "phase1_use": "sampled_narrative",
       "additional_urls": [],
-      "phase2_use": "consulted_books_03_and_01"
+      "phase2_use": "consulted_books_03_01_and_10"
     },
     {
       "id": "press-gang",
@@ -413,10 +419,11 @@
       "consulted_locators": [
         "Introduction; Master and Commander; HMS Surprise; From The Surgeon's Mate to The Commodore",
         "HMS Surprise section, blockade, Cape Town bypass and chronology caveats",
-        "Master and Commander section re-read, historical/fictional sequence distinctions"
+        "Master and Commander section re-read, historical/fictional sequence distinctions",
+        "From The Surgeon’s Mate to The Commodore, repeating chronology and historical Essex cruise"
       ],
       "coverage": "Series-level historical chronology; later stretch grouped",
-      "assessment": "Useful discriminator between fictional order and real dates; acknowledges contradictions. Not granular route evidence. Explicitly differentiates historical dates from fiction. Phase 2: Distinguishes historical comparator and fictional events. Return Cape passage only an inference; England in 1806 is from retrospective evidence, not closing book scene. Book 01 second pilot: Historical parallels and fictional chronology differ; no actual Speedy track adopted.",
+      "assessment": "Useful discriminator between fictional order and real dates; acknowledges contradictions. Not granular route evidence. Explicitly differentiates historical dates from fiction. Phase 2: Distinguishes historical comparator and fictional events. Return Cape passage only an inference; England in 1806 is from retrospective evidence, not closing book scene. Book 01 second pilot: Historical parallels and fictional chronology differ; no actual Speedy track adopted. Book 10 third pilot: Historic Essex voyage not equivalent to Norfolk/Surprise fictional track; no historical coordinates substituted.",
       "rights": {
         "known_terms": "No reuse license verified.",
         "permission_status": "Consult narrowly; no wholesale reproduction.",
@@ -427,7 +434,7 @@
       ],
       "phase1_use": "sampled_narrative",
       "additional_urls": [],
-      "phase2_use": "consulted_books_03_and_01"
+      "phase2_use": "consulted_books_03_01_and_10"
     },
     {
       "id": "bookrags-10",
@@ -647,10 +654,19 @@
         "GeoNames 2562768 (Maltese Islands), https://www.geonames.org/2562768",
         "GeoNames 2411584 (Bay of Gibraltar), https://www.geonames.org/2411584",
         "GeoNames 2522013 (Algeciras), https://www.geonames.org/2522013",
-        "GeoNames 2411585 (Gibraltar), https://www.geonames.org/2411585"
+        "GeoNames 2411585 (Gibraltar), https://www.geonames.org/2411585",
+        "GeoNames 2411488 (Ragged Staff Gates), https://www.geonames.org/2411488",
+        "GeoNames 3388138 (Cabo de São Roque), https://www.geonames.org/3388138",
+        "GeoNames 3454231 (Penedo Alagoas), https://www.geonames.org/3454231",
+        "GeoNames 3837209 (Cabo San Juan), https://www.geonames.org/3837209",
+        "GeoNames 3855914 (Isla de los Estados), https://www.geonames.org/3855914",
+        "GeoNames 3887850 (Cape Horn), https://www.geonames.org/3887850",
+        "GeoNames 3886788 (Archipiélago Juan Fernández), https://www.geonames.org/3886788",
+        "GeoNames 3868626 (Valparaíso), https://www.geonames.org/3868626",
+        "GeoNames 4019977 (Marquesas Islands), https://www.geonames.org/4019977"
       ],
       "coverage": "Global, settlements and physical features",
-      "assessment": "Good standard WGS84 candidate; homonyms demonstrably dangerous. Use feature IDs/class, point precision and local context, not first name match. Phase 2: Individual feature identifiers/locators in pilot; coordinates rounded to hundredths of a degree for reference anchors. Mahon uses linked town coordinate from postcode record; Port Vendres commune; other classes noted. No ship fix implied. Book 01 second pilot: Individual city, municipality, island-group and bay records only; same Mahon town anchor retained; no coordinates for ambiguous events.",
+      "assessment": "Good standard WGS84 candidate; homonyms demonstrably dangerous. Use feature IDs/class, point precision and local context, not first name match. Phase 2: Individual feature identifiers/locators in pilot; coordinates rounded to hundredths of a degree for reference anchors. Mahon uses linked town coordinate from postcode record; Port Vendres commune; other classes noted. No ship fix implied. Book 01 second pilot: Individual city, municipality, island-group and bay records only; same Mahon town anchor retained; no coordinates for ambiguous events. Book 10 third pilot: Verified Penedo 3454231 in Alagoas (not Amazonas/Bahia homonyms); Cape Horn 3887850 physical cape (not municipality); cape, town, gate, islands/group points. Marquesas record from returned full feature listing. No route fixes.",
       "rights": {
         "known_terms": "CC BY; attribution to GeoNames required, commercial use allowed; data supplied as-is. See export page and confirm exact release.",
         "permission_status": "Individual coordinate references used with attribution to GeoNames; retain attribution and verify applicable release terms before distribution.",
@@ -689,9 +705,18 @@
         "https://www.geonames.org/2562768",
         "https://www.geonames.org/2411584",
         "https://www.geonames.org/2522013",
-        "https://www.geonames.org/2411585"
+        "https://www.geonames.org/2411585",
+        "https://www.geonames.org/2411488",
+        "https://www.geonames.org/3388138",
+        "https://www.geonames.org/3454231",
+        "https://www.geonames.org/3837209",
+        "https://www.geonames.org/3855914",
+        "https://www.geonames.org/3887850",
+        "https://www.geonames.org/3886788",
+        "https://www.geonames.org/3868626",
+        "https://www.geonames.org/4019977"
       ],
-      "phase2_use": "consulted_books_03_and_01"
+      "phase2_use": "consulted_books_03_01_and_10"
     },
     {
       "id": "geo-marine-regions",
@@ -700,14 +725,16 @@
       "type": "marine_gazetteer",
       "url": "https://www.marineregions.org/gazetteer.php",
       "version": "Live; exact product version to record",
-      "accessed_on": "2026-12-23",
-      "access_status": "public description and license page read",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public license/description and individual feature pages checked.",
       "consulted_locators": [
         "Structure & technology",
-        "Disclaimer: license, terms, citation"
+        "Disclaimer: license, terms, citation",
+        "MRGID 22204 Cape Verde archipelago",
+        "MRGID 5660 Galapagos archipelago, representative point; precision 157659 m"
       ],
       "coverage": "Global marine features; stronger coverage in northeastern Atlantic and Belgian waters",
-      "assessment": "MRGID stable identifiers, named water features and points/lines/areas. Useful for capes/bays/straits/regions if coverage verified. No feature-level sample imported.",
+      "assessment": "MRGID stable identifiers, named water features and points/lines/areas. Useful for capes/bays/straits/regions if coverage verified. No feature-level sample imported. Book 10 third pilot: Used individual archipelago reference points only. No bounding box, map or bulk dataset imported. Confirm dataset-specific attribution and terms before release.",
       "rights": {
         "known_terms": "CC BY (products since 2019); terms not for navigational use; request link rather than mirroring products and notify VLIZ of publications. Check exact product terms.",
         "permission_status": "Eligible subject to attribution and version-specific terms; no data imported.",
@@ -716,8 +743,11 @@
       "relationships": [],
       "phase1_use": "consulted_for_assessment",
       "additional_urls": [
-        "https://www.marineregions.org/disclaimer.php"
-      ]
+        "https://www.marineregions.org/disclaimer.php",
+        "https://www.marineregions.org/gazetteer.php?id=22204&p=details",
+        "https://www.marineregions.org/gazetteer.php?id=5660&p=details"
+      ],
+      "phase2_use": "consulted_book_10"
     },
     {
       "id": "geo-iphan-penedo",
@@ -726,13 +756,14 @@
       "type": "historical_place_reference",
       "url": "https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/conjuntos-urbanos-tombados-cidades-historicas/nordeste/penedo-al",
       "version": "Live Portuguese-language government heritage page",
-      "accessed_on": "2026-12-23",
+      "accessed_on": "2026-12-24",
       "access_status": "page read",
       "consulted_locators": [
-        "Opening paragraphs and historic setting"
+        "Opening paragraphs and historic setting",
+        "Penedo (AL) page re-read: historic site on left bank of Rio São Francisco"
       ],
       "coverage": "Penedo, Alagoas on Rio São Francisco",
-      "assessment": "Provides local historical context and distinguishes the town from same-name places. Does not attest any fictional ship's presence or coordinates of a repair yard.",
+      "assessment": "Provides local historical context and distinguishes the town from same-name places. Does not attest any fictional ship's presence or coordinates of a repair yard. Book 10 third pilot: Confirmed correct Alagoas historic place, not same-name settlements. No exact repair yard or channel identified.",
       "rights": {
         "known_terms": "Specific reuse permission not checked; facts cited only.",
         "permission_status": "No photo/text reproduction or geospatial import.",
@@ -740,7 +771,8 @@
       },
       "relationships": [],
       "phase1_use": "consulted_for_assessment",
-      "additional_urls": []
+      "additional_urls": [],
+      "phase2_use": "consulted_book_10"
     },
     {
       "id": "geo-natural-earth",
@@ -797,10 +829,11 @@
       "access_status": "public page or PDF section read",
       "consulted_locators": [
         "PDF p. 96, activity title and researchers",
-        "PDF p. 98 of 472, Study sites, SPSPA: 0.92° N, 29.34° W"
+        "PDF p. 98 of 472, Study sites, SPSPA: 0.92° N, 29.34° W",
+        "Book 03 St Paul’s Rocks anchor reused"
       ],
       "coverage": "St Peter and St Paul archipelago",
-      "assessment": "Specific coordinates in study text, not copied map. Rounded to 0.01°. Text north latitude corroborated by modern archipelago identity; figure caption transcription not used.",
+      "assessment": "Specific coordinates in study text, not copied map. Rounded to 0.01°. Text north latitude corroborated by modern archipelago identity; figure caption transcription not used. Book 10 third pilot: Reused verified coordinate from accepted book 03 as same feature; different novel occurrence. No new shape or record copied.",
       "rights": {
         "known_terms": "No open reuse license verified for this compilation.",
         "permission_status": "Individual geographic fact used; no map, prose or dataset copied. Publication review still open.",
@@ -808,7 +841,7 @@
       },
       "relationships": [],
       "phase1_use": "not consulted",
-      "phase2_use": "consulted_book_03",
+      "phase2_use": "consulted_books_03_and_10",
       "additional_urls": []
     },
     {
@@ -1056,6 +1089,219 @@
         "https://msi.pub.kubic.nga.mil/api/publications/download?key=16694491%2FSFH00000%2FPub131bk.pdf#page=61"
       ],
       "phase2_use": "consulted_book_01"
+    },
+    {
+      "id": "logan-10",
+      "author": "Blue Lou Logan",
+      "title": "Aubrey-Maturin in Brief…A Review & 10: The Far Side of the World",
+      "type": "reader_chapter_commentary",
+      "url": "https://blueloulogan.wordpress.com/2012/12/18/aubrey-maturin-in-brief-a-review-10-the-far-side-of-the-world/",
+      "version": "18 December 2012",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Book 10 chapter-numbered paragraphs 1–10; introduction distinguishes film and novel"
+      ],
+      "coverage": "Book 10 (all ten chapters)",
+      "assessment": "Best chapter-level backbone available. Gives Sargasso edge, Cape Verde bypass, St Paul’s Rocks, Cape St Roque, Cape St John, Juan Fernández, sea-only Galápagos, pahi and two separate island scenes. Omits explicit Diego Ramirez and Allen prize disposition, and compresses ending. Not complete/independent proof.",
+      "rights": {
+        "known_terms": "No open license verified; contains references to novel and third-party artwork.",
+        "permission_status": "Brief original facts; no prose, artwork or map reproduced.",
+        "contact": null
+      },
+      "relationships": [
+        "Same reader-commentary author as logan-01, linked to Wikipedia; source independence uncertain."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_10"
+    },
+    {
+      "id": "bookrags-10-teacher",
+      "author": "BookRags",
+      "title": "The Far Side of the World — public lesson-plan previews",
+      "type": "commercial_teaching_guide",
+      "url": "https://www.bookrags.com/lessonplan/the-far-side-of-the-world/objects.html",
+      "version": "Live public previews",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Objects & Places section",
+        "Chapter Abstracts, chapters 1–2 opening"
+      ],
+      "coverage": "Book 10 limited, correctly identified subset",
+      "assessment": "Different product from misassigned study guide bookrags-10; place list correctly distinguishes unnamed islet, named uncharted island, São Francisco, Juan Fernández. Only visible preview used.",
+      "rights": {
+        "known_terms": "Copyright, all rights reserved; no reuse license verified.",
+        "permission_status": "Limited consultation of public previews; no paid access or copying.",
+        "contact": null
+      },
+      "relationships": [
+        "Underlying literary work; editorial provenance uncertain."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [
+        "https://www.bookrags.com/lessonplan/the-far-side-of-the-world/abstracts.html"
+      ],
+      "phase2_use": "consulted_book_10"
+    },
+    {
+      "id": "gunroom-film-connections",
+      "author": "Gunroom contributors",
+      "title": "Film and Book Connections",
+      "type": "literary_excerpt_comparison",
+      "url": "https://www.hmssurprise.org/film-and-book-connections",
+      "version": "Undated live page",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Entries 17 (Our Destination) and 19 (Survivors), book 10 chapter 7"
+      ],
+      "coverage": "Selected chapter 7 evidence",
+      "assessment": "Explicit book-labelled dialogue distinguishes no Galápagos landing, intended future James Island cove, whaleboat pickup and course toward Marquesas. Only specific labelled book observations admitted; film column excluded. Not direct consultation of an authorised edition.",
+      "rights": {
+        "known_terms": "Novel excerpts protected; site reuse terms not verified.",
+        "permission_status": "Use brief original observations only; no reproduced quotations; verify original novel later.",
+        "contact": null
+      },
+      "relationships": [
+        "Compiled by reader community; compares adaptation and books. Excerpts ultimately from primary work; edition unidentified."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_10"
+    },
+    {
+      "id": "wiki-10-penedo",
+      "author": "Wikipedia contributors",
+      "title": "Penedo, Alagoas",
+      "type": "general_place_reference",
+      "url": "https://en.wikipedia.org/wiki/Penedo,_Alagoas",
+      "version": "Revision displayed 8 December 2026, oldid 1390290226",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "History and In literature sections"
+      ],
+      "coverage": "Penedo and fictional repair/grounding",
+      "assessment": "Specifically identifies river and ship episode; underlying novel claim secondary, possible dependencies. IPHAN and GeoNames independently confirm modern place but not fictional scene.",
+      "rights": {
+        "known_terms": "CC BY-SA 4.0; separate rights in novel.",
+        "permission_status": "Brief factual references only, retain provenance and review terms.",
+        "contact": null
+      },
+      "relationships": [
+        "General encyclopedia; individual literary claim lacks specific edition citation."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_10"
+    },
+    {
+      "id": "publisher-10",
+      "author": "W. W. Norton & Company",
+      "title": "The Far Side of the World — book description",
+      "type": "publisher_description",
+      "url": "https://wwnorton.co.uk/books/9780393308624-the-far-side-of-the-world-06e50884-ca05-4822-bbbe-dd222d175bc4",
+      "version": "UK site lists 12 June 1992 publication",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Description"
+      ],
+      "coverage": "Broad assignment and voyage via Cape Horn",
+      "assessment": "Broad framing only, not a detailed itinerary or proof of local stops.",
+      "rights": {
+        "known_terms": "Copyrighted publisher description.",
+        "permission_status": "Factual observation only.",
+        "contact": null
+      },
+      "relationships": [
+        "Publisher of novel in relevant territory."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_10"
+    },
+    {
+      "id": "geo-sao-francisco-mouth",
+      "author": "Marcelo Cardoso de Sousa; Conservation International Brazil compendium",
+      "title": "Foz do Rio São Francisco",
+      "type": "geographic_reference",
+      "url": "https://ppbio.inpa.gov.br/sites/default/files/Livro_Aves_migratorias_nearticas_no_brasil_Conservation_International.pdf#page=166",
+      "version": "Public INPA-hosted compilation, printed pp. 164–165",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "General information, named area coordinates and geography, PDF p. 166"
+      ],
+      "coverage": "River mouth regional context",
+      "assessment": "Study identifies area and geographic reference, demonstrates multiple channels and changing coastal geomorphology. Not a historical channel or pilotage source.",
+      "rights": {
+        "known_terms": "Specific reuse license not verified.",
+        "permission_status": "Individual coordinate as approximate regional reference only; no prose, map or delineation copied.",
+        "contact": null
+      },
+      "relationships": [
+        "Ecological compilation, distinct from novel."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_10"
+    },
+    {
+      "id": "geo-ukho-diego-ramirez",
+      "author": "UK Hydrographic Office",
+      "title": "Annual Summary of Notices to Mariners — Updates to Sailing Directions",
+      "type": "geographic_reference",
+      "url": "https://msi.admiralty.co.uk/nms/annual/Amends_to_SDs_2022.pdf#page=30",
+      "version": "2022 update, NP6 5.364",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "Islas Diego Ramírez general information, group position and shelter description"
+      ],
+      "coverage": "Islas Diego Ramírez",
+      "assessment": "Group position useful for modern reference only; no safe anchorage or historical vessel position inferred.",
+      "rights": {
+        "known_terms": "Published hydrographic material, reuse terms not verified.",
+        "permission_status": "Single named-feature fact only, not for navigation; no chart or sailing directions reproduced.",
+        "contact": null
+      },
+      "relationships": [
+        "No narrative evidence."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [],
+      "phase2_use": "consulted_book_10"
+    },
+    {
+      "id": "geo-alameda-history",
+      "author": "Gibraltar Botanic Gardens; Visit Gibraltar",
+      "title": "History of the Alameda",
+      "type": "historical_place_reference",
+      "url": "https://www.gardens.gi/fauna-flora/history",
+      "version": "Live institutional history",
+      "accessed_on": "2026-12-24",
+      "access_status": "Public pages read",
+      "consulted_locators": [
+        "History, establishment in 1816; Visit Gibraltar, Grand Parade context"
+      ],
+      "coverage": "Gibraltar Alameda and Parade",
+      "assessment": "Public gardens opened 1816, apparently later than fictional extended War of 1812 period. Retain literary toponym and historical caveat, no precise bench/path.",
+      "rights": {
+        "known_terms": "Specific reuse terms not verified.",
+        "permission_status": "Factual observation only; no photos or maps.",
+        "contact": null
+      },
+      "relationships": [
+        "Official gardens site and tourism history."
+      ],
+      "phase1_use": "not_assessed",
+      "additional_urls": [
+        "https://www.visitgibraltar.gi/walk-the-alameda"
+      ],
+      "phase2_use": "consulted_book_10"
     }
   ]
 }

@@ -1,0 +1,3753 @@
+{
+  "schema_version": "0.1-pilot",
+  "protocol_version": "0.1",
+  "novel": {
+    "id": "10-the-far-side-of-the-world",
+    "publication_order": 10,
+    "title": "The Far Side of the World",
+    "research_status": "provisional-secondary-sourced-pilot",
+    "publication_clearance": "not-cleared",
+    "researched_on": "2026-12-24"
+  },
+  "scope": {
+    "principal_actor": "Jack Aubrey",
+    "start": "Current narrative opens aboard Caledonia in Gibraltar harbour; preceding Zambra/Malta passage recalled only.",
+    "end": "Old Sodbury’s Island ashore; Surprise reappears offshore, actual re-embarkation not established inside this volume.",
+    "coordinate_convention": "WGS 84 latitude and longitude in decimal degrees; all points are geographic feature anchors, not fixes. Null indicates no defensible point or extent.",
+    "ordering": "Narrative order of Jack’s movements and geographically significant episodes; separate movements of Prize crews, Norfolk and Surprise retained as branches. Conditional destinations are references or explicit branch intent, not visits. Chapter transitions and relative ordering uncertain where noted.",
+    "confidence": "Public opening sample only is primary-attested; rest secondary-reported, with geography-based inferences marked. Some secondary summaries contradict one another. Modern feature anchor is not ship fix. Direction/latitude constraints do not supply missing longitude.",
+    "limitations": "No full novel access, no continuous navigation or historical channels reconstructed. First islet and Old Sodbury island/reef unlocated. No established 180°-meridian crossing. No movie/historical/curated track import."
+  },
+  "places": [
+    {
+      "id": "gibraltar",
+      "narrative_name": "Gibraltar",
+      "modern_name": "Gibraltar",
+      "kind": "port",
+      "description": "Gibraltar town and harbour; same modern feature anchor as book 01. Opening aboard flagship and later shore/preparations.",
+      "geography": {
+        "type": "point",
+        "latitude": 36.14,
+        "longitude": -5.35,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2411585 (Gibraltar), https://www.geonames.org/2411585",
+            "assertion": "Individual feature identity and representative modern location; coordinate rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ragged-staff",
+      "narrative_name": "Ragged Staff",
+      "modern_name": "Ragged Staff Gates vicinity, Gibraltar",
+      "kind": "landing-place",
+      "description": "Modern gate reference near the named landing, not a reconstruction of the historical wharf or dock.",
+      "geography": {
+        "type": "point",
+        "latitude": 36.13,
+        "longitude": -5.35,
+        "precision": "gate vicinity; historical landing uncertain",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 2411488 (Ragged Staff Gates), https://www.geonames.org/2411488",
+            "assertion": "Modern gate point, not exact historical landing.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "alameda",
+      "narrative_name": "Parade / Alameda gardens",
+      "modern_name": "Grand Parade and Alameda vicinity, Gibraltar",
+      "kind": "local-area",
+      "description": "Fictional local scene. Actual public gardens established 1816; historical fit uncertain. No exact bench, tree or route.",
+      "geography": null
+    },
+    {
+      "id": "reids-hotel",
+      "narrative_name": "Reid’s hotel",
+      "modern_name": null,
+      "kind": "unlocated-building",
+      "description": "Named dinner venue, not located to historical address.",
+      "geography": null
+    },
+    {
+      "id": "north-atlantic",
+      "narrative_name": "North Atlantic passage",
+      "modern_name": "North Atlantic Ocean",
+      "kind": "sea-region",
+      "description": "Long passage following departure; no resolved intermediate track.",
+      "geography": null
+    },
+    {
+      "id": "sargasso-edge",
+      "narrative_name": "Edge of Sargasso Sea",
+      "modern_name": "Sargasso Sea, North Atlantic",
+      "kind": "sea-region",
+      "description": "Reported at edge, not at gazetteer centre; no exact boundary fix. The limits of this sea are not treated as a rigid line.",
+      "geography": null
+    },
+    {
+      "id": "cape-verde",
+      "narrative_name": "Cape Verde Islands",
+      "modern_name": "Cabo Verde archipelago",
+      "kind": "island-group",
+      "description": "Proposed provisioning stop not taken; no passage direction relative to archipelago established.",
+      "geography": {
+        "type": "point",
+        "latitude": 15.92,
+        "longitude": -24.08,
+        "precision": "archipelago reference only",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-marine-regions",
+            "locator": "MRGID 22204 (Cape Verde), https://www.marineregions.org/gazetteer.php?id=22204&p=details",
+            "assertion": "Modern representative area reference; not a ship position.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atlantic-tropic",
+      "narrative_name": "Tropical line, Atlantic",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Reported crossing of northern tropical line; precise latitude convention/longitude unverified.",
+      "geography": null
+    },
+    {
+      "id": "atlantic-doldrums",
+      "narrative_name": "Doldrums, Atlantic",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Weather-defined region, not fixed geographic extent; swimming episode.",
+      "geography": null
+    },
+    {
+      "id": "st-pauls-rocks",
+      "narrative_name": "St Paul’s Rocks",
+      "modern_name": "Saint Peter and Saint Paul Archipelago, Brazil",
+      "kind": "rocky-islets",
+      "description": "St Peter and St Paul archipelago; current voyage slows nearby. Shore landing not established in book 10. Reused modern feature, separate occurrence from book 03.",
+      "geography": {
+        "type": "point",
+        "latitude": 0.92,
+        "longitude": -29.34,
+        "precision": "islet-group reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-spspa-study",
+            "locator": "Government-hosted research compilation, PDF p. 98 of 472, Study sites, SPSPA",
+            "assertion": "Modern feature identification and representative coordinate; rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atlantic-equator",
+      "narrative_name": "Equator crossing, Atlantic",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Southbound after St Paul’s Rocks; no longitude fix.",
+      "geography": null,
+      "partial_coordinate_constraint": {
+        "latitude": 0,
+        "longitude_relation": "unknown",
+        "evidence": [
+          {
+            "source_id": "logan-10",
+            "locator": "18 December 2012, book 10, chapter 4",
+            "assertion": "Equator crossed after St Paul’s Rocks.",
+            "classification": "secondary-reported"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cape-st-roque",
+      "narrative_name": "Cape St Roque",
+      "modern_name": "Cabo de São Roque, Rio Grande do Norte, Brazil",
+      "kind": "cape",
+      "description": "Reported raised from sea, then offshore waiting. Modern named cape, not easternmost point of continental South America nor ship fix.",
+      "geography": {
+        "type": "point",
+        "latitude": -5.48,
+        "longitude": -35.26,
+        "precision": "headland reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3388138 (Cabo de São Roque), https://www.geonames.org/3388138",
+            "assertion": "Feature identity and modern representative point, rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "brazil-storm",
+      "narrative_name": "Lightning damage off Brazil",
+      "modern_name": null,
+      "kind": "unlocated-sea-area",
+      "description": "Off Brazilian coast after waiting near Cape St Roque; exact storm location not established.",
+      "geography": null
+    },
+    {
+      "id": "sao-francisco-mouth",
+      "narrative_name": "São Francisco River mouth",
+      "modern_name": "Foz do Rio São Francisco, Alagoas/Sergipe, Brazil",
+      "kind": "river-mouth",
+      "description": "River-mouth area; a regional reference from a geographic study, not historical channel entrance or sandbar location.",
+      "geography": {
+        "type": "point",
+        "latitude": -10.48,
+        "longitude": -36.4,
+        "precision": "delta/coastal-area reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-sao-francisco-mouth",
+            "locator": "Sousa, Foz do Rio São Francisco, printed p. 164, general information; PDF p. 166",
+            "assertion": "Regional reference 10°29′ S 36°24′ W; not precise canal entrance.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sao-francisco-river",
+      "narrative_name": "Lower São Francisco River",
+      "modern_name": "Rio São Francisco, Alagoas/Sergipe, Brazil",
+      "kind": "river",
+      "description": "Navigable lower reach inferred from coast-to-Penedo location; route/extent not geocoded. Modern channel cannot stand in for historical navigation.",
+      "geography": null
+    },
+    {
+      "id": "penedo",
+      "narrative_name": "Penedo",
+      "modern_name": "Penedo, Alagoas, Brazil",
+      "kind": "river-port",
+      "description": "Town on left bank, distinguished from other Penedos; no exact Lopez yard, anchorage or street.",
+      "geography": {
+        "type": "point",
+        "latitude": -10.29,
+        "longitude": -36.59,
+        "precision": "town-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3454231 (Penedo Alagoas), https://www.geonames.org/3454231",
+            "assertion": "Feature identity and modern representative point, rounded to 0.01°.",
+            "classification": "geographic-reference"
+          },
+          {
+            "source_id": "geo-iphan-penedo",
+            "locator": "Penedo (AL), opening historical/geographic setting",
+            "assertion": "Historic town on the left bank of Rio São Francisco, Alagoas.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "penedo-sandbar",
+      "narrative_name": "Sandbank on departure from Penedo",
+      "modern_name": null,
+      "kind": "river-hazard",
+      "description": "Grounding during outbound passage, exact bank and channel unknown. Do not place at delta point or assume present bathymetry.",
+      "geography": null
+    },
+    {
+      "id": "south-atlantic",
+      "narrative_name": "South Atlantic passage",
+      "modern_name": "South Atlantic Ocean",
+      "kind": "sea-region",
+      "description": "Southbound open sea after Brazil; no individual fixes.",
+      "geography": null
+    },
+    {
+      "id": "danae-encounter",
+      "narrative_name": "Danaë encounter area",
+      "modern_name": null,
+      "kind": "unlocated-sea-area",
+      "description": "Recapture before Horn; exact position not established.",
+      "geography": null
+    },
+    {
+      "id": "england",
+      "narrative_name": "England",
+      "modern_name": "England, United Kingdom",
+      "kind": "region",
+      "description": "Destination of separate Danaë passage; no definite port or arrival in this book.",
+      "geography": null
+    },
+    {
+      "id": "cape-st-john",
+      "narrative_name": "Cape St John",
+      "modern_name": "Cabo San Juan, Isla de los Estados, Argentina",
+      "kind": "cape",
+      "description": "Offshore approach/heading reported; no exact rounding or sighting confirmed.",
+      "geography": {
+        "type": "point",
+        "latitude": -54.72,
+        "longitude": -63.81,
+        "precision": "headland reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3837209 (Cabo San Juan), https://www.geonames.org/3837209",
+            "assertion": "Feature identity and modern representative point, rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "staten-island",
+      "narrative_name": "Staten Island",
+      "modern_name": "Isla de los Estados, Tierra del Fuego, Argentina",
+      "kind": "island",
+      "description": "Hazard in Horn approach; not Staten Island New York; no landfall claimed.",
+      "geography": {
+        "type": "point",
+        "latitude": -54.78,
+        "longitude": -64.33,
+        "precision": "island reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3855914 (Isla de los Estados), https://www.geonames.org/3855914",
+            "assertion": "Feature identity and modern representative point, rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cape-horn",
+      "narrative_name": "Cape Horn",
+      "modern_name": "Cabo de Hornos, Chile",
+      "kind": "cape",
+      "description": "Broad rounding passage; reference is headland rather than municipality and not vessel position.",
+      "geography": {
+        "type": "point",
+        "latitude": -55.98,
+        "longitude": -67.29,
+        "precision": "headland reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3887850 (Cape Horn), https://www.geonames.org/3887850",
+            "assertion": "Feature identity and modern representative point, rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "horn-storms",
+      "narrative_name": "Far southern storm passage",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Severe weather during/after rounding; no exact southern turning point. Nearby sightings not inferred.",
+      "geography": null
+    },
+    {
+      "id": "diego-ramirez",
+      "narrative_name": "Diego Ramirez",
+      "modern_name": "Islas Diego Ramírez, Chile",
+      "kind": "island-group",
+      "description": "Offshore locality reported by Schuyler. Shore/botanising attribution unclear given Juan Fernández account; not an asserted landfall.",
+      "geography": {
+        "type": "point",
+        "latitude": -56.48,
+        "longitude": -68.74,
+        "precision": "island-group reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-ukho-diego-ramirez",
+            "locator": "UKHO Annual Summary (2022), NP6 paragraph 5.364, correction p. 30",
+            "assertion": "Group reference at 56°28.50′ S, 68°44.50′ W.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "juan-fernandez",
+      "narrative_name": "Juan Fernandez",
+      "modern_name": "Archipiélago Juan Fernández, Chile",
+      "kind": "island-group",
+      "description": "Reported recovery/refit and shore excursion. Island or anchorage not established by retrieved accounts.",
+      "geography": {
+        "type": "point",
+        "latitude": -33.67,
+        "longitude": -78.88,
+        "precision": "archipelago reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3886788 (Archipiélago Juan Fernández), https://www.geonames.org/3886788",
+            "assertion": "Feature identity and modern representative point, rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chile-offshore",
+      "narrative_name": "Off Chile",
+      "modern_name": "Southeast Pacific off Chile",
+      "kind": "sea-region",
+      "description": "Encounter with Spanish merchantman and subsequent passage, no precise station.",
+      "geography": null
+    },
+    {
+      "id": "acapulco-encounter",
+      "narrative_name": "Acapulco encounter area",
+      "modern_name": null,
+      "kind": "unlocated-sea-area",
+      "description": "British whaler named Acapulco; not a Mexican port call.",
+      "geography": null
+    },
+    {
+      "id": "valparaiso",
+      "narrative_name": "Valparaiso",
+      "modern_name": "Valparaíso, Chile",
+      "kind": "port",
+      "description": "Norfolk reported watering here; Allen ordered here with prize Acapulco; not established as Aubrey call.",
+      "geography": {
+        "type": "point",
+        "latitude": -33.04,
+        "longitude": -71.63,
+        "precision": "city-level",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 3868626 (Valparaíso), https://www.geonames.org/3868626",
+            "assertion": "Feature identity and modern representative point, rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "galapagos",
+      "narrative_name": "Galápagos / Enchanted Isles",
+      "modern_name": "Archipiélago de Galápagos, Ecuador",
+      "kind": "island-group",
+      "description": "Navigated among islands; no island landing claimed. Marine Regions archipelago reference has precision ~158 km; not a point on ship route.",
+      "geography": {
+        "type": "point",
+        "latitude": -0.62,
+        "longitude": -90.46,
+        "precision": "archipelago reference (source precision ~158 km)",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-marine-regions",
+            "locator": "MRGID 5660 (Galapagos), https://www.marineregions.org/gazetteer.php?id=5660&p=details",
+            "assertion": "Representative archipelago point; source precision 157659 m. No boundary or precise route imported.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "galapagos-strait",
+      "narrative_name": "Galápagos channel / strait",
+      "modern_name": null,
+      "kind": "unlocated-channel",
+      "description": "The ship turned to recover whalers and cleared a channel; which channel and inlet not established.",
+      "geography": null
+    },
+    {
+      "id": "pacific-equator",
+      "narrative_name": "Westward equatorial Pacific passage",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Course reported along or near equator, longitude not established; no exact track.",
+      "geography": null,
+      "partial_coordinate_constraint": {
+        "latitude_relation": "along or near equator",
+        "longitude_relation": "westward from Galápagos; extent not established",
+        "evidence": [
+          {
+            "source_id": "logan-10",
+            "locator": "18 December 2012, book 10, chapter 7",
+            "assertion": "Westward sailing along equator.",
+            "classification": "secondary-reported"
+          },
+          {
+            "source_id": "wiki-10",
+            "locator": "Plot summary, 24 December 2026 access",
+            "assertion": "West toward Marquesas along equator.",
+            "classification": "secondary-reported"
+          }
+        ]
+      }
+    },
+    {
+      "id": "marquesas",
+      "narrative_name": "Marquesas",
+      "modern_name": "Îles Marquises, French Polynesia",
+      "kind": "island-group",
+      "description": "Intended pursuit destination, no verified arrival or landfall; island reference not path point.",
+      "geography": {
+        "type": "point",
+        "latitude": -9.32,
+        "longitude": -139.61,
+        "precision": "archipelago reference",
+        "role": "feature_reference_only",
+        "evidence": [
+          {
+            "source_id": "geo-geonames",
+            "locator": "GeoNames 4019977 (Marquesas Islands), https://www.geonames.org/4019977",
+            "assertion": "Feature identity and modern representative point, rounded to 0.01°.",
+            "classification": "geographic-reference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "overboard-pacific",
+      "narrative_name": "Man-overboard separation area",
+      "modern_name": null,
+      "kind": "unlocated-sea-area",
+      "description": "Offshore on westward passage. No precise longitude, drift path or distance established.",
+      "geography": null
+    },
+    {
+      "id": "pahi-rescue",
+      "narrative_name": "Rescue by Polynesian pahi",
+      "modern_name": null,
+      "kind": "unlocated-sea-area",
+      "description": "Open sea transfer onto pahi; origin/destination of canoe uncertain.",
+      "geography": null
+    },
+    {
+      "id": "first-islet",
+      "narrative_name": "Uncharted coral islet",
+      "modern_name": null,
+      "kind": "unlocated-island",
+      "description": "First castaway location, separate narrative entity from Old Sodbury’s Island; no defensible modern match or coordinates.",
+      "geography": null
+    },
+    {
+      "id": "first-reunion",
+      "narrative_name": "Launch rescue vicinity",
+      "modern_name": null,
+      "kind": "unlocated-sea-area",
+      "description": "Reunion with boat and later ship near first islet; no exact points.",
+      "geography": null
+    },
+    {
+      "id": "pacific-storm",
+      "narrative_name": "Typhoon-affected Pacific sea area",
+      "modern_name": null,
+      "kind": "sea-region",
+      "description": "Following rescue, further search and severe weather; drift/course unknown.",
+      "geography": null
+    },
+    {
+      "id": "old-sodbury-reef",
+      "narrative_name": "Reef / lagoon entrance at Old Sodbury’s Island",
+      "modern_name": null,
+      "kind": "unlocated-reef",
+      "description": "Norfolk wreck site and approach relation; not the prior castaway islet; no coordinate or modern reef inferred.",
+      "geography": null
+    },
+    {
+      "id": "old-sodbury-island",
+      "narrative_name": "Old Sodbury’s Island",
+      "modern_name": null,
+      "kind": "unlocated-island",
+      "description": "Named in narrative, uncharted Pacific island; fictional identity/real-world counterpart not established. End location for Jack and party.",
+      "geography": null
+    },
+    {
+      "id": "old-sodbury-offshore",
+      "narrative_name": "Offshore waters near Old Sodbury’s Island",
+      "modern_name": null,
+      "kind": "unlocated-sea-area",
+      "description": "Surprise driven away and returns; exact course, duration and positions not established.",
+      "geography": null
+    }
+  ],
+  "principal_track": [
+    {
+      "id": "10-gibraltar-opening",
+      "place_id": "gibraltar",
+      "chapter": 1,
+      "carrier": "HMS Caledonia",
+      "type": "port-call",
+      "reader_scale": "regional",
+      "reader_significance": "Opening aboard flagship before new assignment",
+      "location_relation": "harbour, on flagship; exact berth unknown",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Jack aboard Caledonia in Gibraltar harbour; past mission recalled.",
+          "classification": "primary-attested"
+        }
+      ]
+    },
+    {
+      "id": "10-ragged-staff",
+      "place_id": "ragged-staff",
+      "chapter": 1,
+      "carrier": "barge / ashore",
+      "type": "land-visit",
+      "reader_scale": "local",
+      "reader_significance": "Landing in Gibraltar",
+      "location_relation": "named landing, modern gate vicinity only",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Jack lands at Ragged Staff and sends barge back.",
+          "classification": "primary-attested"
+        }
+      ]
+    },
+    {
+      "id": "10-alameda",
+      "place_id": "alameda",
+      "chapter": 1,
+      "carrier": "ashore",
+      "type": "land-visit",
+      "reader_scale": "local",
+      "reader_significance": "Walk and meeting with Hollom",
+      "location_relation": "Parade/Alameda vicinity; exact site unverified",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Jack walks toward Alameda gardens after landing; encounters Hollom.",
+          "classification": "primary-attested"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 1",
+          "assertion": "Jack meets Hollom in town.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-gibraltar-orders",
+      "place_id": "gibraltar",
+      "chapter": 1,
+      "carrier": "ashore / flagship",
+      "type": "rendezvous",
+      "reader_scale": "regional",
+      "reader_significance": "New pursuit orders; ship saved from disposal",
+      "location_relation": "Gibraltar port, meeting location within port not fixed",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 1",
+          "assertion": "Reports to Ives and ordered to intercept Norfolk.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 128; novel locator 1:38–40",
+          "assertion": "New mission and retention of Surprise.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "New assignment from Gibraltar.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-gibraltar-refit",
+      "place_id": "gibraltar",
+      "chapter": 2,
+      "carrier": "HMS Surprise",
+      "type": "port-call",
+      "reader_scale": "local",
+      "reader_significance": "Preparation, crew changes, stores",
+      "location_relation": "harbour and town, no precise facilities assigned",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 2",
+          "assertion": "Extensive preparations for long voyage.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 2:41–67",
+          "assertion": "Recruiting and provisioning while at Gibraltar.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-atlantic-departure",
+      "place_id": "north-atlantic",
+      "chapter": 3,
+      "carrier": "HMS Surprise",
+      "type": "sea-crossing",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Departure toward South America",
+      "location_relation": "open sea; no verified intermediate ports or exact exit route",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 3",
+          "assertion": "Surprise departs, aiming for Cape St Roque.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Sails for eastern Brazil.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-sargasso-edge",
+      "place_id": "sargasso-edge",
+      "chapter": 4,
+      "carrier": "HMS Surprise",
+      "type": "offshore-passage",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Encounter with Indiamen and news of calms",
+      "location_relation": "edge of named sea, no ship position",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Encounters merchant convoy at edge of Sargasso Sea.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-atlantic-tropic",
+      "place_id": "atlantic-tropic",
+      "chapter": 4,
+      "carrier": "HMS Surprise",
+      "type": "sea-passage",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Crossing into tropics",
+      "location_relation": "latitude band; relative order near Sargasso edge provisional",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:115",
+          "assertion": "Crossing of tropical line reported.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-doldrums",
+      "place_id": "atlantic-doldrums",
+      "chapter": 4,
+      "carrier": "HMS Surprise",
+      "type": "sea-passage",
+      "reader_scale": "regional",
+      "reader_significance": "Calms and swimming episode",
+      "location_relation": "weather region, no fix",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Early doldrums after decision to omit Cape Verde watering.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:121",
+          "assertion": "Doldrums, Jack helps Stephen while swimming.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-st-pauls",
+      "place_id": "st-pauls-rocks",
+      "chapter": 4,
+      "carrier": "HMS Surprise",
+      "type": "offshore-stop",
+      "reader_scale": "regional",
+      "reader_significance": "Slow near rocks; echoes prior voyage",
+      "location_relation": "near rocky islands, not confirmed ashore",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Surprise slows near St Paul’s Rocks for painting.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 41; book 10 locator 4:144 cross-reference",
+          "assertion": "Recollection of earlier Nicolls episode in these waters.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-atlantic-equator",
+      "place_id": "atlantic-equator",
+      "chapter": 4,
+      "carrier": "HMS Surprise",
+      "type": "relative-waypoint",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Southbound equator crossing",
+      "location_relation": "latitude zero; longitude unknown",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Crosses equator after St Paul’s Rocks.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-st-roque",
+      "place_id": "cape-st-roque",
+      "chapter": 4,
+      "carrier": "HMS Surprise",
+      "type": "offshore-duty",
+      "reader_scale": "regional",
+      "reader_significance": "Lookout for Norfolk off Brazilian cape",
+      "location_relation": "cape raised, waits offshore, no landing",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 3",
+          "assertion": "Intends to wait off Cape St Roque.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Raises Cape St Roque, waits for enemy news.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-lightning",
+      "place_id": "brazil-storm",
+      "chapter": 4,
+      "carrier": "HMS Surprise",
+      "type": "emergency-stop",
+      "reader_scale": "regional",
+      "reader_significance": "Lightning damage causes diversion",
+      "location_relation": "offshore storm, position unknown",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Lightning destroys bowsprit during wait.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:154",
+          "assertion": "Damage sends ship to Penedo for repair.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Bowsprit damaged near Brazil.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-river-inbound",
+      "place_id": "sao-francisco-mouth",
+      "chapter": 4,
+      "carrier": "HMS Surprise",
+      "type": "port-entry",
+      "reader_scale": "regional",
+      "reader_significance": "Diverts toward repair yard upriver",
+      "location_relation": "mouth approach inferred from Penedo geography, exact channel not reported",
+      "location_certainty": "inferred",
+      "evidence": [
+        {
+          "source_id": "wiki-10-penedo",
+          "locator": "History and In literature sections",
+          "assertion": "Penedo repair and tidal grounding associated with São Francisco River.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "geo-iphan-penedo",
+          "locator": "Historic setting",
+          "assertion": "Penedo on bank of São Francisco.",
+          "classification": "geographic-reference"
+        },
+        {
+          "source_id": "bookrags-10-teacher",
+          "locator": "Objects & Places",
+          "assertion": "São Francisco named in novel guide.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-river-inbound-reach",
+      "place_id": "sao-francisco-river",
+      "chapter": 4,
+      "carrier": "HMS Surprise",
+      "type": "sea-passage",
+      "reader_scale": "local",
+      "reader_significance": "Lower river transit to repair town",
+      "location_relation": "inferred lower-river reach; no intermediate point or channel",
+      "location_certainty": "inferred",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:154",
+          "assertion": "Ship taken to Penedo for repair.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "geo-iphan-penedo",
+          "locator": "Historic setting",
+          "assertion": "Town on Rio São Francisco bank.",
+          "classification": "geographic-reference"
+        },
+        {
+          "source_id": "wiki-10-penedo",
+          "locator": "In literature",
+          "assertion": "Fictional repair incident associated with river.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-penedo-repair",
+      "place_id": "penedo",
+      "chapter": 5,
+      "carrier": "HMS Surprise",
+      "type": "port-call",
+      "reader_scale": "regional",
+      "reader_significance": "Repair at Lopez yard; Norfolk gains lead",
+      "location_relation": "river port; yard address unknown; arrival across chapter boundary",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:154; 5:159",
+          "assertion": "Ship taken to Penedo repair yard.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Repairs at Penedo and news Norfolk passed.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Penedo repair stop.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-penedo-grounding",
+      "place_id": "penedo-sandbar",
+      "chapter": 5,
+      "carrier": "HMS Surprise",
+      "type": "emergency-stop",
+      "reader_scale": "local",
+      "reader_significance": "Grounding and delayed departure",
+      "location_relation": "sandbar outbound; no identified bank, channel or precise tide",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 130; novel locator 5:167–168",
+          "assertion": "Outbound grounding and unloading/refloating.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Grounded leaving Penedo; waits for sufficient tide.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-river-outbound-reach",
+      "place_id": "sao-francisco-river",
+      "chapter": 5,
+      "carrier": "HMS Surprise",
+      "type": "sea-passage",
+      "reader_scale": "local",
+      "reader_significance": "Refloated ship proceeds downriver",
+      "location_relation": "inferred lower-river return after grounding; no route shape",
+      "location_certainty": "inferred",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Leaves Brazil after refloating.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10-penedo",
+          "locator": "In literature",
+          "assertion": "Grounding occurred in river.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "geo-iphan-penedo",
+          "locator": "Historic setting",
+          "assertion": "Town on river bank.",
+          "classification": "geographic-reference"
+        }
+      ]
+    },
+    {
+      "id": "10-river-outbound",
+      "place_id": "sao-francisco-mouth",
+      "chapter": 5,
+      "carrier": "HMS Surprise",
+      "type": "offshore-return",
+      "reader_scale": "regional",
+      "reader_significance": "Returns to sea after refloating",
+      "location_relation": "river-mouth exit inferred, not exact track or same physical channel",
+      "location_certainty": "inferred",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Ship eventually leaves Brazil.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10-penedo",
+          "locator": "In literature",
+          "assertion": "Grounding during repair stay associated with river.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "geo-iphan-penedo",
+          "locator": "Historic setting",
+          "assertion": "Town located upriver from Atlantic coast.",
+          "classification": "geographic-reference"
+        }
+      ]
+    },
+    {
+      "id": "10-south-atlantic",
+      "place_id": "south-atlantic",
+      "chapter": 5,
+      "carrier": "HMS Surprise",
+      "type": "sea-crossing",
+      "reader_scale": "intercontinental",
+      "reader_significance": "South toward Horn",
+      "location_relation": "open sea, no verified stops",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Sails south into colder waters.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-danae",
+      "place_id": "danae-encounter",
+      "chapter": 5,
+      "carrier": "HMS Surprise",
+      "type": "naval-encounter",
+      "reader_scale": "regional",
+      "reader_significance": "Recaptures Danaë; Pullings separates",
+      "location_relation": "South Atlantic, no position reported",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 130; novel locator 5:188–191",
+          "assertion": "Packet recapture and recovery of intelligence.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Danaë captured and parts company.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Pullings sails separately toward England.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-cape-st-john",
+      "place_id": "cape-st-john",
+      "chapter": 5,
+      "carrier": "HMS Surprise",
+      "type": "offshore-passage",
+      "reader_scale": "regional",
+      "reader_significance": "Approach toward Cape St John/States Island",
+      "location_relation": "heading/approach locality only; no precise passage or landing",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Heads toward Cape St John and seeks to avoid Staten Island.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-cape-horn",
+      "place_id": "cape-horn",
+      "chapter": 5,
+      "carrier": "HMS Surprise",
+      "type": "sea-passage",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Rounds Horn into Pacific",
+      "location_relation": "broad passage around southern tip, no exact distance or track",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Reaches far side of Horn approach amid severe weather.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Rounds Cape Horn.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "publisher-10",
+          "locator": "Description",
+          "assertion": "Voyage via Cape Horn directed toward Pacific.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-horn-storms",
+      "place_id": "horn-storms",
+      "chapter": 5,
+      "carrier": "HMS Surprise",
+      "type": "sea-passage",
+      "reader_scale": "regional",
+      "reader_significance": "Storms after difficult rounding",
+      "location_relation": "far southern waters; exact extent/sequence not fixed",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Severe southwest winds after reaching far side.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 130; novel locator 5:197–203",
+          "assertion": "Successive storms and damage.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-diego-ramirez",
+      "place_id": "diego-ramirez",
+      "chapter": 6,
+      "carrier": "HMS Surprise",
+      "type": "offshore-passage",
+      "reader_scale": "regional",
+      "reader_significance": "Reported vicinity in southern approach; uncertain shore relation",
+      "location_relation": "secondary index locates events off Diego Ramirez; no assumed landing",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 130; novel locator 6:209",
+          "assertion": "Burial reported off Diego Ramirez.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 6:212",
+          "assertion": "Interpreter says ship leaves Diego Ramirez after naturalising.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Chapter opens at Juan Fernández; no mention of Diego Ramirez landing.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-juan-fernandez",
+      "place_id": "juan-fernandez",
+      "chapter": 6,
+      "carrier": "HMS Surprise",
+      "type": "island-call",
+      "reader_scale": "regional",
+      "reader_significance": "Refit/rest; local shore parties",
+      "location_relation": "archipelago, not precise island or anchorage; distinct from Diego Ramirez",
+      "location_certainty": "reported",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Heads for Juan Fernández.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Repairs and shore excursions at Juan Fernández.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Reaches Juan Fernández Islands to recover.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "bookrags-10-teacher",
+          "locator": "Objects & Places public preview",
+          "assertion": "Juan Fernandez named as novel setting.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-chile-merchant",
+      "place_id": "chile-offshore",
+      "chapter": 6,
+      "carrier": "HMS Surprise",
+      "type": "sea-passage",
+      "reader_scale": "regional",
+      "reader_significance": "Estrella Polar reports Norfolk’s recent movements",
+      "location_relation": "offshore Chile, no exact meeting point",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Leaves island and meets Estrella Polar, which reports Norfolk watering at Valparaiso.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 6:219",
+          "assertion": "Spanish merchantman reports prior captures.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-acapulco",
+      "place_id": "acapulco-encounter",
+      "chapter": 6,
+      "carrier": "HMS Surprise",
+      "type": "naval-encounter",
+      "reader_scale": "regional",
+      "reader_significance": "Recaptures whaler and learns more about pursuit",
+      "location_relation": "unlocated offshore; ship name not port",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 6:234–237",
+          "assertion": "Acapulco recapture, ordered prize separation.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Recaptures Acapulco; learns plan for Marquesas.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-galapagos",
+      "place_id": "galapagos",
+      "chapter": 7,
+      "carrier": "HMS Surprise",
+      "type": "offshore-passage",
+      "reader_scale": "regional",
+      "reader_significance": "Natural history observed from ship; searches archipelago",
+      "location_relation": "channels among islands, no landfall or specific path",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Threads waters around Galápagos; observes wildlife from afar.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-film-connections",
+          "locator": "Entry 17, book 10 chapter 7",
+          "assertion": "Chapter 7 reproduced dialogue explicitly says party did not set foot on islands.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Arrives at archipelago; shore wording conflicts with reported explicit no-landing dialogue.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-galapagos-whalers",
+      "place_id": "galapagos-strait",
+      "chapter": 7,
+      "carrier": "HMS Surprise",
+      "type": "rendezvous",
+      "reader_scale": "local",
+      "reader_significance": "Picks up survivors of Intrepid Fox",
+      "location_relation": "unidentified channel/strait near Galápagos",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 7:245",
+          "assertion": "Whalers rescued at Galápagos.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 7:245–247",
+          "assertion": "Survivors report Norfolk’s westward departure.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-film-connections",
+          "locator": "Entry 19, book 10 chapter 7",
+          "assertion": "Whaleboat sighted and recovered; Aubrey orders departure through strait.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-westward-pacific",
+      "place_id": "pacific-equator",
+      "chapter": 7,
+      "carrier": "HMS Surprise",
+      "type": "sea-crossing",
+      "reader_scale": "intercontinental",
+      "reader_significance": "Pursuit toward Marquesas; no actual arrival known",
+      "location_relation": "westward course along/near equator; not great-circle track",
+      "location_certainty": "approximate",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Sails west along equator toward Marquesas.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-film-connections",
+          "locator": "Entry 19, book 10 chapter 7",
+          "assertion": "Reported intention to make course for Marquesas.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Westward pursuit.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-overboard",
+      "place_id": "overboard-pacific",
+      "chapter": 7,
+      "carrier": "in water",
+      "type": "forced-displacement",
+      "reader_scale": "local",
+      "reader_significance": "Jack and Stephen separated from Surprise",
+      "location_relation": "unlocated sea; ship continues separately",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 7:261",
+          "assertion": "Jack and Stephen lost overboard.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Jack jumps in to save Stephen and ship leaves them behind.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-pahi",
+      "place_id": "pahi-rescue",
+      "chapter": 7,
+      "carrier": "Polynesian pahi",
+      "type": "sea-passage",
+      "reader_scale": "regional",
+      "reader_significance": "Rescue on unfamiliar craft; independently displaced",
+      "location_relation": "unknown transfer location and subsequent direction/distance",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Picked up by pahi before being left ashore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 7:266",
+          "assertion": "Rescued aboard pahi.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-castaway-islet",
+      "place_id": "first-islet",
+      "chapter": 7,
+      "carrier": "ashore",
+      "type": "land-visit",
+      "reader_scale": "regional",
+      "reader_significance": "First castaway episode",
+      "location_relation": "small uncharted coral island, not located",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Pahi leaves men on coral islet.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 7:277",
+          "assertion": "Left on small uncharted island.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "bookrags-10-teacher",
+          "locator": "Objects & Places public preview",
+          "assertion": "Uncharted islet described separately from Old Sodbury.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-first-rescue",
+      "place_id": "first-reunion",
+      "chapter": 8,
+      "carrier": "Surprise launch",
+      "type": "rendezvous",
+      "reader_scale": "local",
+      "reader_significance": "Launch retrieves Aubrey and Maturin",
+      "location_relation": "near islet; exact transfer point unknown",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 8",
+          "assertion": "Launch sent to retrieve the pair.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 8:286",
+          "assertion": "Launch recovery.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-first-rejoin",
+      "place_id": "first-reunion",
+      "chapter": 8,
+      "carrier": "HMS Surprise",
+      "type": "rendezvous",
+      "reader_scale": "regional",
+      "reader_significance": "Back aboard Surprise; pursue Norfolk again",
+      "location_relation": "offshore position unknown; distinct from launch recovery",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 8",
+          "assertion": "Back aboard Surprise.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 8:293",
+          "assertion": "Pair back on board.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-pacific-storm",
+      "place_id": "pacific-storm",
+      "chapter": 9,
+      "carrier": "HMS Surprise",
+      "type": "sea-passage",
+      "reader_scale": "regional",
+      "reader_significance": "Further pursuit and typhoon encounter",
+      "location_relation": "ship’s storm course and position unknown",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Storm during renewed pursuit and land sighted later.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 133; novel locator 9:309–312",
+          "assertion": "Typhoon episode.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Typhoon encounter before discovery of Norfolk wreck.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-old-sodbury-reef",
+      "place_id": "old-sodbury-reef",
+      "chapter": 9,
+      "carrier": "HMS Surprise",
+      "type": "offshore-stop",
+      "reader_scale": "local",
+      "reader_significance": "Norfolk wreck found at island lagoon/reef",
+      "location_relation": "reef/lagoon relation, unknown approach and anchorage",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Norfolk wreck at lagoon entrance; Surprise anchors.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 133; novel locator 9:326",
+          "assertion": "Sunk Norfolk off Old Sodbury’s Island.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-old-sodbury-landing",
+      "place_id": "old-sodbury-island",
+      "chapter": 9,
+      "carrier": "Surprise launch / ashore",
+      "type": "land-visit",
+      "reader_scale": "regional",
+      "reader_significance": "Jack and party go ashore with Stephen",
+      "location_relation": "unlocated island shore, separate from reef",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Jack goes ashore and Maturin treated there.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Aubrey party takes Maturin ashore for treatment.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 133; novel locator 9:329",
+          "assertion": "Maturin recovers ashore.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-old-sodbury-marooned",
+      "place_id": "old-sodbury-island",
+      "chapter": 9,
+      "carrier": "ashore",
+      "type": "forced-displacement",
+      "reader_scale": "regional",
+      "reader_significance": "Surprise blown away; party stranded",
+      "location_relation": "same island; ship separate, no Jack movement offshore",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Ship disappears in storm.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 133; novel locator 9:335",
+          "assertion": "Surprise blown off station while party ashore.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-old-sodbury-end",
+      "place_id": "old-sodbury-island",
+      "chapter": 10,
+      "carrier": "ashore",
+      "type": "book-end",
+      "reader_scale": "regional",
+      "reader_significance": "Closing island scenes; Surprise reappears offshore",
+      "location_relation": "island, final witnessed return; re-embarkation not confirmed",
+      "location_certainty": "unresolved",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 10",
+          "assertion": "Party sees Surprise has returned.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 134; novel locator 10:354–365 (ending range misprinted as 264–66 in index)",
+          "assertion": "Closing launch preparations and vessel return.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Surprise pursues whaler offshore; party still on island in final scene.",
+          "classification": "secondary-reported"
+        }
+      ]
+    }
+  ],
+  "legs": [
+    {
+      "id": "10-leg-gibraltar-opening--ragged-staff",
+      "from_occurrence_id": "10-gibraltar-opening",
+      "to_occurrence_id": "10-ragged-staff",
+      "mode": "mixed",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Jack lands at Ragged Staff and sends barge back.",
+          "classification": "primary-attested"
+        }
+      ],
+      "comment": "Named landing after opening on flagship; exact boat course not known.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-ragged-staff--alameda",
+      "from_occurrence_id": "10-ragged-staff",
+      "to_occurrence_id": "10-alameda",
+      "mode": "land",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Jack walks toward Alameda gardens after landing; encounters Hollom.",
+          "classification": "primary-attested"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 1",
+          "assertion": "Jack meets Hollom in town.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Walk toward gardens; no reconstructed streets.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-alameda--gibraltar-orders",
+      "from_occurrence_id": "10-alameda",
+      "to_occurrence_id": "10-gibraltar-orders",
+      "mode": "mixed",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 1",
+          "assertion": "Reports to Ives and ordered to intercept Norfolk.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 128; novel locator 1:38–40",
+          "assertion": "New mission and retention of Surprise.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "New assignment from Gibraltar.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Local sequence of visits/order assignment; no ship course.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-gibraltar-orders--gibraltar-refit",
+      "from_occurrence_id": "10-gibraltar-orders",
+      "to_occurrence_id": "10-gibraltar-refit",
+      "mode": "mixed",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 2",
+          "assertion": "Extensive preparations for long voyage.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 2:41–67",
+          "assertion": "Recruiting and provisioning while at Gibraltar.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Preparation in same port, not new ocean voyage.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-gibraltar-refit--atlantic-departure",
+      "from_occurrence_id": "10-gibraltar-refit",
+      "to_occurrence_id": "10-atlantic-departure",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 3",
+          "assertion": "Surprise departs, aiming for Cape St Roque.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Sails for eastern Brazil.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Gibraltar departure to Atlantic; no precise transit fixes.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-atlantic-departure--sargasso-edge",
+      "from_occurrence_id": "10-atlantic-departure",
+      "to_occurrence_id": "10-sargasso-edge",
+      "mode": "sea",
+      "continuity": "reported-order-with-uncertainty",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Encounters merchant convoy at edge of Sargasso Sea.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Reported edge; not the centre or a precise boundary.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-sargasso-edge--atlantic-tropic",
+      "from_occurrence_id": "10-sargasso-edge",
+      "to_occurrence_id": "10-atlantic-tropic",
+      "mode": "sea",
+      "continuity": "reported-order-with-uncertainty",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:115",
+          "assertion": "Crossing of tropical line reported.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Relative order of Sargasso edge and tropic not established between sources; no line fix.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-atlantic-tropic--doldrums",
+      "from_occurrence_id": "10-atlantic-tropic",
+      "to_occurrence_id": "10-doldrums",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Early doldrums after decision to omit Cape Verde watering.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:121",
+          "assertion": "Doldrums, Jack helps Stephen while swimming.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "No Cape Verde landfall; not a fixed region boundary.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-doldrums--st-pauls",
+      "from_occurrence_id": "10-doldrums",
+      "to_occurrence_id": "10-st-pauls",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Surprise slows near St Paul’s Rocks for painting.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 41; novel locator book 10 4:144 cross-reference",
+          "assertion": "Recollection of earlier Nicolls episode in these waters.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Approach to rocks, exact relation not given.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-st-pauls--atlantic-equator",
+      "from_occurrence_id": "10-st-pauls",
+      "to_occurrence_id": "10-atlantic-equator",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Crosses equator after St Paul’s Rocks.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Southbound crossing with unknown longitude.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-atlantic-equator--st-roque",
+      "from_occurrence_id": "10-atlantic-equator",
+      "to_occurrence_id": "10-st-roque",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 3",
+          "assertion": "Intends to wait off Cape St Roque.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Raises Cape St Roque, waits for enemy news.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Near cape offshore; not a cape-to-cape line.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-st-roque--lightning",
+      "from_occurrence_id": "10-st-roque",
+      "to_occurrence_id": "10-lightning",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Lightning destroys bowsprit during wait.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:154",
+          "assertion": "Damage sends ship to Penedo for repair.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Bowsprit damaged near Brazil.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Damage offshore; no precise storm position.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-lightning--river-inbound",
+      "from_occurrence_id": "10-lightning",
+      "to_occurrence_id": "10-river-inbound",
+      "mode": "sea",
+      "continuity": "inferred",
+      "evidence": [
+        {
+          "source_id": "wiki-10-penedo",
+          "locator": "History and In literature sections",
+          "assertion": "Penedo repair and tidal grounding associated with São Francisco River.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "geo-iphan-penedo",
+          "locator": "Historic setting",
+          "assertion": "Penedo on bank of São Francisco.",
+          "classification": "geographic-reference"
+        },
+        {
+          "source_id": "bookrags-10-teacher",
+          "locator": "Objects & Places",
+          "assertion": "São Francisco named in novel guide.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Mouth approach necessary if river port reached by ship; no channel reconstructed.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-river-inbound--river-inbound-reach",
+      "from_occurrence_id": "10-river-inbound",
+      "to_occurrence_id": "10-river-inbound-reach",
+      "mode": "sea",
+      "continuity": "inferred",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:154",
+          "assertion": "Ship taken to Penedo for repair.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "geo-iphan-penedo",
+          "locator": "Historic setting",
+          "assertion": "Town on Rio São Francisco bank.",
+          "classification": "geographic-reference"
+        },
+        {
+          "source_id": "wiki-10-penedo",
+          "locator": "In literature",
+          "assertion": "Fictional repair incident associated with river.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Upstream passage inferred from geometry of river port; exact historical waterway unknown.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-river-inbound-reach--penedo-repair",
+      "from_occurrence_id": "10-river-inbound-reach",
+      "to_occurrence_id": "10-penedo-repair",
+      "mode": "sea",
+      "continuity": "inferred",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:154; 5:159",
+          "assertion": "Ship taken to Penedo repair yard.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Repairs at Penedo and news Norfolk passed.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Penedo repair stop.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Arrival at riverside town reported; river track not described.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-penedo-repair--penedo-grounding",
+      "from_occurrence_id": "10-penedo-repair",
+      "to_occurrence_id": "10-penedo-grounding",
+      "mode": "sea",
+      "continuity": "reported-deviation",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 130; novel locator 5:167–168",
+          "assertion": "Outbound grounding and unloading/refloating.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Grounded leaving Penedo; waits for sufficient tide.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Grounded departing Penedo, exact location unknown.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-penedo-grounding--river-outbound-reach",
+      "from_occurrence_id": "10-penedo-grounding",
+      "to_occurrence_id": "10-river-outbound-reach",
+      "mode": "sea",
+      "continuity": "inferred",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Leaves Brazil after refloating.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10-penedo",
+          "locator": "In literature",
+          "assertion": "Grounding occurred in river.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "geo-iphan-penedo",
+          "locator": "Historic setting",
+          "assertion": "Town on river bank.",
+          "classification": "geographic-reference"
+        }
+      ],
+      "comment": "Downriver transit after grounding inferred; no channel geometry.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-river-outbound-reach--river-outbound",
+      "from_occurrence_id": "10-river-outbound-reach",
+      "to_occurrence_id": "10-river-outbound",
+      "mode": "sea",
+      "continuity": "inferred",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Ship eventually leaves Brazil.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10-penedo",
+          "locator": "In literature",
+          "assertion": "Grounding during repair stay associated with river.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "geo-iphan-penedo",
+          "locator": "Historic setting",
+          "assertion": "Town located upriver from Atlantic coast.",
+          "classification": "geographic-reference"
+        }
+      ],
+      "comment": "Exit inferred from geography and subsequent open sea, no route.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-river-outbound--south-atlantic",
+      "from_occurrence_id": "10-river-outbound",
+      "to_occurrence_id": "10-south-atlantic",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Sails south into colder waters.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Southbound; no intermediate calls assumed.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-south-atlantic--danae",
+      "from_occurrence_id": "10-south-atlantic",
+      "to_occurrence_id": "10-danae",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 130; novel locator 5:188–191",
+          "assertion": "Packet recapture and recovery of intelligence.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Danaë captured and parts company.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Pullings sails separately toward England.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Danaë separate branch, not England return by Jack.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-danae--cape-st-john",
+      "from_occurrence_id": "10-danae",
+      "to_occurrence_id": "10-cape-st-john",
+      "mode": "sea",
+      "continuity": "reported-order-with-uncertainty",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Heads toward Cape St John and seeks to avoid Staten Island.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Heading/name reported, cannot infer exact passing side of Staten Island.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-cape-st-john--cape-horn",
+      "from_occurrence_id": "10-cape-st-john",
+      "to_occurrence_id": "10-cape-horn",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Reaches far side of Horn approach amid severe weather.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Rounds Cape Horn.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "publisher-10",
+          "locator": "Description",
+          "assertion": "Voyage via Cape Horn directed toward Pacific.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Broad rounding, no direct line through land.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-cape-horn--horn-storms",
+      "from_occurrence_id": "10-cape-horn",
+      "to_occurrence_id": "10-horn-storms",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Severe southwest winds after reaching far side.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 130; novel locator 5:197–203",
+          "assertion": "Successive storms and damage.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Storm wandering around southern passage, no shape.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-horn-storms--diego-ramirez",
+      "from_occurrence_id": "10-horn-storms",
+      "to_occurrence_id": "10-diego-ramirez",
+      "mode": "sea",
+      "continuity": "reported-order-with-uncertainty",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 130; novel locator 6:209",
+          "assertion": "Burial reported off Diego Ramirez.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 6:212",
+          "assertion": "Interpreter says ship leaves Diego Ramirez after naturalising.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Chapter opens at Juan Fernández; no mention of Diego Ramirez landing.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Uncertain exact relation to Horn/storms and to shore; no definite anchorage.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-diego-ramirez--juan-fernandez",
+      "from_occurrence_id": "10-diego-ramirez",
+      "to_occurrence_id": "10-juan-fernandez",
+      "mode": "sea",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Heads for Juan Fernández.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Repairs and shore excursions at Juan Fernández.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Reaches Juan Fernández Islands to recover.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "bookrags-10-teacher",
+          "locator": "Objects & Places public preview",
+          "assertion": "Juan Fernandez named as novel setting.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Between southern waters and reported island refit, exact course unclear; Diego Ramirez text check pending.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-juan-fernandez--chile-merchant",
+      "from_occurrence_id": "10-juan-fernandez",
+      "to_occurrence_id": "10-chile-merchant",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Leaves island and meets Estrella Polar, which reports Norfolk watering at Valparaiso.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 6:219",
+          "assertion": "Spanish merchantman reports prior captures.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Leaves Juan Fernández upon sighting a sail.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-chile-merchant--acapulco",
+      "from_occurrence_id": "10-chile-merchant",
+      "to_occurrence_id": "10-acapulco",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 6:234–237",
+          "assertion": "Acapulco recapture, ordered prize separation.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Recaptures Acapulco; learns plan for Marquesas.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Offshore recapture; no Valparaiso Jack call.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-acapulco--galapagos",
+      "from_occurrence_id": "10-acapulco",
+      "to_occurrence_id": "10-galapagos",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Threads waters around Galápagos; observes wildlife from afar.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-film-connections",
+          "locator": "Entry 17, book 10 chapter 7",
+          "assertion": "Chapter 7 reproduced dialogue explicitly says party did not set foot on islands.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Arrives at archipelago; shore wording conflicts with reported explicit no-landing dialogue.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Acapulco branch is separate; course/other possible stops unverified.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-galapagos--galapagos-whalers",
+      "from_occurrence_id": "10-galapagos",
+      "to_occurrence_id": "10-galapagos-whalers",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 7:245",
+          "assertion": "Whalers rescued at Galápagos.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 7:245–247",
+          "assertion": "Survivors report Norfolk’s westward departure.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-film-connections",
+          "locator": "Entry 19, book 10 chapter 7",
+          "assertion": "Whaleboat sighted and recovered; Aubrey orders departure through strait.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Local move in unnamed strait; not a land visit.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-galapagos-whalers--westward-pacific",
+      "from_occurrence_id": "10-galapagos-whalers",
+      "to_occurrence_id": "10-westward-pacific",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Sails west along equator toward Marquesas.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-film-connections",
+          "locator": "Entry 19, book 10 chapter 7",
+          "assertion": "Reported intention to make course for Marquesas.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Westward pursuit.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Reported westward/near-equatorial direction only; no Marquesas arrival.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-westward-pacific--overboard",
+      "from_occurrence_id": "10-westward-pacific",
+      "to_occurrence_id": "10-overboard",
+      "mode": "mixed",
+      "continuity": "reported-deviation",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 7:261",
+          "assertion": "Jack and Stephen lost overboard.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Jack jumps in to save Stephen and ship leaves them behind.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Actual change from ship to water; route no longer ship track.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-overboard--pahi",
+      "from_occurrence_id": "10-overboard",
+      "to_occurrence_id": "10-pahi",
+      "mode": "sea",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Picked up by pahi before being left ashore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 7:266",
+          "assertion": "Rescued aboard pahi.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Drift/swimming until rescue, movement unknown.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-pahi--castaway-islet",
+      "from_occurrence_id": "10-pahi",
+      "to_occurrence_id": "10-castaway-islet",
+      "mode": "sea",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Pahi leaves men on coral islet.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 7:277",
+          "assertion": "Left on small uncharted island.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "bookrags-10-teacher",
+          "locator": "Objects & Places public preview",
+          "assertion": "Uncharted islet described separately from Old Sodbury.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Pahi route to unknown island not established.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-castaway-islet--first-rescue",
+      "from_occurrence_id": "10-castaway-islet",
+      "to_occurrence_id": "10-first-rescue",
+      "mode": "mixed",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 8",
+          "assertion": "Launch sent to retrieve the pair.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 8:286",
+          "assertion": "Launch recovery.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Local transfer from island into launch.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-first-rescue--first-rejoin",
+      "from_occurrence_id": "10-first-rescue",
+      "to_occurrence_id": "10-first-rejoin",
+      "mode": "sea",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 8",
+          "assertion": "Back aboard Surprise.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 8:293",
+          "assertion": "Pair back on board.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Boat rejoins ship; unknown location.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-first-rejoin--pacific-storm",
+      "from_occurrence_id": "10-first-rejoin",
+      "to_occurrence_id": "10-pacific-storm",
+      "mode": "sea",
+      "continuity": "gap",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Storm during renewed pursuit and land sighted later.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 133; novel locator 9:309–312",
+          "assertion": "Typhoon episode.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Typhoon encounter before discovery of Norfolk wreck.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Further pursuit and storm; no continuous geography.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-pacific-storm--old-sodbury-reef",
+      "from_occurrence_id": "10-pacific-storm",
+      "to_occurrence_id": "10-old-sodbury-reef",
+      "mode": "sea",
+      "continuity": "reported-passage",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Norfolk wreck at lagoon entrance; Surprise anchors.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 133; novel locator 9:326",
+          "assertion": "Sunk Norfolk off Old Sodbury’s Island.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Approach to unknown reef; no course or fix.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-old-sodbury-reef--old-sodbury-landing",
+      "from_occurrence_id": "10-old-sodbury-reef",
+      "to_occurrence_id": "10-old-sodbury-landing",
+      "mode": "mixed",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Jack goes ashore and Maturin treated there.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Aubrey party takes Maturin ashore for treatment.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 133; novel locator 9:329",
+          "assertion": "Maturin recovers ashore.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Aubrey transfers ashore; exact landing not established.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-old-sodbury-landing--old-sodbury-marooned",
+      "from_occurrence_id": "10-old-sodbury-landing",
+      "to_occurrence_id": "10-old-sodbury-marooned",
+      "mode": "land",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Ship disappears in storm.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 133; novel locator 9:335",
+          "assertion": "Surprise blown off station while party ashore.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Same island; ship displaced separately. No voyage by Jack.",
+      "shaping_geometry": null
+    },
+    {
+      "id": "10-leg-old-sodbury-marooned--old-sodbury-end",
+      "from_occurrence_id": "10-old-sodbury-marooned",
+      "to_occurrence_id": "10-old-sodbury-end",
+      "mode": "land",
+      "continuity": "reported-order",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 10",
+          "assertion": "Party sees Surprise has returned.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 134; novel locator 10:354–365 (ending range misprinted as 264–66 in index)",
+          "assertion": "Closing launch preparations and vessel return.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Surprise pursues whaler offshore; party still on island in final scene.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "comment": "Same island; offshore return observed, not yet Jack reboarding.",
+      "shaping_geometry": null
+    }
+  ],
+  "subsidiary_tracks": [
+    {
+      "id": "10-penedo-naturalists",
+      "actor": "Stephen Maturin and Mr Martin",
+      "diverges_from": "10-penedo-repair",
+      "rejoins_at": null,
+      "sequence": [
+        {
+          "id": "10-penedo-forest",
+          "place_id": "penedo",
+          "type": "land-visit",
+          "location_relation": "unlocated forest within reach of repair stop",
+          "evidence": [
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 5",
+              "assertion": "Maturin explores with Martin during repairs.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 129; novel locator 5:162–163",
+              "assertion": "Local natural-history excursion incident.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Independent local naturalists’ excursion while ship repairs.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Exact path and return not separately described; later presence on ship establishes eventual return, not an exact reunion event."
+    },
+    {
+      "id": "10-danae-prize",
+      "actor": "Captain Pullings and packet Danaë",
+      "diverges_from": "10-danae",
+      "rejoins_at": null,
+      "sequence": [
+        {
+          "id": "10-danae-depart",
+          "place_id": "danae-encounter",
+          "type": "departure",
+          "location_relation": "at capture, exact point unknown",
+          "evidence": [
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 5",
+              "assertion": "Danaë parts company after capture and intelligence retrieval.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-danae-england-intent",
+          "place_id": "england",
+          "type": "ordered-destination",
+          "location_relation": "England-bound, arrival not verified by read book 10 sources",
+          "evidence": [
+            {
+              "source_id": "wiki-10",
+              "locator": "Plot summary, 24 December 2026 access",
+              "assertion": "Pullings takes Danaë back toward England.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Packet separates.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "England destination.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Not a Jack movement. No landing/return port invented."
+    },
+    {
+      "id": "10-juan-fernandez-shore",
+      "actor": "Stephen Maturin and Mr Martin",
+      "diverges_from": "10-juan-fernandez",
+      "rejoins_at": null,
+      "sequence": [
+        {
+          "id": "10-juan-fernandez-excursion",
+          "place_id": "juan-fernandez",
+          "type": "land-visit",
+          "location_relation": "island unspecified, local exploration",
+          "evidence": [
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 6",
+              "assertion": "Stephen and Martin explore while ship refits.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-juan-fernandez-rejoin",
+          "place_id": null,
+          "type": "journey-gap",
+          "location_relation": "ship leaves island, exact shore-to-ship transfer not located",
+          "evidence": [
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 6",
+              "assertion": "Ship hurriedly returns to sea upon sighting sail.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Separate shore excursions while refit underway.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Return inferred from their later presence; no exact rejoin or island path. Schuyler’s Diego Ramirez reference needs primary check."
+    },
+    {
+      "id": "10-acapulco-prize",
+      "actor": "Mr Allen, Acapulco and prisoners",
+      "diverges_from": "10-acapulco",
+      "rejoins_at": null,
+      "sequence": [
+        {
+          "id": "10-acapulco-depart",
+          "place_id": "acapulco-encounter",
+          "type": "departure",
+          "location_relation": "capture area unlocated",
+          "evidence": [
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 131; novel locator 6:234–237",
+              "assertion": "Plan to send Allen with prize.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-acapulco-valparaiso",
+          "place_id": "valparaiso",
+          "type": "ordered-destination",
+          "location_relation": "prize destination; reported negotiation/landing but no exact date",
+          "evidence": [
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 131; novel locator 6:237",
+              "assertion": "Orders to send prize to Valparaiso and parole Americans.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "wiki-10",
+              "locator": "Plot summary, 24 December 2026 access",
+              "assertion": "Allen negotiates and prisoners put ashore at Valparaiso.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 6:237",
+          "assertion": "Prize sent separately under Allen in plan.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Reported events involving prize agent and prisoners.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Arrival reported in broad synopsis, not independently verified in chapter summary. No assumption of when Allen rejoins Surprise; Jack’s movement not equated to prize ship."
+    },
+    {
+      "id": "10-norfolk-reported",
+      "actor": "USS Norfolk (selected reported movements)",
+      "diverges_from": null,
+      "rejoins_at": null,
+      "sequence": [
+        {
+          "id": "10-norfolk-brazil",
+          "place_id": "penedo",
+          "type": "offshore-passage",
+          "location_relation": "passes repair area; not inland at Penedo",
+          "evidence": [
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 130; novel locator 5:167",
+              "assertion": "Norfolk passes while Surprise delayed.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 5",
+              "assertion": "Pullings reports she passed.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-norfolk-valparaiso",
+          "place_id": "valparaiso",
+          "type": "port-call",
+          "location_relation": "reported watering, no berth",
+          "evidence": [
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 6",
+              "assertion": "Estrella Polar reports Norfolk watered at Valparaiso.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-norfolk-galapagos",
+          "place_id": "galapagos",
+          "type": "offshore-duty",
+          "location_relation": "whaler reports capture and westbound exit from region",
+          "evidence": [
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 132; novel locator 7:245–246",
+              "assertion": "Survivors recount captures and westward departure.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "gunroom-film-connections",
+              "locator": "Entry 19, book 10 chapter 7",
+              "assertion": "Witness reports direction and destination.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-norfolk-marquesas-intent",
+          "place_id": "marquesas",
+          "type": "ordered-destination",
+          "location_relation": "reported intended destination only, not actual arrival",
+          "evidence": [
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 6",
+              "assertion": "Intended Marquesas.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "gunroom-film-connections",
+              "locator": "Entry 19, book 10 chapter 7",
+              "assertion": "Whaler reports course for Marquesas.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-norfolk-gap",
+          "place_id": null,
+          "type": "journey-gap",
+          "location_relation": "route and storm drift not established",
+          "evidence": [
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 9",
+              "assertion": "Norfolk wrecked by typhoon.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-norfolk-wreck-branch",
+          "place_id": "old-sodbury-reef",
+          "type": "emergency-stop",
+          "location_relation": "wreck discovered; coordinate unknown",
+          "evidence": [
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 133; novel locator 9:326",
+              "assertion": "Norfolk wreck at Old Sodbury.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 9",
+              "assertion": "Wreck seen at lagoon entrance.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-norfolk-camp",
+          "place_id": "old-sodbury-island",
+          "type": "detention",
+          "location_relation": "survivors camp ashore",
+          "evidence": [
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 9",
+              "assertion": "Norfolk party ashore.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Passing Brazil reported.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Valparaiso visit reported.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Whaler testimony.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Wreck.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Only independently relevant reports; not full enemy route, no unsupported paths. Intended Marquesas is conditional, not an actual travel node."
+    },
+    {
+      "id": "10-surprise-search",
+      "actor": "HMS Surprise and launch (during first separation)",
+      "diverges_from": "10-overboard",
+      "rejoins_at": "10-first-rejoin",
+      "sequence": [
+        {
+          "id": "10-surprise-continues",
+          "place_id": "overboard-pacific",
+          "type": "departure",
+          "location_relation": "ship sails on after loss of Jack and Stephen",
+          "evidence": [
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 132; novel locator 7:261",
+              "assertion": "Surprise continued after pair lost.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-surprise-search-gap",
+          "place_id": null,
+          "type": "journey-gap",
+          "location_relation": "search course, timing and turn not known",
+          "evidence": [
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 8",
+              "assertion": "Ship sighted from islet.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-surprise-launch",
+          "place_id": "first-reunion",
+          "type": "rendezvous",
+          "location_relation": "launch retrieves pair and transfers to ship",
+          "evidence": [
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 132; novel locator 8:286–293",
+              "assertion": "Launch recovery and later return to ship.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Pair leaves ship involuntarily.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 8",
+          "assertion": "Surprise/launch recovers.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "Branch direction reversed: principal actor leaves, vessel continues and searches. Exact search track and contact with pahi not located."
+    },
+    {
+      "id": "10-surprise-displaced",
+      "actor": "HMS Surprise (second separation)",
+      "diverges_from": "10-old-sodbury-marooned",
+      "rejoins_at": null,
+      "sequence": [
+        {
+          "id": "10-surprise-blown-off",
+          "place_id": "old-sodbury-offshore",
+          "type": "forced-displacement",
+          "location_relation": "storm separates ship from anchorage",
+          "evidence": [
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 9",
+              "assertion": "Ship gone after storm.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 133; novel locator 9:335",
+              "assertion": "Blown off station.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-surprise-storm-gap",
+          "place_id": null,
+          "type": "journey-gap",
+          "location_relation": "course, repair and return passage not reported",
+          "evidence": [
+            {
+              "source_id": "wiki-10",
+              "locator": "Plot summary, 24 December 2026 access",
+              "assertion": "Ship later returns in pursuit of whaler.",
+              "classification": "secondary-reported"
+            }
+          ]
+        },
+        {
+          "id": "10-surprise-return",
+          "place_id": "old-sodbury-offshore",
+          "type": "offshore-return",
+          "location_relation": "seen pursuing whaler; no exact station",
+          "evidence": [
+            {
+              "source_id": "schuyler-bill",
+              "locator": "PDF printed p. 134; novel locator 10: ending; index page range 264–66 anomalous",
+              "assertion": "Ship returns off island.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "logan-10",
+              "locator": "18 December 2012, book 10, chapter 10",
+              "assertion": "Return witnessed from shore.",
+              "classification": "secondary-reported"
+            },
+            {
+              "source_id": "wiki-10",
+              "locator": "Plot summary, 24 December 2026 access",
+              "assertion": "Whaler pursued by Surprise.",
+              "classification": "secondary-reported"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Ship disappears separately from Jack.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 10",
+          "assertion": "Ship returns.",
+          "classification": "secondary-reported"
+        }
+      ],
+      "note": "No rejoin assigned: final scene proves return offshore, not Jack’s actual physical re-embarkation within book."
+    }
+  ],
+  "incidents": [
+    {
+      "id": "10-jumpers-bastion",
+      "place_id": "gibraltar",
+      "anchor_occurrence_id": "10-gibraltar-opening",
+      "description": "Emperor of Morocco’s galley observed near Jumper’s Bastion; viewpoint aboard flagship, no visit to bastion.",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Opening references galley and Jumper’s Bastion from Caledonia.",
+          "classification": "primary-attested"
+        }
+      ]
+    },
+    {
+      "id": "10-hollom-meeting",
+      "place_id": "alameda",
+      "anchor_occurrence_id": "10-alameda",
+      "description": "Hollom encountered during shore walk; exact spot and historical garden context uncertain.",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Jack walks toward Alameda and meets Hollom.",
+          "classification": "primary-attested"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 1",
+          "assertion": "Meets Hollom in streets.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-reids-planned-dinner",
+      "place_id": "reids-hotel",
+      "anchor_occurrence_id": "10-gibraltar-orders",
+      "description": "Dinner with Fieldings; opening names Reid’s as intended venue, later dinner in commentary. Exact room/address unverified.",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Plans to receive Fieldings at Reid’s hotel.",
+          "classification": "primary-attested"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 1",
+          "assertion": "Dinner takes place with Fieldings.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-doldrums-swimming",
+      "place_id": "atlantic-doldrums",
+      "anchor_occurrence_id": "10-doldrums",
+      "description": "Swimming incident before coast; no point.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:121",
+          "assertion": "Stephen rescued while swimming.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-rocks-recollection",
+      "place_id": "st-pauls-rocks",
+      "anchor_occurrence_id": "10-st-pauls",
+      "description": "Prior Nicolls episode recollected at location; current offshore visit separate from book 03.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 41; novel locator book 10 4:144 cross-reference",
+          "assertion": "Prior incident recalled in same waters.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Slows near rocks.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-bowsprit-repair",
+      "place_id": "penedo",
+      "anchor_occurrence_id": "10-penedo-repair",
+      "description": "Lopez yard repairs damaged bowsprit; exact historic yard not established.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 129; novel locator 4:154; 5:159",
+          "assertion": "Repair at Lopez yard.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-sandbar-delay",
+      "place_id": "penedo-sandbar",
+      "anchor_occurrence_id": "10-penedo-grounding",
+      "description": "Grounding delays pursuit, requiring ship lightening/refloating; historical channel unlocated.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 130; novel locator 5:167–168",
+          "assertion": "Sandbar incident.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Grounded on departure.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-danae-intelligence",
+      "place_id": "danae-encounter",
+      "anchor_occurrence_id": "10-danae",
+      "description": "Recovered packet brings intelligence; prize then separates.",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Danaë captured and papers recovered.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 130; novel locator 5:188–191",
+          "assertion": "Packet and intelligence.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-horn-refit",
+      "place_id": "juan-fernandez",
+      "anchor_occurrence_id": "10-juan-fernandez",
+      "description": "Refit, recovery and shore activity; island/landing identity not firmly narrowed.",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Refit and excursions.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Recovery at Juan Fernandez.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-juan-fernandez-shore-party",
+      "place_id": "juan-fernandez",
+      "anchor_occurrence_id": "10-juan-fernandez",
+      "description": "Hollom and Mrs Horner remain ashore; geographically important local event, exact site unlocated.",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Hollom and Mrs Horner left on island.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 6:218",
+          "assertion": "Shore episode; island name not specified in index.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-whaler-rescue",
+      "place_id": "galapagos-strait",
+      "anchor_occurrence_id": "10-galapagos-whalers",
+      "description": "Rescued whalers provide report of westward departure, prompting abbreviated visit.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 7:245–247",
+          "assertion": "Survivors and pursuit decision.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-film-connections",
+          "locator": "Entry 19, book 10 chapter 7",
+          "assertion": "Whaleboat recovery and decision.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-pahi-rescue",
+      "place_id": "first-islet",
+      "anchor_occurrence_id": "10-castaway-islet",
+      "description": "Aubrey and Maturin deposited ashore; exact location unknown.",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Left on small coral island.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 132; novel locator 7:277",
+          "assertion": "Uncharted island.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-norfolk-wreck",
+      "place_id": "old-sodbury-reef",
+      "anchor_occurrence_id": "10-old-sodbury-reef",
+      "description": "Norfolk wreck near reef/lagoon entrance; no charted reef identity.",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Wreck at lagoon entrance.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 133; novel locator 9:326",
+          "assertion": "Wreck at island.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-island-treatment",
+      "place_id": "old-sodbury-island",
+      "anchor_occurrence_id": "10-old-sodbury-landing",
+      "description": "Maturin taken ashore for treatment, no site identification.",
+      "evidence": [
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Treatment ashore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 9",
+          "assertion": "Maturin recovers there.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-second-separation",
+      "place_id": "old-sodbury-island",
+      "anchor_occurrence_id": "10-old-sodbury-marooned",
+      "description": "Jack’s party on island when Surprise driven away; no path reconstructed.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 133; novel locator 9:335",
+          "assertion": "Ship blown off station.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-closing-return",
+      "place_id": "old-sodbury-island",
+      "anchor_occurrence_id": "10-old-sodbury-end",
+      "description": "Final return of Surprise observed from island; no onward passage mapped.",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 10",
+          "assertion": "Surprise returns.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Return while pursuing whaler.",
+          "classification": "secondary-reported"
+        }
+      ]
+    }
+  ],
+  "non_travel_references": [
+    {
+      "id": "10-zambra",
+      "name": "Zambra Bay / Mascara",
+      "category": "retrospective",
+      "reason": "Opening report concerns preceding failed assignment, not current travel.",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Opening recalls Zambra mission and earlier passage to Gibraltar.",
+          "classification": "primary-attested"
+        }
+      ]
+    },
+    {
+      "id": "10-malta",
+      "name": "Malta / Valletta",
+      "category": "retrospective",
+      "reason": "Prior departure and intelligence events mentioned, not present book visit.",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Prior passage from Valletta and Malta context.",
+          "classification": "primary-attested"
+        }
+      ]
+    },
+    {
+      "id": "10-port-mahon",
+      "name": "Port Mahon",
+      "category": "retrospective-other-vessel",
+      "reason": "Boat dispatches reported in recalled earlier mission, not present Jack visit.",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Earlier dispatches to Port Mahon and Malta.",
+          "classification": "primary-attested"
+        }
+      ]
+    },
+    {
+      "id": "10-adriatic",
+      "name": "Adriatic",
+      "category": "retrospective-other-actor",
+      "reason": "Fielding background, not Jack voyage in this volume.",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Earlier Fielding episode in Adriatic.",
+          "classification": "primary-attested"
+        }
+      ]
+    },
+    {
+      "id": "10-england-disposal",
+      "name": "England (proposed disposal of Surprise)",
+      "category": "ordered-not-completed",
+      "reason": "Previous intention cancelled by assignment; separate Danaë England-bound branch only.",
+      "evidence": [
+        {
+          "source_id": "primary-10-sample",
+          "locator": "Chapter One, public opening sample",
+          "assertion": "Original plan for ship to return to England.",
+          "classification": "primary-attested"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 1",
+          "assertion": "New orders spare ship.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-cape-verde-bypass",
+      "name": "Cape Verde Islands",
+      "category": "bypass",
+      "reason": "Decision not to stop; no inferred exact passage near islands.",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 4",
+          "assertion": "Bypasses intended watering stop.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-danae-england",
+      "name": "England (Danaë)",
+      "category": "other-vessel-destination",
+      "reason": "Not Aubrey travel; branch only.",
+      "evidence": [
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Pullings takes packet toward England.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-staten-hazard",
+      "name": "Staten Island",
+      "category": "context-not-landing",
+      "reason": "Reported hazardous coast on approach; no call.",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 5",
+          "assertion": "Aims to avoid Staten Island shore.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-valparaiso",
+      "name": "Valparaiso",
+      "category": "other-vessel-call-and-intent",
+      "reason": "Norfolk reported watering, Acapulco prize planned for port. No Jack/Surprise arrival.",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 6",
+          "assertion": "Norfolk report.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 6:237",
+          "assertion": "Allen with prize ordered to Valparaiso.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-acapulco-name",
+      "name": "Acapulco",
+      "category": "vessel-name-not-port",
+      "reason": "Name of recaptured whaler; no Mexico visit.",
+      "evidence": [
+        {
+          "source_id": "schuyler-bill",
+          "locator": "PDF printed p. 131; novel locator 6:234",
+          "assertion": "Whaler recapture.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-galapagos-shore",
+      "name": "Galápagos island landfalls",
+      "category": "not-visited",
+      "reason": "Passage among islands, no shore visit; specific islands mentioned as representation on pudding not individually verified stops.",
+      "evidence": [
+        {
+          "source_id": "gunroom-film-connections",
+          "locator": "Entry 17, book 10 chapter 7",
+          "assertion": "Reproduced chapter dialogue explicitly denies setting foot ashore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Observes from afar.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-james-island",
+      "name": "James Island / Mr Allen’s cove",
+      "category": "intended-not-completed",
+      "reason": "Possible return visit discussed, not established in this volume.",
+      "evidence": [
+        {
+          "source_id": "gunroom-film-connections",
+          "locator": "Entry 17, book 10 chapter 7",
+          "assertion": "Aubrey offers future visit to James Island cove contingent on return.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-marquesas",
+      "name": "Marquesas",
+      "category": "ordered-not-confirmed",
+      "reason": "Pursuit destination; arrival not established. No coordinate for unknown islands inferred from destination.",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 7",
+          "assertion": "Westwards toward Marquesas.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "gunroom-film-connections",
+          "locator": "Entry 19, book 10 chapter 7",
+          "assertion": "Ordered course.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-sandwich-new-zealand",
+      "name": "Sandwich Islands / New Zealand",
+      "category": "context-not-travel",
+      "reason": "Whalers’ conversation about other whaling grounds, not stops.",
+      "evidence": [
+        {
+          "source_id": "gunroom-film-connections",
+          "locator": "Entry 19, book 10 chapter 7",
+          "assertion": "Discussion of whalers in other regions.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-old-sodbury-return",
+      "name": "Old Sodbury offshore return",
+      "category": "observed-not-traversed",
+      "reason": "Jack observes Surprise return; next volume’s subsequent travel not imported.",
+      "evidence": [
+        {
+          "source_id": "logan-10",
+          "locator": "18 December 2012, book 10, chapter 10",
+          "assertion": "Surprise reappears while Jack ashore.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "wiki-10",
+          "locator": "Plot summary, 24 December 2026 access",
+          "assertion": "Return witnessed from island.",
+          "classification": "secondary-reported"
+        }
+      ]
+    },
+    {
+      "id": "10-uss-essex",
+      "name": "USS Essex historical cruise / 2003 film",
+      "category": "historical-analogue-or-adaptation",
+      "reason": "Historical chronology and film borrow incidents; neither route is fictional-route evidence.",
+      "evidence": [
+        {
+          "source_id": "gunroom-seltzer",
+          "locator": "From The Surgeon’s Mate to The Commodore",
+          "assertion": "Historical Essex cruise distinguished from fictional repeating chronology.",
+          "classification": "secondary-reported"
+        },
+        {
+          "source_id": "logan-10",
+          "locator": "Introduction to book 10",
+          "assertion": "Film and novel differ.",
+          "classification": "secondary-reported"
+        }
+      ]
+    }
+  ]
+}

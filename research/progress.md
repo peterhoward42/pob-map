@@ -2,11 +2,15 @@
 
 **As of:** 24 December 2026  
 **Protocol:** research-plan.md v0.1  
-**Source register:** v0.3  
+**Source register:** v0.4  
 **Novel data schema:** 0.1-pilot (provisional, not frozen)  
-**Current phase:** Phase 2 — first pilot accepted; second pilot delivered for review; book 10 outstanding
+**Current phase:** Phase 2 — first and second pilots accepted; third pilot delivered for review; Phase 3 not started
 
 ## Current state
+
+- Initiator approved the third pilot after the second delivery. Reconstructed baseline by overlaying the accepted book 01 delta on the accepted book 03 archive. No write to Git repository.
+- Book 10 provisional JSON: 41 places (15 modern feature anchors), 41 principal occurrences, 40 legs, seven subsidiary tracks, 16 incidents and 16 non-travel references. Read all ten chapter-numbered Logan commentaries, public opening sample and selected chapter-level references. No full primary access or curated map/route geometry imported.
+- Book 10 distinguishes actual river repairs and grounding at Penedo from inferred river traversal, Allen’s prize journey to Valparaíso from Jack’s route, Galápagos sea passage from island landing, westward pursuit direction from Marquesas arrival, and two distinct unknown Pacific island episodes. No antimeridian crossing established. Retain synthetic seam test for later model phase, outside the novel collection.
 
 - Initiator accepted the book 03 pilot and authorised book 01. Re-read both repository briefs; public GitHub main did not contain research/, so accepted archive was the research baseline. No repository writes.
 - Book 01 provisional JSON: 27 places, 38 principal occurrences (including explicit unresolved candidate placeholders), 37 legs, 5 subsidiary tracks, 13 incidents and 11 non-travel references. Read all 12 Press Gang chapter commentaries, public opening sample, another chapter account and selected reference sources; full primary text inaccessible. No curated route geometry imported.
@@ -28,6 +32,9 @@
 - [novels/01-master-and-commander.json](novels/01-master-and-commander.json) — second provisional structured record.
 - [notes/01-master-and-commander.md](notes/01-master-and-commander.md) — second pilot findings, targeted verification and model weaknesses.
 - [phase-2-pilot-01-change-manifest.md](phase-2-pilot-01-change-manifest.md) — delta manifest.
+- [novels/10-the-far-side-of-the-world.json](novels/10-the-far-side-of-the-world.json) — third provisional structured record.
+- [notes/10-the-far-side-of-the-world.md](notes/10-the-far-side-of-the-world.md) — third-pilot findings and targeted verification.
+- [phase-2-pilot-10-change-manifest.md](phase-2-pilot-10-change-manifest.md) — delta manifest.
 - This handover.
 
 ## Novel inventory
@@ -36,7 +43,7 @@ Publication order checked against bib-norton-2011 (publisher's 21 November 2011 
 
 | ID | Title | Research status | Publication clearance |
 |---|---|---|---|
-| 01-master-and-commander | Master and Commander | Second provisional pilot complete (partly primary opening, otherwise secondary); review pending | Not cleared |
+| 01-master-and-commander | Master and Commander | Second provisional pilot complete (partly primary opening, otherwise secondary); accepted for progression | Not cleared |
 | 02-post-captain | Post Captain | Not started | Not assessed |
 | 03-hms-surprise | HMS Surprise | First provisional pilot complete (secondary-derived); accepted by initiator | Not cleared |
 | 04-the-mauritius-command | The Mauritius Command | Not started | Not assessed |
@@ -45,7 +52,7 @@ Publication order checked against bib-norton-2011 (publisher's 21 November 2011 
 | 07-the-surgeons-mate | The Surgeon's Mate | Not started | Not assessed |
 | 08-the-ionian-mission | The Ionian Mission | Not started | Not assessed |
 | 09-treasons-harbour | Treason's Harbour | Not started | Not assessed |
-| 10-the-far-side-of-the-world | The Far Side of the World | Not started — pilot source test done | Not assessed |
+| 10-the-far-side-of-the-world | The Far Side of the World | Third provisional pilot complete (partly primary opening, otherwise secondary); review pending | Not cleared |
 | 11-the-reverse-of-the-medal | The Reverse of the Medal | Not started | Not assessed |
 | 12-the-letter-of-marque | The Letter of Marque | Not started | Not assessed |
 | 13-the-thirteen-gun-salute | The Thirteen-Gun Salute | Not started | Not assessed |
@@ -59,23 +66,23 @@ Publication order checked against bib-norton-2011 (publisher's 21 November 2011 
 
 Outside initial scope: novel 21, *The Final Unfinished Voyage of Jack Aubrey* (US: *21*). Inclusion remains deferred.
 
-Two first-pass pilots complete; 18 not started for reconstruction. Source reconnaissance of book 10 and a limited lead for book 15 is not progress on canonical route collection. No novel is baseline-ready or publicly cleared.
+Three first-pass pilots complete; 17 not started for reconstruction. A limited book-15 lead is not progress on canonical route collection. No novel is baseline-ready or publicly cleared.
 
 ## Approved Phase 1 strategy and ongoing decisions
 
 - Phase 1 checkpoint accepted; pilot order 03, 01, 10 retained. Secondary-derived pilot acceptable as a provisional research record only, pending verification.
 - Build independent narrative-based records initially; keep the specialist mapping projects out of the collection workflow unless a later comparison phase is agreed. Do not use a paid or subscription source without legitimate access and applicable permission.
-- Treat the antimeridian as a modelling requirement but not a demonstrated feature of book 10; test a genuine case later or use explicitly synthetic geometry in Phase 3.
+- Treat the antimeridian as a modelling requirement but not a demonstrated feature of book 10. Third pilot confirms absence of affirmative evidence for crossing, not proof of non-crossing. Test a genuine case later if agreed, or use an explicitly synthetic fixture in Phase 3.
 - No formal schema adopted yet. Follow pilot JSON and logical model in research-plan.md; change conventions deliberately if book 01 exposes shortcomings.
 
 ## Next task (await approval)
 
-**Bounded scope:** Phase 2, third pilot — *The Far Side of the World* (book 10).
+**Bounded scope:** initiator reviews third pilot; then Phase 3 — data-model and presentation review using the three provisional pilots in accordance with research-plan.md.
 
-Stop here for the initiator's review; do not undertake book 10 until authorised. If approved, read both earlier pilot records/notes and the protocol and apply the provisional approach to book 10, prioritising uncertain Pacific locations, divergence from intended route and ending, and test whether a real antimeridian crossing is actually established. If not, preserve a separate synthetic test for Phase 3. Do not use the misassigned BookRags book 10 guide. Record model findings without freezing schema until all three pilot reviews. Q-02 (whether to approach Tom Horn following an independent pilot) remains outstanding; no contact or route reuse authorised.
+All three pilot datasets are now delivered, but book 10 is awaiting review. Do not initiate systematic collection, freeze schema, or implement a route renderer yet. After approval, compare all three pilots and their weaknesses: ocean-scale travel (03), dense Mediterranean visits and conditional alternatives (01), and uncertain Pacific destinations, actor/vessel forks, river reach and discontinuity (10). Decide typed event/actor/place relations, source-level confidence and hypothesis representation, local-versus-ocean scale presentation, and explicit no-render gap behaviours. Identify what must be verified in primary text before public presentation. Use a clearly synthetic seam-crossing test outside the novel data; book 15 remains a possible genuine validation case if authorised. Follow research-plan.md for the detailed next-phase mandate.
 
-**Constraint:** no source cited by a secondary source is primary-attested unless actually read; do not fill gaps by guessing. Permission-sensitive material is private pending clearance.
+Q-02 (whether to approach Tom Horn prior to systematic collection) remains outstanding: no contact or curated route reuse authorised. No public release or permission inferred. All pilot records remain provisional and private pending clearance.
 
 ## Installation
 
-The second-pilot ZIP is a delta against the accepted archive, containing only three modified and three new files under research/. Extract at repository root if the modified files are still at the accepted baseline; if edited locally, compare/merge rather than overwrite. See manifest for exact paths and baseline hashes. The accepted book 03 JSON, notes and Phase 1 assessment are unchanged and intentionally omitted.
+This third-pilot ZIP is a delta against the accepted second-pilot state (first archive overlaid by second delta), containing only three modified and three new files under research/. Extract at repository root if the modified files are unchanged since the prior delivery; otherwise compare/merge instead of overwriting. See delta manifest for paths and baseline hashes. Both earlier novel JSON files, their companion notes/manifests and Phase 1 assessment are intentionally unchanged and omitted.
