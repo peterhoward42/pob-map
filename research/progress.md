@@ -1,7 +1,7 @@
 # Research progress and handover
 
-**As of:** 24 December 2026  
-**Protocol:** research-plan.md v0.1  
+**As of:** 25 December 2026<br>
+**Plan:** research-plan.md v0.2 (pilot protocol v0.1)<br>
 **Source register:** v0.4  
 **Novel data schema:** 0.1-pilot (provisional, not frozen)  
 **Current phase:** Phase 2 — first and second pilots accepted; third pilot delivered for review; Phase 3 not started
@@ -75,9 +75,11 @@ Three first-pass pilots complete; 17 not started for reconstruction. A limited b
 - Treat the antimeridian as a modelling requirement but not a demonstrated feature of book 10. Third pilot confirms absence of affirmative evidence for crossing, not proof of non-crossing. Test a genuine case later if agreed, or use an explicitly synthetic fixture in Phase 3.
 - No formal schema adopted yet. Follow pilot JSON and logical model in research-plan.md; change conventions deliberately if book 01 exposes shortcomings.
 
-## Next task (await approval)
+## Next task — viability discussion
 
-**Bounded scope:** initiator reviews third pilot; then Phase 3 — data-model and presentation review using the three provisional pilots in accordance with research-plan.md.
+[Resume here](../viability/overview.md). The review is underway. Keep discussion and decisions in viability/ until the gate verdict changes the research programme.
+
+**Bounded scope:** initiator reviews third pilot and decides the [viability gate](../viability/overview.md). Only if approved, proceed to Phase 3 — data-model and presentation review using the three provisional pilots in accordance with research-plan.md.
 
 All three pilot datasets are now delivered, but book 10 is awaiting review. Do not initiate systematic collection, freeze schema, or implement a route renderer yet. After approval, compare all three pilots and their weaknesses: ocean-scale travel (03), dense Mediterranean visits and conditional alternatives (01), and uncertain Pacific destinations, actor/vessel forks, river reach and discontinuity (10). Decide typed event/actor/place relations, source-level confidence and hypothesis representation, local-versus-ocean scale presentation, and explicit no-render gap behaviours. Identify what must be verified in primary text before public presentation. Use a clearly synthetic seam-crossing test outside the novel data; book 15 remains a possible genuine validation case if authorised. Follow research-plan.md for the detailed next-phase mandate.
 

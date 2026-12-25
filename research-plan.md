@@ -2,7 +2,7 @@
 
 ## Geographical research plan and working protocol
 
-**Status:** Initial plan, version 0.1 — 23 December 2026  
+**Status:** Version 0.2 — 25 December 2026 (viability review added, pilot records retain protocol 0.1)<br>
 **Companion document:** `inception-brief.md`
 
 ## 1. Purpose
@@ -189,6 +189,17 @@ For each, establish the backbone of ordered movements first, then enrich it with
 A very simple diagnostic drawing may be useful to expose implausible connections or incorrect ordering. It is not an artistic prototype.
 
 **Deliverable:** independently inspectable research records and provisional data for each pilot novel, with claim-level provenance, source register updates and an account of problems encountered.
+
+### Viability gate — after the pilots, before Phase 3
+
+Review the pilots against the founding ambition in inception-brief.md. Would the initiator want to frame the combined map, and could a reader follow a chosen book in the right direction? Acceptance of the research does not settle either question.
+
+- Identify where missing evidence changes the shape or ending of a journey. Distinguish gaps that targeted reading might settle from uncertainty the artwork must accommodate.
+- Assess legibility at actual print size, including repeated calls and overlapping journeys. Treat audience reactions as untested until observed.
+- Consider what the project adds to existing work, the cost of independent verification and whether private use alone would justify continuing if publication or collaboration proved impractical.
+- Where discussion alone cannot settle a material risk, agree the cheapest discriminating test and its stopping condition. A disposable print-scale sketch may be agreed here. Keep hypothetical geometry separate from research records.
+
+**Deliverable and exit criterion** — Record the initiator’s decision to proceed, narrow the ambition, pause or stop, with accepted limitations and any conditions. A pending test keeps the gate open. Resolve the third pilot review and agree the scope before starting Phase 3. Start with the [viability overview](viability/overview.md). The [initial discussion](research/viability-review.md) provides supporting evidence.
 
 ### Phase 3 — Review and stabilise the protocol and model
 
